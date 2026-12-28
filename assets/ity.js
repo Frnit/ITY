@@ -27,7 +27,7 @@ function start(data){
  let mode="obs",page=0,current="",results=[];
  const compare=(a,b)=>a.localeCompare(b,'fi',{sensitivity:'base',numeric:true});
  const sorted=obj=>Object.entries(obj).sort((a,b)=>compare(a[1],b[1]));
- const srcText={},entryText={},allRefs={};
+ const srcText={},entryText={},allRefs={},summaries=new Map();
  for(const [id,s] of Object.entries(sources)){
    const u=new URL(s.url);
    if(u.protocol!=="https:"||u.username||u.password)throw Error('URL');
@@ -113,6 +113,7 @@ function start(data){
    let h='<tr class="detail"><td colspan="5"><div class="panel">';
    h+='<div class="detailshead"><span>'+(isObs?(e.links.length===1?"1 lähde":e.links.length+" lähdettä"):"Lähteeseen liittyvät havainnot")+'</span><a href="#'+e.id+'" class="perma">Pysyvä linkki</a></div>';
    if(isObs){
+     if(summaries.has(e.id))h+='<p class="summary">'+esc(summaries.get(e.id))+'</p>';
      if(drafts.has(e.id))h+='<div class="mini">'+storyLinks(e.id,true)+'</div>';
      if(e.dates.length>1)h+='<div class="mini">Kirjatut julkaisupäivät '+e.dates.map(fmt).join(", ")+'</div>';
      if(e.flag==="arvio")h+='<div class="mini">* Päivä on arvioitu.</div>';
@@ -190,7 +191,22 @@ function start(data){
  $("app").hidden=false;
  sorts();filter();paint();window.addEventListener("hashchange",locate);
  if(location.hash)locate();
- // Hakemisto toimii myös silloin, kun luonnostiedostoa ei saada ladattua.
+ function repaint(){
+   if($('q').value)filter();
+   const focused=document.activeElement.closest('tr.main');
+   paint();
+   if(focused)$(focused.id)?.querySelector('button').focus({preventScroll:true});
+ }
+ // Hakemisto toimii myös silloin, kun luonnoksia tai tiivistelmiä ei saada ladattua.
+ fetch('./tiivistelmat.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(extra=>{
+   if(!extra||extra.issue!==data.issue||!Array.isArray(extra.items))return;
+   for(const {id,summary} of extra.items){
+     if(!lookup.has(id)||typeof summary!=="string"||!summary)continue;
+     summaries.set(id,summary);
+     entryText[id]+=' '+norm(summary);
+   }
+   repaint();
+ }).catch(()=>{});
  fetch('./uutiset.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(news=>{
    if(!news||news.issue!==data.issue||!Array.isArray(news.items))return;
    for(const t of news.items){
@@ -204,10 +220,7 @@ function start(data){
    }
    const total=document.querySelector('.draftTotal');
    if(total){total.textContent=news.items.length;total.hidden=false}
-   if($('q').value)filter();
-   const focused=document.activeElement.closest('tr.main');
-   paint();
-   if(focused)$(focused.id)?.querySelector('button').focus({preventScroll:true});
+   repaint();
  }).catch(()=>{});
 }
 function fail(err){$("failure").hidden=false;$("stamp").textContent="Lataus epäonnistui";$("app").hidden=true;console.error(err)}
