@@ -1,0 +1,891 @@
+{
+  "issue": "1/2027",
+  "updated": "2026-12-28",
+  "items": [
+    {
+      "id": "UUT-001",
+      "title": "Ruotsin Patriot suojaa Ukrainan avun solmukohtaa",
+      "date": "2026-12-21",
+      "topic": "Kansainvälinen yhteistyö",
+      "paragraphs": [
+        "Puolan Rzeszówin lentoaseman ilmapuolustus vaihtoi joulukuussa vastuumaata. Ruotsin ilmatorjuntarykmentti otti tehtävän vastaan Alankomailta. Vastuunvaihtotilaisuus pidettiin 7.12. Ruotsi lähetti nyt ensimmäistä kertaa Patriot-ilmatorjuntajärjestelmänsä operaatioon ulkomaille.",
+        "Lentoasemalla järjestetään sekä siviiliavun että sotilasmateriaalin kuljetuksia Ukrainaan. Alankomaiden joukot olivat suojanneet liikennettä vuoden ajan. Ruotsalaisjoukko toimii Naton johdossa ja ylläpitää torjuntavalmiutta ympäri vuorokauden. Sen tehtävään kuuluu myös liittokunnan ilmatilan suojaaminen.",
+        "Ruotsin puolustusvoimat kertoi jo lokakuussa suunnittelevansa osallistumista myös vuoden 2027 alkupuolella. Joulukuun tiedotteessa se ei ilmoittanut tehtävän päättymispäivää."
+      ],
+      "observations": [
+        "S096",
+        "S043"
+      ],
+      "links": [
+        {
+          "label": "Ruotsin puolustusvoimat 8.12. · vastuunvaihto",
+          "url": "https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-patriot-air-defence-system-deployed-to-poland-3486476"
+        },
+        {
+          "label": "Ruotsin puolustusvoimat, lokakuu · jatkosuunnitelma",
+          "url": "https://www.forsvarsmakten.se/aktuellt/nyheter/svenskt-luftvarn-till-natos-ostra-flank/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-002",
+      "title": "Nato laajensi Baltian ilmavalvontatehtävää",
+      "date": "2026-12-21",
+      "topic": "Ilmavalvonta ja aluevalvonta",
+      "paragraphs": [
+        "Saksa otti 1.12. vastuun Virossa päivystävästä Naton hävittäjäosastosta. Liettuassa tehtävään tuli uusi italialaisosasto. Defence Industry Europe -lehden mukaan saksalaiskoneet saivat jo vaihtovaiheessa tehtäväkseen tunnistaa venäläiskoneen, jonka toisiotutkavastain ei ollut toiminnassa.",
+        "Päivystyslennot ovat osa aiempaa laajempaa tehtävää. Nato kertoi 10.12. yhdistäneensä Baltian ilmavalvonnan muihin valmiustehtäviin sekä yhteiseen ilma- ja ohjuspuolustukseen. Hävittäjien rinnalla käytetään nyt muitakin ilmapuolustuksen järjestelmiä. Muutokseen ovat vaikuttaneet muun muassa alueen ilmatilaan tulleet lennokit.",
+        "Nato ei julkistanut kuvauksen yhteydessä luetteloa Baltian tehtävään osoitetuista ilmatorjuntajoukoista."
+      ],
+      "observations": [
+        "S103"
+      ],
+      "links": [
+        {
+          "label": "Nato 10.12. · tehtävän laajennus",
+          "url": "https://www.nato.int/en/multimedia/multimedia/videos/2026/12/10/natos-air-defence-mission-in-the-baltic-region"
+        },
+        {
+          "label": "Defence Industry Europe 7.12. · osastot",
+          "url": "https://defence-industry.eu/nato-upgrades-baltic-air-defence-into-integrated-shield-against-drones-aircraft-and-missiles/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-003",
+      "title": "Romaniassa lupa ampua ei vielä riittänyt",
+      "date": "2026-12-21",
+      "topic": "Ilmavalvonta ja aluevalvonta",
+      "paragraphs": [
+        "Romanian ilmatilaan ajautui 15.12. illalla Ukrainan suunnasta korkealla lentävä ilmapallon kaltainen laite. Hävittäjäohjaajat saivat luvan ampua sen alas. He joutuivat kuitenkin odottamaan, kunnes putoava laite ei enää vaarantanut asukkaita. Romanian ilmavoimien F-16 pudotti sen ohjuksella Cujmirin yllä.",
+        "Toinen samankaltainen laite kulki yön aikana usean maakunnan yli. Sitäkin seurattiin hävittäjillä. Puolustusministeriön mukaan turvallista tilaisuutta ampua ei tullut. Laite katosi lopulta tutkasta.",
+        "Muutamaa päivää myöhemmin 19.12. romanialaiset F-16-hävittäjät pudottivat Mustanmeren yllä maan ilmatilaan tulleen lennokin. Romanian puolustusministeriön tilastossa oli joulukuun loppupuolella 43 tapausta, joissa lennokki oli tullut luvatta maan ilmatilaan, ja seitsemän alas ammuttua lennokkia vuoden alusta. Tilasto ei kerro, kuinka monessa tapauksessa torjuntaa yritettiin."
+      ],
+      "observations": [
+        "S181",
+        "S155",
+        "S182"
+      ],
+      "links": [
+        {
+          "label": "Romanian puolustusministeriö 16.12. · tapahtumaseloste",
+          "url": "https://english.mapn.ro/cpresa/6928_Press-Release"
+        },
+        {
+          "label": "HotNews 19.12. · lennokin pudotus",
+          "url": "https://hotnews.ro/o-drona-doborata-de-pilotii-romani-deasupra-marii-negre-mapn-era-intrata-in-spatiul-aerian-al-romaniei-2437341"
+        },
+        {
+          "label": "Ministeriö · vuoden 2026 tilasto",
+          "url": "https://www.mapn.ro/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-004",
+      "title": "Lohtajalla harjoiteltiin torjuntalennokeilla",
+      "date": "2026-12-21",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Puolustusvoimat käytti marraskuussa Lohtajan Mallet Strike 2/26 -ilmatorjuntaharjoituksessa uusia Merops AS-3 Surveyor -torjuntalennokkeja. Puolustusvoimat vahvisti hankinnan Lentopostille, joka kertoi siitä 20.11. Kaluston toimitti yhdysvaltalainen Perennial Autonomy.",
+        "Lennokintorjuntapatterien henkilöstöä oli koulutettu järjestelmän käyttöön jo aiemmin tänä vuonna. Käytön on määrä laajentua vuonna 2027. Hankittujen lennokkien määrä ei käy ilmi jutusta.",
+        "Myös Yhdysvaltain maavoimat arvioi marraskuussa torjuntalennokin käyttöä Euroopassa. Amerikkalainen ilmatorjuntapataljoona kokeili Puolan Ustkassa FD-1-lennokkia. Audacious Fury -harjoituksessa selvitettiin muun muassa, miten käyttäjä voidaan kouluttaa tehtävään ilman aiempaa kokemusta lennokin ohjaamisesta kamerakuvan avulla. Pataljoona haluaa yhtenäistää koulutuksen ennen käytön laajentamista muihin joukkoihin."
+      ],
+      "observations": [
+        "S171",
+        "S009"
+      ],
+      "links": [
+        {
+          "label": "Lentoposti 20.11. · hankinta ja käyttö",
+          "url": "https://lentoposti.fi/uutiset/puolustusvoimat_laajentaa_merops_as_3_surveyor_torjuntalennokkien_k_ytt_vuoden_2027_aikana"
+        },
+        {
+          "label": "Yhdysvaltain maavoimat 9.11. · FD-1",
+          "url": "https://www.army.mil/article/296625/us_army_air_defenders_assess_drone_interceptor"
+        }
+      ]
+    },
+    {
+      "id": "UUT-005",
+      "title": "Rajavartiolaitos rakentaa torjuntaverkkoa itärajalle ja rannikolle",
+      "date": "2026-12-21",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Rajavartiolaitos ilmoitti 16.12. valinneensa johtamansa yritysryhmän toimittamaan lennokkien havaitsemiseen ja torjuntaan tarvittavat järjestelmät. Ensimmäiseen vaiheeseen on käytettävissä yhteensä 76 miljoonaa euroa valtion ja Euroopan unionin rahoitusta. Hankintaan kuuluu myös partioiden välineitä ja järjestelmiä, joiden avulla viranomaiset voivat välittää tietoja toisilleen.",
+        "Kiinteän verkon on määrä valmistua itärajan ja rannikon tärkeimmillä alueilla tämän vuoden loppuun mennessä. Muut alueet ovat vuorossa vuosina 2027−2028. Ulkovartiolaivojen varustaminen on jo käynnissä.",
+        "Partioautosta ja partioveneestä on tarkoitus saada koeversiot testattaviksi vuonna 2027. Sarjahankinnat edellyttävät vielä erillistä rahoitusta. Myös yritysten osuudet voivat täsmentyä työn edetessä. Ryhmään kuuluva Sensofusion ilmoitti samana päivänä, ettei sen oma osuus toimituksista ollut vielä tiedossa."
+      ],
+      "observations": [
+        "S135"
+      ],
+      "links": [
+        {
+          "label": "Rajavartiolaitos 16.12. · hanke",
+          "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-rakentaa-uutta-droonien-havainnointi-ja-torjuntakykya-yhdessa-teollisuuden-kanssa.html"
+        },
+        {
+          "label": "Sensofusion 16.12. · toimitusosuus",
+          "url": "https://www.mfn.se/ind/a/sensofusion/sisapiiritieto-sensofusion-osana-konsortiota-joka-toimittaa-droonien-havainnointi-ja-torjuntakykya-rajavartiolaitokselle-31a9b119"
+        }
+      ]
+    },
+    {
+      "id": "UUT-006",
+      "title": "Pohjoismaat haluavat jakaa tutkakuvan heti kriisin alussa",
+      "date": "2026-12-21",
+      "topic": "Kansainvälinen yhteistyö",
+      "paragraphs": [
+        "Suomi, Ruotsi, Norja ja Tanska pyrkivät siihen, että niiden ilmavoimat voisivat käyttää toistensa tukikohtia ja jakaa ilmatilannekuvan heti kriisin alkaessa. Uutistoimisto Reuters kuvasi 17.12. yhteistyötä, josta maat käyttävät nimeä Nordic Air Power.",
+        "Yhteistoiminta ulottuu tutkakuvasta lennonjohtoon. Maiden on sovittava myös siitä, miten henkilöstöä, huoltoa ja pelastuspalveluja voidaan käyttää yli rajojen. Esimerkiksi toisesta maasta tuleva kone tarvitsee laskupaikan lisäksi kentällä toimivan tukiorganisaation.",
+        "Reuters arvioi neljän maan F-35- ja Gripen-kaluston yhteisvahvuudeksi noin 250 hävittäjää. Luku kuvaa yhteistyön mittakaavaa. Siitä ei käy ilmi, kuinka monta konetta maat voisivat asettaa samanaikaisesti yhteiseen tehtävään."
+      ],
+      "observations": [
+        "S187"
+      ],
+      "links": [
+        {
+          "label": "Reuters 17.12. (The Star) · Nordic Air Power",
+          "url": "https://www.thestar.com.my/news/world/2026/12/17/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia"
+        }
+      ]
+    },
+    {
+      "id": "UUT-007",
+      "title": "Ukrainassa oli vielä kymmeniä lennokkeja ilmassa aamuraportin aikaan",
+      "date": "2026-12-21",
+      "topic": "Ukrainan ilmapuolustus",
+      "paragraphs": [
+        "Venäjän ohjus- ja lennokki-isku jätti 11.12. osan asukkaista Kiovassa ja kymmenellä muulla alueella ilman sähköä. Ukrainan ilmavoimien mukaan Venäjä käytti iskussa muun muassa 36 risteilyohjusta ja 158 lennokkia. Puoleenpäivään mennessä puolustajat ilmoittivat ampuneensa alas tai muuten estäneensä 31 risteilyohjuksen, kolmen ballistisen ohjuksen ja 130 lennokin iskut. Osumia kirjattiin 23 paikassa.",
+        "Viikkoa myöhemmin 18.12. kello 7.30 ilmavoimat ilmoitti havainneensa edellisillasta lähtien 192 isku- ja harhautuslennokkia. Niistä 131 oli suihkumoottorisia. Puolustajat ilmoittivat torjuneensa tai häirinneensä kaikkiaan 153 lennokkia, joista 99 oli suihkumoottorisia.",
+        "Joulukuun 20. päivän aamuna samaan kellonaikaan lennokkeja oli kirjattu jo 311. Suihkumoottorisia oli silti vähemmän kuin kahta päivää aiemmin, kaikkiaan 125. Puolustajien mukaan 230 lennokkia oli pudotettu tai niiden toiminta oli estetty. Ilmassa oli vielä jopa 60 lennokkia.",
+        "Kesken iskun julkaistuista luvuista ei siten voi laskea, kuinka moni lennokki pääsi lopulta perille. Ilmavoimien yhteislukuun sisältyy myös häirinnällä estettyjä hyökkäyksiä. Se ei kerro ammuttujen torjuntaohjusten määrää."
+      ],
+      "observations": [
+        "S098",
+        "S185",
+        "S160"
+      ],
+      "links": [
+        {
+          "label": "UNN 11.12. · ilmavoimien luvut",
+          "url": "https://unn.ua/en/news/russia-launched-more-than-three-dozen-missiles-at-ukraine-including-zircon-missiles-ballistic-missiles-were-shot-down-details-from-the-ukrainian-air-force"
+        },
+        {
+          "label": "LB.ua 11.12. · sähkökatkot",
+          "url": "https://en.lb.ua/news/2026/12/11/53933_russian_attack_cuts_power.html"
+        },
+        {
+          "label": "Ukrinform 18.12. · 192 lennokkia",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html"
+        },
+        {
+          "label": "Ukrainska Pravda 20.12. · 311 lennokkia",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068570/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-008",
+      "title": "Ukraina kertoi torjuntaohjusten viiveistä",
+      "date": "2026-12-21",
+      "topic": "Ukrainan ilmapuolustus",
+      "paragraphs": [
+        "Ukrainan presidentti Volodymyr Zelenskyi kertoi 14.12. Yhdysvalloista tulevien NASAMS-ilmatorjuntaohjusten toimitusten viivästyvän. Hänen mukaansa Ukraina oli lisäksi odottanut syyskuusta lähtien Yhdysvaltain hyväksyntää Patriot-ohjusten toimittamiselle.",
+        "Seuraavana päivänä Zelenskyi kertoi uutistoimisto Reutersille myös toimituksista. Hän sanoi, ettei Yhdysvallat ollut toimittanut Ukrainalle lisää Patriot-torjuntaohjuksia syyskuun jälkeen.",
+        "Naton pääsihteeri Mark Rutte oli kertonut 1.12., että Ukraina oli saanut kaikki liittolaisten PURL-ohjelman kautta maksamat PAC-3-ohjukset. Ohjelmassa liittolaiset rahoittavat Ukrainan tarvitsemien puolustustarvikkeiden hankintaa Yhdysvalloista.",
+        "Lausuntojen perusteella ei voi päätellä, puhuivatko Rutte ja Zelenskyi samoista eristä. Rutte rajasi vastauksensa yhden ohjustyypin rahoitettuihin hankintoihin. Zelenskyi ei yksilöinyt haastattelussa puuttuvia toimituseriä."
+      ],
+      "observations": [
+        "S133",
+        "S053"
+      ],
+      "links": [
+        {
+          "label": "Ukrainan presidentinkanslia 14.12. · hyväksyntä",
+          "url": "https://www.president.gov.ua/en/news/prezident-proviv-stavku-na-yakij-obgovorili-posilennya-zahis-107825"
+        },
+        {
+          "label": "Reuters 15.12. · haastattelu",
+          "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"
+        },
+        {
+          "label": "Nato 1.12. · PURL",
+          "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general"
+        },
+        {
+          "label": "h.ua 4.12. · tausta",
+          "url": "https://en.h.ua/2026/12/04/nato-us-patriot-transfers-ukraine"
+        }
+      ]
+    },
+    {
+      "id": "UUT-009",
+      "title": "Britannia lupasi Ukrainalle yli tuhat ilmatorjuntaohjusta",
+      "date": "2026-12-21",
+      "topic": "Ukrainan ilmapuolustus",
+      "paragraphs": [
+        "Britannia julkisti 17.11. Ukrainalle 240 miljoonan punnan talviapupaketin. Se sisältää yli 1 000 lyhyen kantaman ilmatorjuntaohjusta, laukaisulaitteita ja yli tusinan ilmavalvontatutkia. Britannian hallituksen mukaan toimitusten oli määrä alkaa joulukuun puolivälissä.",
+        "Euroopan komissio maksoi 4.12. Ukrainalle 1,79 miljardia euroa unionin tukilainan puolustusosuudesta. Ukrainan puolustusministeriö nimesi hankintakohteiksi muun muassa pitkän kantaman SAMP/T NG -ilmatorjuntajärjestelmät ja olalta laukaistavat Piorun-ohjukset. Samasta lainaerästä maksetaan myös lennokkeja ja ampumatarvikkeita. Ministeriö ei eritellyt ilmatorjunnan osuutta.",
+        "Suomi julkisti 8.12. jo 36. puolustustarvikeapupakettinsa. Noin 341 miljoonan euron kokonaisuuteen kuuluu materiaalia Puolustusvoimien varastoista ja tilauksia kotimaiselta teollisuudelta. Zelenskyin mukaan mukana on myös ilmapuolustuksen kalustoa. Suomen puolustusministeriö ei yksilöinyt järjestelmiä."
+      ],
+      "observations": [
+        "S002",
+        "S101",
+        "S066"
+      ],
+      "links": [
+        {
+          "label": "Britannian hallitus 17.11. · talvipaketti",
+          "url": "https://www.gov.uk/government/news/more-than-1000-air-defence-missiles-for-ukraine-as-uk-delivers-240-million-in-winter-support"
+        },
+        {
+          "label": "Ukrainan puolustusministeriö 4.12. · lainan maksu",
+          "url": "https://mod.gov.ua/en/news/ukraine-support-loan-tranche-1-79-billion-defence"
+        },
+        {
+          "label": "Suomen puolustusministeriö 8.12. · apupaketti",
+          "url": "https://valtioneuvosto.fi/-/236553176/puolustusministeri-hakkanen-suomelta-vahva-puolustustarvikeapupaketti-ukrainaan?languageId=fi_FI"
+        },
+        {
+          "label": "Yle 8.12. · Zelenskyin lausunto",
+          "url": "https://yle.fi/a/74-20010573/64-3-315478"
+        }
+      ]
+    },
+    {
+      "id": "UUT-010",
+      "title": "Mitä satelliittipalvelua Ukrainan lennokintorjunta käytti?",
+      "date": "2026-12-25",
+      "topic": "Avaruus ja satelliitit",
+      "paragraphs": [
+        "Zelenskyi kertoi 12.11., että satelliittiyhteyksien käyttöön oli jälleen tullut nopeusrajoitus Venäjän miehittämillä alueilla. Hänen mukaansa rajoitus vaikeutti suihkumoottoristen Shahed-lennokkien torjuntaa. Hän käytti palvelusta nimeä Starshield.",
+        "Yhdysvaltain ulkoministeri Marco Rubio sanoi 2.12. Brysselissä, että kaupallinen Starlink toimi hänen tietojensa mukaan normaalisti. Starshieldia koskevat Yhdysvaltain hallinnon sopimusjärjestelyt olivat hänen mukaansa vielä kesken.",
+        "Nimien samankaltaisuus vaikeuttaa lausuntojen vertailua. Yhdysvaltain senaattori Richard Blumenthalin marraskuussa julkaisemassa selvityspyynnössä erotetaan toisistaan kaupallinen Starlink, sen satelliitteja hyödyntävä Starshield Roaming ja Yhdysvaltain hallinnon hallitsema Starshield.",
+        "SpaceX kertoi joulukuussa rajoittaneensa lokakuussa Starlinkiin perustuvien palvelujen käyttöä ja lieventäneensä rajoituksia myöhemmin. Yhtiö vetosi sopimusehtoihin, joiden tulkinnan Ukraina kiisti.",
+        "Julkisuudessa ei ole yksilöity, mitä palvelua ukrainalaiset käyttivät juuri niissä torjuntatilanteissa, joihin Zelenskyi viittasi."
+      ],
+      "observations": [
+        "S023",
+        "S055",
+        "S105"
+      ],
+      "links": [
+        {
+          "label": "Ukrainan presidentti 12.11. · nopeusrajoitus",
+          "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-do-uchasnikiv-9-go-samitu-yev-107281"
+        },
+        {
+          "label": "Yhdysvaltain ulkoministeriö 2.12. (PublicNow) · tiedotustilaisuus",
+          "url": "https://ebs.publicnow.com/view/8FE3FF4BA5A5D4C7F0E475629B725EFEC2CB57BE"
+        },
+        {
+          "label": "Blumenthal 27.11. · selvityspyyntö",
+          "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-presses-for-answers-about-ongoing-starlink-and-starshield-restrictions"
+        },
+        {
+          "label": "SpaceX · yhtiön selvitys (PDF)",
+          "url": "https://content.spacex.com/cms-assets/assets/2026_Ukraine_Space_X_Briefing_509b51b920.pdf"
+        },
+        {
+          "label": "AP · Ukrainan vastaus",
+          "url": "https://apnews.com/article/5a5add1d3a101667fc9902d5eb0c78d6"
+        }
+      ]
+    },
+    {
+      "id": "UUT-011",
+      "title": "Ukraina kertoi pudottaneensa vastaan lentäneen Geran-5:n",
+      "date": "2026-12-21",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Ukrainan puolustusministeriö kertoi 8.12. ensimmäisestä tapauksesta, jossa ukrainalainen torjuntalennokki pudotti vastaan lentäneen suihkumoottorisen Geran-5-lennokin. Ministeriön mukaan torjunnassa käytettiin yhdysvaltalais-ukrainalaisen Perennial Autonomyn kehittämää lennokkia.",
+        "Ministeriö nosti esiin juuri lentosuunnan. Takaa-ajossa torjuntalennokin on kurottava kiinni etumatka. Vastakkaisista suunnista lähestyttäessä aikaa suunnan korjaamiseen jää vähän. Ministeriön mukaan lennokki hyödynsi kohtaamisessa tekoälyä.",
+        "Ministeriö ei ilmoittanut torjuntalennokin mallia eikä sitä, kuinka monta vastaavaa torjuntaa oli yritetty."
+      ],
+      "observations": [
+        "S072"
+      ],
+      "links": [
+        {
+          "label": "Ukrainan puolustusministeriö 8.12. · Geran-5",
+          "url": "https://mod.gov.ua/en/news/shahed-jet-drone-shot-down-head-on-ai-interceptor"
+        }
+      ]
+    },
+    {
+      "id": "UUT-012",
+      "title": "Liettua ja Alankomaat tilasivat Pioruneja",
+      "date": "2026-12-25",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Liettua ja Alankomaat allekirjoittivat 4.12. sopimukset puolalaisten Piorun-ilmatorjuntaohjusten hankinnasta. Puola johtaa viiden maan yhteishankintaa, johon osallistuvat myös Latvia ja Norja. Puolan asevarusteluvirasto neuvotteli maiden puolesta puitesopimuksen ohjusvalmistaja MESKOn kanssa.",
+        "Liettuan tilauksen arvo on noin 120 miljoonaa euroa. Ensimmäiset toimitukset on määrä saada vuoden 2027 alussa. Alankomaat perusteli valintaansa muun muassa yhdysvaltalaisten Stinger-ohjusten saatavuudella. Olalta laukaistavilla Pioruneilla se aikoo vahvistaa myös lennokintorjuntaa.",
+        "MESKOn mukaan koko puitesopimuksen veroton arvo ylittää kahdeksan miljardia zlotya. Yli 80 prosenttia tilatuista ohjuksista ja laukaisulaitteista menee Puolan asevoimille. Puola rahoittaa omia hankintojaan Euroopan unionin SAFE-lainaohjelmasta.",
+        "Samana päivänä MESKO sopi emoyhtiönsä kanssa tuotannon laajentamisesta. Investoinnin arvo on runsaat 400 miljoonaa zlotya, kun mukaan lasketaan valmistajan oma rahoitus. Tavoitteena on nostaa vuotuinen tuotantokapasiteetti 1 700 järjestelmästä 2 500 järjestelmään. Investoinnilla valmistellaan myös uuden Piorun 2 -version tuotantoa.",
+        "Euroopan komissio valitsi 21.12. Piorun-hankkeen EU:n puolustusteollisuusohjelmaan. Puola, Viro, Norja, Liettua ja Latvia hakivat hankkeelle 12 miljoonan euron avustusta. Komission luettelossa on siis Alankomaiden sijasta Viro. Julkisista tiedoista ei selviä, miltä osin hankinnat ovat päällekkäisiä."
+      ],
+      "observations": [
+        "S054"
+      ],
+      "links": [
+        {
+          "label": "Liettua 4.12. · arvo",
+          "url": "https://kam.lt/en/lithuania-signs-piorun-very-short-range-air-defence-system-acquisition-contract-deliveries-starting-in-early-2027/"
+        },
+        {
+          "label": "Alankomaat 4.12. · tarve",
+          "url": "https://www.defensie.nl/nieuws/20261204-defensie-koopt-piorun"
+        },
+        {
+          "label": "Puola 4.12. · hankintayhteistyö",
+          "url": "https://www.gov.pl/web/obrona-narodowa/litwa-lotwa-norwegia-i-holandia-stawiaja-na-polskie-pioruny-kolejne-umowy-w-ramach-safe"
+        },
+        {
+          "label": "MESKO · puitesopimus",
+          "url": "https://www.mesko.com.pl/aktualnosci/pioruny-beda-chronic-litwe-i-holandie-podpisano-kolejne-umowy-wykonawcze"
+        },
+        {
+          "label": "MESKO · investointi",
+          "url": "https://www.mesko.com.pl/aktualnosci/pgz-przekazuje-mesko-36875-mln-zl-produkcja-piorunow-wzrosnie-do-2500-zestawow-r"
+        },
+        {
+          "label": "Euroopan komissio 21.12. · yhteishankinnat",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en"
+        },
+        {
+          "label": "Euroopan komissio · hankeluettelo (PDF, s. 2)",
+          "url": "https://defence-industry-space.ec.europa.eu/document/download/3b77c2cc-7932-49a4-a571-64eb3f373d69_en?filename=EDIP-CPA+results+factsheet-3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "UUT-013",
+      "title": "Viro siirtää ballististen ohjusten torjuntaa tuonnemmaksi",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Viro aikoo käyttää lähivuosien puolustusrahoitusta ensisijaisesti hankkeisiin, jotka parantavat joukkojen valmiutta kahden tai kolmen vuoden kuluessa. Puolustusministeriö julkisti 15.12. vuoteen 2035 ulottuvan kehittämissuunnitelman päivityksen. Oman kyvyn rakentaminen ballististen ohjusten torjuntaan saa odottaa.",
+        "Ilmapuolustukseen perustetaan prikaati ja tutkaverkkoa parannetaan. Viro aikoo hankkia järjestelmiä rakettien sekä tykistön ja kranaatinheittimien ammusten torjuntaan. Suunnitelmaan sisältyy myös aseistettujen kevyiden suihkukoneiden käyttöönotto.",
+        "Lyhyen kantaman Piorun-ohjuksia Viro aikoo hankkia lisää aiottua vähemmän. Ministeriö ei kertonut, milloin ballististen ohjusten torjuntahankkeeseen palataan."
+      ],
+      "observations": [
+        "S153"
+      ],
+      "links": [
+        {
+          "label": "Viron puolustusministeriö 15.12. · kehittämissuunnitelma 2035",
+          "url": "https://kaitseministeerium.ee/uudised/uuendatud-riigikaitse-arengukava-sojaline-osa-kiirendab-lahinguvalmiduse-tostmist"
+        }
+      ]
+    },
+    {
+      "id": "UUT-014",
+      "title": "Norja haluaa kasvattaa NASAMS-ohjusvarastojaan",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Norjan hallitus esitti 20.11. noin 21,3 miljardin Norjan kruunun kustannusraamia ilmatorjuntaohjusten hankintaan. Esitys sisältyi vuoden 2026 talousarvion tarkistukseen. Norja aikoo myös korvata Ukrainalle luovuttamiaan ohjuksia.",
+        "Kaikki kolme esitettyä ohjustyyppiä voidaan laukaista NASAMS-järjestelmän maassa olevista laukaisulaitteista. Lyhyimmän kantaman ohjus on AIM-9X. Sen rinnalle hallitus esittää keskipitkän kantaman AMRAAM-ohjuksia ja niiden pidemmälle ulottuvaa AMRAAM-ER-versiota.",
+        "Suojattaviin kohteisiin kuuluvat Ørlandin ja Evenesin lentotukikohdat sekä alueet, joilla Norja ottaa vastaan liittolaisten joukkoja. Hallitus perusteli varastojen kokoa sillä, että suojausta on kyettävä jatkamaan pitkään. Esityksestä ei käy ilmi eri ohjustyyppien kappalemäärä."
+      ],
+      "observations": [
+        "S175"
+      ],
+      "links": [
+        {
+          "label": "Norjan hallitus 20.11. · kustannusraami ja ohjukset",
+          "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-investere-i-luftvernraketter/id3194195/"
+        },
+        {
+          "label": "Etterretningen 25.11. · tausta",
+          "url": "https://www.etterretningen.no/2026/11/25/norway-to-invest-nok-22-billion-in-air-defence-missiles/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-015",
+      "title": "Tanska tilasi lisää ohjuspuolustusta ja tavoittelee omaa tuotantoa",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Tanska hankkii lisää pitkän kantaman SAMP/T NG -ilmatorjuntajärjestelmiä ja niihin kuuluvia ohjuksia. Maan puolustusministeriö kertoi 18.12., että lisähankinnan ansiosta ballistisilta ohjuksilta voidaan suojata aiempaa laajempaa aluetta. Eurooppalainen hankintaorganisaatio OCCAR teki tilauksen Tanskan puolesta.",
+        "Ministeriö arvioi hankinnan kustannuksiksi noin kahdeksan miljardia Tanskan kruunua vuosina 2026−2035. Se ei ilmoittanut järjestelmien määrää eikä toimitusaikaa.",
+        "Tanska ja Ranska julkistivat samassa yhteydessä aikeensa järjestää ranskalaisten ilmatorjuntaohjusten valmistusta ja huoltoa Tanskassa. Maat perustelevat yhteistyötä huoltovarmuudella. Yhteinen julistus jättää vielä avoimeksi, mitä ohjuksia Tanskassa valmistettaisiin ja milloin tuotanto voisi alkaa."
+      ],
+      "observations": [
+        "S148"
+      ],
+      "links": [
+        {
+          "label": "Tanskan puolustusministeriö 18.12. · päätös ja yhteistyö",
+          "url": "https://www.fmn.dk/da/nyheder/2026/danmark-indkober-yderligere-ballistisk-missilforsvar-og-indleder-samarbejde-med-frankrig-om-mulig-produktion-af-missiler-i-danmark/"
+        },
+        {
+          "label": "Eurosam · OCCARin tilaus",
+          "url": "https://eurosam.com/new-order-to-further-equip-danish-armed-forces-samp-t-ng-missile-defence-system/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-016",
+      "title": "Sveitsi tilasi lisää IRIS-T-kalustoa, Bulgaria hyväksyi yhteishankinnan",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Sveitsi kertoi 18.12. sopimuksista, joilla se hankkii kaksi uutta keskipitkän kantaman IRIS-T SLM -tuliyksikköä, lisää ohjuksia ja varaosia. Aiempi hankinta käsitti viisi tuliyksikköä. Saksan puolustusmateriaalivirasto allekirjoitti sopimukset valmistaja Diehl Defencen kanssa Sveitsin puolesta.",
+        "Lisäohjusten toimitusten arvioidaan alkavan vuonna 2028. Uusia tuliyksiköitä Sveitsi odottaa vuodesta 2030 lähtien. Lisätilaus edellytti muutosta Saksan kanssa tehtyyn sopimukseen, sillä sekä hankinnan laajuus että kustannusraja kasvoivat.",
+        "Myös Bulgaria käyttää Saksan johtamaa eurooppalaista yhteishankintaa. Bulgarian parlamentti ratifioi 19.11. maiden välisen ohjelmasopimuksen. Bulgarian uutistoimiston BTA:n mukaan se koskee viittä uutta IRIS-T SLM -järjestelmää. Päätös antoi edellytykset tehdä seuraavaksi varsinainen toimitussopimus."
+      ],
+      "observations": [
+        "S149",
+        "S183",
+        "S008"
+      ],
+      "links": [
+        {
+          "label": "Armasuisse 18.12. (Swiss-Press) · sopimukset",
+          "url": "https://www.swiss-press.com/luftverteidigung-zusaetzliche-feuereinheiten/1831412"
+        },
+        {
+          "label": "Bulgarian parlamentti 19.11. · laki",
+          "url": "https://www.parliament.bg/bg/laws/ID/167647"
+        },
+        {
+          "label": "BTA 19.11. · viisi järjestelmää",
+          "url": "https://www.bta.bg/en/news/bulgaria/1249958-bulgarian-parliament-ratifies-agreement-for-joint-acquisition-of-five-additional"
+        }
+      ]
+    },
+    {
+      "id": "UUT-017",
+      "title": "Neljän maan Patriot-ohjukset valmistetaan Saksassa",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Saksa, Alankomaat, Espanja ja Ruotsi hankkivat yhdessä Patriot-järjestelmän GEM-T-torjuntaohjuksia. Naton tuki- ja hankintavirasto teki 2,42 miljardin euron sopimuksen Raytheonin ja MBDA Deutschlandin yhteisyrityksen COMLOGin kanssa. Raytheon tiedotti sopimuksesta 15.12.",
+        "Ohjukset valmistetaan COMLOGin uudessa tehtaassa Schrobenhausenissa Saksassa. Kyseessä on ensimmäinen tilaus uuden viisivuotisen puitesopimuksen nojalla. Yhtiö ei ilmoittanut, kuinka monta ohjusta kukin maa saa tai milloin toimitukset alkavat.",
+        "Yhdysvalloissa tuotantoa kasvatetaan myös Patriotin toista ohjustyyppiä varten. Northrop Grumman kertoi 16.11. saaneensa 1,6 miljardin dollarin monivuotisen tilauksen. Se kattaa PAC-3 MSE -ohjusten kiinteää polttoainetta käyttävät rakettimoottorit ja sytytyksen varolaitteet. Ohjukset kokoaa Lockheed Martin."
+      ],
+      "observations": [
+        "S146",
+        "S006"
+      ],
+      "links": [
+        {
+          "label": "RTX 15.12. (PR Newswire) · GEM-T",
+          "url": "https://www.prnewswire.com/news-releases/nspa-awards-comlog-a-2-42-billion-contract-for-patriot-gem-t-interceptors-302966733.html"
+        },
+        {
+          "label": "Northrop Grumman 16.11. · PAC-3 MSE",
+          "url": "https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-lands-16-billion-award-scale-pac-3-mse"
+        }
+      ]
+    },
+    {
+      "id": "UUT-018",
+      "title": "Saksa uusii Patriotin ajoneuvot ja virransyötön",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Saksan liittopäivien budjettivaliokunta hyväksyi 16.12. käytössä olevien Patriot-tuliyksiköiden uudistamisen. Laukaisulaitteiden ja tulenjohtopaikkojen ohella uusitaan niitä kuljettavat ajoneuvot sekä virransyöttölaitteet. Puolustusministeriö aikoo pitää järjestelmän käytössä pitkälle 2040-luvulle.",
+        "Seuraavana päivänä Raytheon ilmoitti saaneensa Saksalta 1,9 miljardin dollarin sopimuksen kuorma-autoihin asennettavista Patriot-tuliyksiköistä. Valmistajan mukaan uudistuksella parannetaan joukkojen liikkuvuutta.",
+        "Valiokunta hyväksyi samassa kokouksessa myös satelliitteihin perustuvan ohjusten ennakkovaroitusjärjestelmän kehittämisen ja hankinnan. Lisäksi Saksa aikoo hankkia lisää laitteita, joilla voidaan puuttua pienten lennokkien lentoon ja ottaa niitä hallintaan. Ministeriö ei ilmoittanut näille hankkeille käyttöönottopäiviä."
+      ],
+      "observations": [
+        "S184",
+        "S147",
+        "S136",
+        "S152"
+      ],
+      "links": [
+        {
+          "label": "Saksan puolustusministeriö 16.12. · hankepäätökset",
+          "url": "https://www.bmvg.de/de/presse/investitionen-materieller-aufwuchs-streitkraefte-6184386"
+        },
+        {
+          "label": "RTX 17.12. · sopimus",
+          "url": "https://www.rtx.com/news/news-center/2026/12/17/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-int"
+        }
+      ]
+    },
+    {
+      "id": "UUT-019",
+      "title": "Belgia hankkii samat ilmatorjuntajärjestelmät kuin Alankomaat",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Belgia ja Alankomaat allekirjoittivat Brysselissä 9.11. sopimukset kolmen ilmatorjuntajärjestelmän hankinnasta. Belgia ostaa Alankomaiden kautta NASAMS-ohjusjärjestelmiä, siirrettäviä monitoimitutkia ja Skyranger 30 -ilmatorjuntatykkejä. Myös Alankomaat hankkii samoja järjestelmiä.",
+        "Belgialaiset sotilaat ovat jo harjoitelleet NASAMS-kalustolla Alankomaissa. Seuraavaksi Belgia osallistuu tutkien tuotantoon ja vastaanottoon sekä liittyy niiden kansainväliseen käyttäjäryhmään.",
+        "Rheinmetallin mukaan Belgian tilaukseen kuuluu 20 vaihtolavalle asennettavaa Skyranger 30 -järjestelmää. Belgia aikoo käyttää niitä kiinteiden kohteiden suojana. Toimitusten on määrä alkaa vuoden 2028 lopulla.",
+        "Rheinmetall ilmoitti 16.12. myös saman tuoteperheen Skyranger 35 -järjestelmän vientikaupasta. Ensimmäiset järjestelmät on tarkoitus luovuttaa vuoden 2027 lopulla. Yhtiö ei nimennyt ostajaa."
+      ],
+      "observations": [
+        "S007",
+        "S046",
+        "S151"
+      ],
+      "links": [
+        {
+          "label": "Alankomaiden puolustusministeriö 9.11. · hankinta",
+          "url": "https://www.defensie.nl/nieuws/20261109-nederland-helpt-belgie-bij-aanschaf-luchtverdedigingssystemen"
+        },
+        {
+          "label": "Rheinmetall 9.11. · Belgia",
+          "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-09-rheinmetall-strengthens-belgian-air-defence"
+        },
+        {
+          "label": "Rheinmetall 16.12. · erillinen vientikauppa",
+          "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/12/2026-12-15-rheinmetall-neuer-internationaler-kunde-skyranger-35"
+        }
+      ]
+    },
+    {
+      "id": "UUT-020",
+      "title": "Viro hankkii Moldovalle ilmatorjuntaa EU:n varoin",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Viron puolustusinvestointikeskus on tehnyt ruotsalaisen Saabin kanssa sopimuksen lyhyen kantaman ilmatorjuntajärjestelmistä Moldovalle. Saab ilmoitti 17.12. tilauksen arvoksi noin 300 miljoonaa Ruotsin kruunua.",
+        "Hankinnassa tilaaja, maksaja ja käyttäjä ovat eri tahoja. Sopimuksen allekirjoitti virolaisviranomainen. Rahoitus tulee Euroopan unionin rauhanrahastosta. Kaluston saa Moldova lähivuosina.",
+        "Saab ei kertonut järjestelmien tyyppiä eikä lukumäärää."
+      ],
+      "observations": [
+        "S150"
+      ],
+      "links": [
+        {
+          "label": "Saab 17.12. · sopimus ja rahoitus",
+          "url": "https://www.saab.com/newsroom/press-releases/2026/saab-to-provide-short-range-air-defence-capability-to-moldova"
+        }
+      ]
+    },
+    {
+      "id": "UUT-021",
+      "title": "Nato avasi lennokintorjunnan hankintaluettelon",
+      "date": "2026-12-21",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Naton jäsenmaat voivat 5.11. avatun hankintaluettelon kautta tilata lennokintorjuntavälineitä ilman uutta tarjouskilpailua. Naton viestintä- ja tietotekniikkavirasto kilpailutti valikoiman etukäteen. Se hyväksyi luetteloon viideltä yritykseltä yhteensä 16 ratkaisua.",
+        "Valikoimaan kuuluu kiinteitä, siirrettäviä ja liikkeessä käytettäviä järjestelmiä. Naton mukaan valinnassa hyödynnettiin harjoituksista ja jäsenmaiden omista kokeiluista saatuja kokemuksia. Luetteloon päätynyttä kalustoa on jo käytössä sekä liittolaismaissa että Ukrainassa.",
+        "Puitesopimukset ovat voimassa puolitoista vuotta. Nato aikoo järjestää uusia kilpailutuksia säännöllisesti, jotta luetteloa voidaan täydentää tekniikan kehittyessä. Se varasi lisäksi 3,1 miljoonaa euroa jäsenmaiden ja esikuntien järjestämiin lisäkokeisiin."
+      ],
+      "observations": [
+        "S021"
+      ],
+      "links": [
+        {
+          "label": "Nato 5.11. · Drone Edge",
+          "url": "https://nato.int/en/news-and-events/articles/news/2026/11/05/nato-accelerates-procurement-for-counter-drone-technologies"
+        }
+      ]
+    },
+    {
+      "id": "UUT-022",
+      "title": "Anturitilaus avasi Yhdysvaltain lennokintorjuntahankinnan",
+      "date": "2026-12-21",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Yhdysvaltain lennokintorjunnasta vastaava yhteinen työryhmä kertoi 11.12. tehneensä D-Fend Solutionsin kanssa enintään 200 miljoonan dollarin puitesopimuksen. Ensimmäisen tilauksen arvo on 2,7 miljoonaa dollaria.",
+        "Ensimmäiseen erään kuuluu lennokkien havaitsemiseen käytettäviä antureita. Ne on tarkoitettu Yhdysvaltain maavoimien läntisen pallonpuoliskon johtoportaalle. Mahdollisista jatkotilauksista päätetään erikseen."
+      ],
+      "observations": [
+        "S173"
+      ],
+      "links": [
+        {
+          "label": "JIATF 401 11.12. · hankintailmoitus",
+          "url": "https://www.dvidshub.net/news/printable/581317"
+        },
+        {
+          "label": "DroneXL · puitesopimuksen tulkinta",
+          "url": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-023",
+      "title": "Freyjan ensimmäisiä kokeita suunnitellaan alkuvuoteen",
+      "date": "2026-12-21",
+      "topic": "Ohjukset ja järjestelmät",
+      "paragraphs": [
+        "Ranskan presidentti Emmanuel Macron kertoi 16.12. Pariisissa, että ballististen ohjusten torjuntaan kehitettävän Freyja-järjestelmän ensimmäisiä kokeita tavoitellaan vuoden 2027 alkuun. Macronin mukaan hankkeessa sovitetaan nyt yhteen eri teollisuusyritysten työtä.",
+        "Ukrainan presidentti Zelenskyi asetti samassa yhteydessä tavoitteeksi saada järjestelmä käyttöön vuoden 2027 aikana. Ukraina kertoi myös Belgian ja Kanadan liittymisestä ballististen ohjusten torjuntaa kehittävään maaryhmään.",
+        "Ensimmäisen kokeen sisältö jäi avoimeksi. Macron ei ilmoittanut, milloin Freyjalla olisi tarkoitus yrittää ensimmäistä kertaa lentävän ballistisen ohjuksen torjuntaa."
+      ],
+      "observations": [
+        "S100",
+        "S070"
+      ],
+      "links": [
+        {
+          "label": "Élysée 16.12. · Macronin puhe",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique"
+        },
+        {
+          "label": "Ukrainan presidentinkanslia 16.12. · tavoite ja jäsenet",
+          "url": "https://www.president.gov.ua/en/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845"
+        }
+      ]
+    },
+    {
+      "id": "UUT-024",
+      "title": "Stingerin seuraajaehdokas QuadStar osui lämpömaaliin",
+      "date": "2026-12-21",
+      "topic": "Ohjukset ja järjestelmät",
+      "paragraphs": [
+        "Lockheed Martin kertoi 10.12., että sen QuadStar-ohjus osui lämpömaaliin ensimmäisessä ohjatussa lentokokeessaan. Kolmipäiväinen koe järjestettiin marraskuussa Dugwayn koealueella Utahissa. Ohjus ammuttiin paikalleen asetetusta kannettavasta laukaisulaitteesta.",
+        "Valmistaja oli aiemmin kokeillut erikseen ohjuksen lentoa ja hakupään toimintaa. Marraskuussa laukaisu, hakupään lukittuminen ja osuma yhdistettiin samaan koelentoon. Maalina oli lämmitetty levy.",
+        "QuadStar on ehdolla Yhdysvaltain maavoimien kannettavan Stinger-ilmatorjuntaohjuksen seuraajaksi. Myös Stingerin valmistaja Raytheon kehittää ohjelmaan omaa ohjustaan. Suomessa Stinger on käytössä nimellä ITO 15. Marraskuun kokeesta julkistetut tiedot eivät vielä anna mahdollisuutta verrata ehdokkaiden suorituskykyä."
+      ],
+      "observations": [
+        "S186"
+      ],
+      "links": [
+        {
+          "label": "Lockheed Martin 10.12. · ohjattu koelento",
+          "url": "https://news.lockheedmartin.com/Lockheed-Martin-Completes-First-Guided-Flight-Test-for-QuadStar-Missile"
+        },
+        {
+          "label": "Lockheed Martin 13.1. · lentokoe",
+          "url": "https://news.lockheedmartin.com/2026-01-13-Lockheed-Martin-Successfully-Completes-First-Flight-Test-of-NGSRI"
+        },
+        {
+          "label": "Lockheed Martin 11.5. · hakupää",
+          "url": "https://news.lockheedmartin.com/2026-05-11-Lockheed-Martin-Proves-Seeker-Capabilities-for-US-Army-Next-Generation-Short-Range-Interceptor-Competition"
+        },
+        {
+          "label": "Raytheon 15.7. · toinen ehdokas",
+          "url": "https://raytheon.mediaroom.com/2026-07-15-RTXs-Raytheon-completes-key-milestone-for-U-S-Armys-Next-Generation-Short-Range-Interceptor"
+        },
+        {
+          "label": "Karjalan prikaati · Stinger Suomessa (PDF, s. 36)",
+          "url": "https://puolustusvoimat.fi/documents/1950813/2016560/Kilpi%2Blehti%2B217%2Bnettiin.pdf/72940a71-85e9-43f3-9da3-a97fc004b669/Kilpi%2Blehti%2B217%2Bnettiin.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "id": "UUT-025",
+      "title": "Israel kertoi Arrow 4:n ensilennosta",
+      "date": "2026-12-21",
+      "topic": "Ohjukset ja järjestelmät",
+      "paragraphs": [
+        "Israelin puolustusministeriö ja Israel Aerospace Industries ilmoittivat 2.12. Arrow 4 -torjuntaohjuksen ensimmäisen koelennon onnistuneen. Ministeriön ohjuspuolustusorganisaatio kertoi tuloksesta puolustusteknologian konferenssissa.",
+        "Israel valmistelee jo ohjuksen sarjatuotantoa. Ohjelmasta vastaavien mukaan valmisteluja pyritään nopeuttamaan samalla kun kehitystyö jatkuu. He eivät ilmoittaneet tuotannon aloituspäivää.",
+        "Koelennon kulusta kerrottiin niukasti. Tiedotteessa ei yksilöity koepäivää, paikkaa eikä mahdollista maalia. Avoimeksi jäi, sisältyikö lentoon torjuntayritys."
+      ],
+      "observations": [
+        "S168",
+        "S058"
+      ],
+      "links": [
+        {
+          "label": "Israelin hallitus 2.12. · koelento",
+          "url": "https://www.gov.il/en/pages/israel-mod-and-iai-announce-the-first-flight-test-of-the-arrow-4-missile-defense-system-2-dec-2026"
+        },
+        {
+          "label": "IAI ja puolustusministeriö (ASDNews) · tuotantovalmistelut",
+          "url": "https://asdnews.com/news/defense/2026/12/02/1st-flight-test-arrow-4-missile-defense-system"
+        }
+      ]
+    },
+    {
+      "id": "UUT-026",
+      "title": "Lockheed Martin kokeili PAC-3 Edgen hakupäätä",
+      "date": "2026-12-21",
+      "topic": "Ohjukset ja järjestelmät",
+      "paragraphs": [
+        "Lockheed Martin ilmoitti 17.12. saaneensa päätökseen PAC-3 Edge -ohjuksen uuden hakupään yhteensopivuuskokeen White Sandsin koealueella Yhdysvalloissa. Yhtiö tarjoaa ohjusta Yhdysvaltain maavoimien seuraavan sukupolven torjuntaohjusta koskevaan kilpailuun.",
+        "Hakupään kehitti yhtiön oma tuotekehitysyksikkö. Kokeessa selvitettiin, miten hakupää reagoi sille suunniteltuihin käyttöolosuhteisiin. Valmistaja tavoittelee nykyistä suurempaa torjuntakorkeutta ja pidempää kantamaa.",
+        "Yhtiön julkaisema tulos koskee hakupäätä. Koko ohjuksen lentoa tai osumaa maaliin sillä ei vielä osoitettu."
+      ],
+      "observations": [
+        "S169"
+      ],
+      "links": [
+        {
+          "label": "Lockheed Martin 17.12. · PAC-3 Edge",
+          "url": "https://news.lockheedmartin.com/2026-12-17-PAC-3-Edge-TM-Team-Completes-Seeker-Compatibility-Test%2C-Advancing-Future-Interceptor-Development"
+        }
+      ]
+    },
+    {
+      "id": "UUT-027",
+      "title": "Yhdysvaltain ilmavoimat tilasi 200 koerakettia lennokintorjuntaan",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Yhdysvaltain ilmavoimat tilasi BAE Systemsiltä 200 ilmasta laukaistavan raketin koekappaletta lennokintorjuntaan. Valmistaja kertoi 8.12., että kyseessä on jo toinen kehitystilaus. Aiemmin yhtiö toimitti APKWS-järjestelmää ohjaussarjana. Uudessa hankkeessa se toimittaa kokonaisia raketteja.",
+        "Laserohjauksen rinnalle tulee pitkäaaltoista infrapunasäteilyä havaitseva hakupää. Valmistajan tavoitteena on lyhentää aikaa, jonka maalia täytyy valaista laserilla. Rakettiin kehitetään myös lennokkien torjuntaan sovitettua taistelukärkeä ja herätesytytintä. Valmistajan mukaan molempia ohjaustapoja on jo kokeiltu maasta laukaistuilla raketeilla. Ilmasta tehtävät kokeet on määrä aloittaa vuonna 2027.",
+        "Kehitystyön kattavan puitesopimuksen enimmäisarvo on 145 miljoonaa dollaria. BAE Systems ei julkistanut 200 koekappaleen hintaa."
+      ],
+      "observations": [
+        "S102"
+      ],
+      "links": [
+        {
+          "label": "BAE Systems 8.12. · kehitystilaus",
+          "url": "https://www.baesystems.com/en/article/bae-systems-wins-second-delivery-order-under-145-million-u-s-air-force-idiq-contract-for-low-cost-dual-mode-apkws-counter-uas-solution"
+        }
+      ]
+    },
+    {
+      "id": "UUT-028",
+      "title": "Laseraseita kokeiltiin yksittäisiä lennokkeja ja parvia vastaan",
+      "date": "2026-12-21",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Yhdysvaltain puolustushallinto vertaili joulukuussa eri valmistajien laseraseita Dugwayn koealueella Utahissa. Kokeet alkoivat 7.12. ja päättyivät 14.12. Maaleina käytettiin sekä yksittäisiä lennokkeja että lennokkiparvia.",
+        "Tutkijat pääsivät seuraamaan eri kehitysvaiheissa olevien laitteiden toimintaa samalla koealueella. Järjestäjien mukaan osa valmistajista toi paikalle pitkälle viimeisteltyjä laitteita, osa vielä kehitysvaiheessa olevia järjestelmiä.",
+        "Neljä yritystä sai kokeen päätteeksi sopimuksen jatkotyöstä. Niiden tehtävänä on arvioida laitteidensa tekniset ratkaisut ja esittää kokeen perusteella suunnitelma jatkokehityksestä. Järjestäjät eivät kertoneet, kuinka monta lennokkia kullakin aseella pudotettiin."
+      ],
+      "observations": [
+        "S172"
+      ],
+      "links": [
+        {
+          "label": "JIATF 401 (DVIDS) 15.12. · Directed Energy Gauntlet",
+          "url": "https://www.dvidshub.net/news/581524/directed-energy-gauntlet-puts-field-ready-lasers-test"
+        }
+      ]
+    },
+    {
+      "id": "UUT-029",
+      "title": "Viisi Patriot-patteria siirtyi uuteen taistelunjohtojärjestelmään",
+      "date": "2026-12-21",
+      "topic": "Ohjukset ja järjestelmät",
+      "paragraphs": [
+        "Yhdysvaltain 8. armeija kertoi 18.11., että Etelä-Koreaan sijoitettu D-patteri oli ensimmäisenä maavoimien operatiivisena Patriot-patterina saanut hyväksynnän uuden taistelunjohtojärjestelmän käyttöön. Järjestelmästä käytetään lyhennettä IBCS (Integrated Battle Command System).",
+        "Aiemmin patterin tutka ja laukaisulaitteet olivat sidoksissa omaan tulenjohtopaikkaansa. Uuden järjestelmän avulla eri tutkien havaintoja voidaan käyttää samassa verkossa ja torjuntatehtävä voidaan antaa toisellekin tuliyksikölle.",
+        "The Korea Timesin mukaan joulukuussa hyväksynnän olivat saaneet kaikki pataljoonan viisi Patriot-patteria. Yhdysvaltalaiset esittelivät toimintaa 15.12. Camp Humphreysin tukikohdassa. Harjoituksessa yhdistettiin Sentinel A4- ja Patriot-tutkien havaintoja. Maalina ollut ballistinen ohjus ja sen torjunta simuloitiin."
+      ],
+      "observations": [
+        "S164",
+        "S165"
+      ],
+      "links": [
+        {
+          "label": "Yhdysvaltain 8. armeija 18.11. · D-patteri",
+          "url": "https://www.army.mil/article/296878/delta_battery_makes_army_history_with_first_ibcs_patriot_enabled_certification_on_peninsula"
+        },
+        {
+          "label": "The Korea Times 15.12. · esittely",
+          "url": "https://www.koreatimes.co.kr/southkorea/defense/20261215/us-army-showcases-advanced-air-defense-system-applied-to-patriot-battery-for-1st-time"
+        }
+      ]
+    },
+    {
+      "id": "UUT-030",
+      "title": "Guamin ilmapuolustukselle kehitetään yhteistä johtamisjärjestelmää",
+      "date": "2026-12-21",
+      "topic": "Ohjukset ja järjestelmät",
+      "paragraphs": [
+        "Yhdysvaltain maavoimat tilasi Lockheed Martinilta prototyypin Guamin saaren ilmapuolustuksen johtamista varten. Yhtiö kertoi 17.12., että työn ensimmäisen vuoden arvo on 34 miljoonaa dollaria. Viiden vuoden aikana sopimuksen arvo voi nousta 135 miljoonaan dollariin.",
+        "Saarta suojaavat usean puolustushaaran joukot. Niiden järjestelmät on alun perin suunniteltu toimimaan erillään. Lockheed Martinin mukaan tavoitteena on yhdistää 22 eri järjestelmää. Joukossa ovat muun muassa merivoimien Aegis ja maavoimien ilmatorjunnan taistelunjohtojärjestelmä.",
+        "Prototyypillä on tarkoitus koota johtajille yhteinen kuva tilanteesta ja käytettävissä olevista vaihtoehdoista. Yhtiö ei ilmoittanut, milloin kaikkia järjestelmiä kokeillaan yhdessä."
+      ],
+      "observations": [
+        "S137"
+      ],
+      "links": [
+        {
+          "label": "Lockheed Martin 17.12. · prototyyppisopimus",
+          "url": "https://news.lockheedmartin.com/2026-12-17-Lockheed-Martin-Awarded-Contract-for-Guam-Defense-System-Battle-Management-Suite-Prototype"
+        }
+      ]
+    },
+    {
+      "id": "UUT-031",
+      "title": "Yhdysvaltain merijalkaväen tutka eteni koekappaleista tuotantoon",
+      "date": "2026-12-21",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Yhdysvaltain merijalkaväki hankkii 14 siirrettävää keskipitkän kantaman ilmatorjuntatutkaa. Leidos kertoi 18.11. saaneensa niiden valmistukseen ja tukeen 40,8 miljoonan dollarin tilauksen. Vuonna 2023 yhtiö sai tehtäväkseen kehittää neljä koekappaletta.",
+        "Tutkalle on asetettu kaksi osin vastakkaista tavoitetta. Sen pitäisi valvoa ilmatilaa jatkuvasti kaikkiin suuntiin. Samalla tutkasta lähtevän säteilyn pitäisi paljastaa mahdollisimman vähän sen sijainnista.",
+        "Leidos kertoo pyrkivänsä tähän antennitekniikan ja signaalinkäsittelyn avulla. Se ei julkistanut tilauksen yhteydessä mittaustuloksia siitä, kuinka helposti tutka voidaan havaita."
+      ],
+      "observations": [
+        "S027"
+      ],
+      "links": [
+        {
+          "label": "Leidos 18.11. · tuotantotilaus ja aiemmat prototyypit",
+          "url": "https://investors.leidos.com/news-releases/news-release-details/leidos-building-low-signature-air-defense-marines"
+        }
+      ]
+    },
+    {
+      "id": "UUT-032",
+      "title": "Satelliitin tutkakuva jalostui raportiksi Suomen F-35-hankkeessa",
+      "date": "2026-12-21",
+      "topic": "Avaruus ja satelliitit",
+      "paragraphs": [
+        "ICEYEn johtama ryhmä sai valmiiksi Suomen F-35-hankkeen teolliseen yhteistyöhön kuuluvan satelliittitiedustelun kokeilun. Yhtiö kertoi 16.12., että työ valmistui kahdessa vuodessa. Aikaa oli varattu neljä vuotta.",
+        "Lokakuun loppukokeessa kuvauspyyntö lähetettiin Naton järjestelmien kanssa yhteensopivasta johtamisjärjestelmästä. ICEYEn satelliitti kuvasi kohteen tutkalla ja välitti kuvan siirrettävälle maa-asemalle. Kohteiden tunnistamisessa käytettiin apuna tekoälyä. Analyytikko tarkisti tulokset ennen kuin raportti palautettiin pyynnön lähettäneeseen järjestelmään.",
+        "Kokeessa seurattiin tiedon kulkua pyynnöstä valmiiseen raporttiin. Yhtiö ei kertonut siihen kulunutta aikaa eikä kuvannut tiedonsiirtoa suoraan F-35-hävittäjään."
+      ],
+      "observations": [
+        "S134"
+      ],
+      "links": [
+        {
+          "label": "ICEYE 16.12. · loppukokeen kuvaus",
+          "url": "https://www.iceye.com/newsroom/press-releases/iceye-led-consortium-brings-space-based-isr-and-ai-enabled-target-recognition-into-finlands-f-35"
+        }
+      ]
+    },
+    {
+      "id": "UUT-033",
+      "title": "Suomi mukaan Naton pysyvään aluevalvontaan",
+      "date": "2026-12-23",
+      "topic": "Ilmavalvonta ja aluevalvonta",
+      "paragraphs": [
+        "Suomen on määrä osallistua vuoden 2027 alusta Naton integroidun ilma- ja ohjuspuolustuksen pysyvään aluevalvontaan. Puolustusministeri Antti Häkkänen kertoi 22.12. Lentopostin välittämässä lausunnossa, että Suomen aluetta valvotaan jatkossakin pääosin suomalaisin voimin.",
+        "Naton ilmajohtoporras AIRCOM ja sen alaiset johtoportaat voivat osallistua Suomen alueellisen koskemattomuuden valvontaan ja turvaamiseen yhdessä Puolustusvoimien kanssa.",
+        "Nato on vuoden 2026 aikana laajentanut vuodesta 1961 jatkunutta ilmavalvontatehtäväänsä. Päivystävien hävittäjien rinnalla liittokunnan ilmapuolustukseen kuuluu maalta ja mereltä toimivia järjestelmiä. Tehtävästä vastaa Naton Euroopan-joukkojen komentaja."
+      ],
+      "observations": [
+        "S220"
+      ],
+      "links": [
+        {
+          "label": "Lentoposti 22.12. · Suomen osallistuminen",
+          "url": "https://lentoposti.fi/uutiset/suomi_liittyy_naton_integroituun_ilma_ja_ohjuspuolustukseen"
+        },
+        {
+          "label": "Nato · ilmapuolustuksen tehtävät",
+          "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/nato-air-defence"
+        }
+      ]
+    },
+    {
+      "id": "UUT-034",
+      "title": "Ilmavoimat torjui risteilyohjuksen Suomen ilmatilassa",
+      "date": "2026-12-28",
+      "topic": "Ilmavalvonta ja aluevalvonta",
+      "paragraphs": [
+        "Ilmavoimat ampui 23.12. alas Suomen ilmatilaan saapuneen risteilyohjuksen. Keskusrikospoliisi kertoi 27.12., että viranomaiset tunnistivat ohjuksen Pyhäjärvellä tehdyn maastotutkinnan perusteella venäläiseksi H-101-risteilyohjukseksi.",
+        "Rajavartiolaitoksen mukaan Ilmavoimat seurasi kohdetta valtakunnan rajalta lähtien. Se ammuttiin alas Pihtiputaan ja Pyhäsalmen välisellä alueella aluevalvontalain 34 §:n nojalla.",
+        "Rajavartiolaitos tutkii tapahtunutta alueloukkauksena ja Keskusrikospoliisi törkeänä yleisvaaran tuottamuksena. Ohjuksen osat siirrettiin tapaninpäivänä tarkempiin tutkimuksiin. Keskusrikospoliisin tiedotteen mukaan tutkinnassa selvitetään muun muassa ohjuksen alkuperäistä määränpäätä."
+      ],
+      "observations": [
+        "S227",
+        "S236"
+      ],
+      "links": [
+        {
+          "label": "Keskusrikospoliisi 27.12. · ohjuksen tunnistaminen",
+          "url": "https://poliisi.fi/-/pyhajarvelle-pudotetun-ohjuksen-tarkempi-tekninen-tutkinta-on-aloitettu"
+        },
+        {
+          "label": "Rajavartiolaitos 24.12. · tapahtumien kulku",
+          "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-tutkii-23.12.2026-tapahtunutta-epailtya-alueloukkausta.html?c=Laki"
+        },
+        {
+          "label": "Finlex · aluevalvontalaki, 34 §",
+          "url": "https://www.finlex.fi/fi/lainsaadanto/2000/755"
+        }
+      ]
+    }
+  ]
+}

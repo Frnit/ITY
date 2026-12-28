@@ -60,6 +60,7 @@ th.id{width:10%}th.date{width:15%}th.source{width:27%}th.expand{width:8%}th.pub{
 .date small,.hint,.tag,.suburl{display:block;color:var(--muted);font-size:13px;line-height:1.45;font-weight:400;margin-top:3px}
 .name{font-weight:630;line-height:1.35;font-size:16px;display:block;text-align:left}
 .tag{color:#536e7c}.out{display:inline;line-height:1.35;font-size:15px;text-align:left}
+.storyref{font-size:14px}.tag .storyref,.linkrow .storyref{font-size:13px;margin-left:6px;white-space:nowrap}
 .out svg{width:16px;height:16px;vertical-align:-2px;margin-left:2px}
 .more{font-size:13px;display:inline-block;margin-left:6px;color:#166359;font-weight:650}
 .expand{text-align:right}.fold{background:#f1f5f7;border:1px solid #dae4e9;height:32px;width:32px;border-radius:50%;color:#33596c}

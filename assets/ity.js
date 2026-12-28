@@ -15,6 +15,10 @@ $("topLink").onclick=e=>{e.preventDefault();scrollTo(0,0)};
 function start(data){
  const {entries,types,subjects,sources}=data;
  const lookup=new Map(entries.map(e=>[e.id,e]));
+ const drafts=new Map();
+ function storyLinks(id,full=false){
+   return (drafts.get(id)||[]).map(t=>'<a class="storyref" href="./uutiset/#'+t.id+'" title="'+esc(t.title)+'">'+(full?'Lue luonnos '+t.id+' · '+esc(t.title):t.id)+' ↗</a>').join(' ');
+ }
  // Sarakkeet: otsikko, luokka, nouseva ja laskeva lajittelu (arvot ovat samat kuin Järjestä-valikossa).
  const columns={
    obs:[["Tunnus","id","id","desc"],["Viitepäivä","date","old","new"],["Aihe","","az","za"],["Lähde","source","src","srcdesc"]],
@@ -57,7 +61,7 @@ function start(data){
    if(Array.from($("sort").options).some(o=>o.value===old))$("sort").value=old;
  }
  function filter(){
-   const words=norm($("q").value.trim()).split(/\s+/).filter(Boolean);
+   const words=norm($("q").value.trim()).replace(/\buut\s+(?=\d{3,6}\b)/g,"uut").split(/\s+/).filter(Boolean);
    const subject=$("subject").value,kind=$("kind").value,month=$("month").value,sort=$("sort").value;
    const tmp=[],bySource=new Map();
    for(const e of entries){
@@ -97,7 +101,7 @@ function start(data){
    let body;
    if(isObs){
      const n=e.links.length-1;
-     body='<td class="id">'+e.id+'</td>'+dateCell(e)+'<td class="label"><span class="name">'+esc(e.label)+'</span>'+tag(subjects[e.subject])+'</td><td class="source">'+ext(e.match[0])+(n?'<span class="more">+'+n+'</span>':'')+'</td>';
+     body='<td class="id">'+e.id+'</td>'+dateCell(e)+'<td class="label"><span class="name">'+esc(e.label)+'</span><span class="tag">'+esc(subjects[e.subject])+' '+storyLinks(e.id)+'</span></td><td class="source">'+ext(e.match[0])+(n?'<span class="more">+'+n+'</span>':'')+'</td>';
    }else{
      const s=sources[e.id],first=lookup.get(e.related[0]);
      body='<td class="source">'+ext(e.id)+'<span class="suburl">'+esc(s.short)+'</span></td>'+dateCell(e)+'<td class="label"><span class="name">'+esc(first.label)+'</span>'+tag(e.related.join(" · "))+'</td><td class="cats">'+esc(types[s.kind])+'</td>';
@@ -109,6 +113,7 @@ function start(data){
    let h='<tr class="detail"><td colspan="5"><div class="panel">';
    h+='<div class="detailshead"><span>'+(isObs?(e.links.length===1?"1 lähde":e.links.length+" lähdettä"):"Lähteeseen liittyvät havainnot")+'</span><a href="#'+e.id+'" class="perma">Pysyvä linkki</a></div>';
    if(isObs){
+     if(drafts.has(e.id))h+='<div class="mini">'+storyLinks(e.id,true)+'</div>';
      if(e.dates.length>1)h+='<div class="mini">Kirjatut julkaisupäivät '+e.dates.map(fmt).join(", ")+'</div>';
      if(e.flag==="arvio")h+='<div class="mini">* Päivä on arvioitu.</div>';
      if(!e.date)h+='<div class="mini">Julkaisupäivää ei ole vahvistettu.</div>';
@@ -124,7 +129,7 @@ function start(data){
      h+='<p class="suburl">'+esc(s.url)+'</p>';
      for(const id of allRefs[e.id]){
        const z=lookup.get(id);
-       h+='<div class="linkrow"><div><a class="jump" href="#'+id+'">'+id+' · '+esc(z.label)+'</a></div>'+tag(z.dates.map(fmt).join(", ")||"Päivä puuttuu")+'</div>';
+       h+='<div class="linkrow"><div><a class="jump" href="#'+id+'">'+id+' · '+esc(z.label)+'</a> '+storyLinks(id)+'</div>'+tag(z.dates.map(fmt).join(", ")||"Päivä puuttuu")+'</div>';
      }
    }
    return h+'</div></td></tr>';
@@ -153,6 +158,7 @@ function start(data){
  }
  function locate(){
    const id=location.hash.slice(1).replace(/^s(?=\d{3}$)/,'S');
+   if(/^UUT-\d{3,6}$/i.test(id)){location.replace('./uutiset/#'+id.toUpperCase());return}
    if(!lookup.has(id)&&!Object.hasOwn(sources,id)){current="";paint();return}
    mode=lookup.has(id)?"obs":"refs";sorts();blank();filter();const i=results.findIndex(r=>r.id===id);if(i<0)return;
    current=id;page=Math.floor(i/num);paint();
@@ -184,6 +190,25 @@ function start(data){
  $("app").hidden=false;
  sorts();filter();paint();window.addEventListener("hashchange",locate);
  if(location.hash)locate();
+ // Hakemisto toimii myös silloin, kun luonnostiedostoa ei saada ladattua.
+ fetch('./uutiset.json').then(r=>r.ok?r.json():null).then(news=>{
+   if(!news||news.issue!==data.issue||!Array.isArray(news.items))return;
+   for(const t of news.items){
+     if(!/^UUT-\d{3,6}$/.test(t.id)||!Array.isArray(t.observations))continue;
+     for(const id of t.observations){
+       if(!lookup.has(id))continue;
+       if(!drafts.has(id))drafts.set(id,[]);
+       drafts.get(id).push(t);
+       entryText[id]+=' '+norm(t.id.replace("-","")+' '+t.title);
+     }
+   }
+   const total=document.querySelector('.draftTotal');
+   if(total){total.textContent=news.items.length;total.hidden=false}
+   if($('q').value)filter();
+   const focused=document.activeElement.closest('tr.main');
+   paint();
+   if(focused)$(focused.id)?.querySelector('button').focus({preventScroll:true});
+ }).catch(()=>{});
 }
 function fail(err){$("failure").hidden=false;$("stamp").textContent="Lataus epäonnistui";$("app").hidden=true;console.error(err)}
 fetch("./lahteet.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>start(data)).catch(fail);
