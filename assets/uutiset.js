@@ -50,15 +50,14 @@ function start(data) {
   let current, hits=items, timer;
   const text = (a,b) => a.localeCompare(b,"fi",{sensitivity:"base",numeric:true});
   const byId = (a,b) => text(a.id,b.id);
-  // Lajittelut: vertailu sekä nousevan ja laskevan järjestyksen nimi. Alkujärjestys on uusin ensin.
+  // Lajittelu toimii kuten lähdetaulukossa: ensin nouseva, toisella painalluksella laskeva.
   const orders = {
-    date:{compare:(a,b)=>text(a.date,b.date),names:["Vanhin ensin","Uusin ensin"]},
-    id:{compare:byId,names:["Pienin ensin","Suurin ensin"]},
-    title:{compare:(a,b)=>text(a.title,b.title),names:["A–Ö","Ö–A"]},
-    topic:{compare:(a,b)=>text(a.topic,b.topic),names:["A–Ö","Ö–A"],extra:t=>t.topic},
-    chars:{compare:(a,b)=>characters(a)-characters(b),names:["Lyhin ensin","Pisin ensin"],extra:t=>characters(t)+" merkkiä"}
+    id:()=>0,
+    date:(a,b)=>text(a.date,b.date),
+    title:(a,b)=>text(a.title,b.title),
+    chars:(a,b)=>characters(a)-characters(b)
   };
-  let descending=true;
+  let sort="date", descending=true;
   const title = document.title;
 
   function browse(open) {
@@ -74,8 +73,7 @@ function start(data) {
     const labels = hits.map(t=>{
       const a = link("#"+t.id,"");
       const meta=document.createElement("span");
-      const extra=orders[$("sort").value].extra;
-      meta.textContent=t.id+"  ·  "+fmt(t.date)+(extra?"  ·  "+extra(t):"");
+      meta.textContent=t.id+" · "+fmt(t.date)+" · "+characters(t)+" merkkiä";
       a.append(meta,document.createTextNode(t.title));
       if(t===current)a.setAttribute("aria-current","page");
       return a;
@@ -140,12 +138,16 @@ function start(data) {
     }
   }
   function arrange(){
-    const {compare,names}=orders[$("sort").value],sign=descending?-1:1;
-    items.sort((a,b)=>sign*(compare(a,b)||byId(a,b)));
+    const sign=descending?-1:1;
+    items.sort((a,b)=>sign*(orders[sort](a,b)||byId(a,b)));
     hits=items.filter(t=>hits.includes(t));
-    $("directionLabel").textContent=names[Number(descending)];
-    $("direction").setAttribute("aria-label",names[Number(descending)]+", käännä järjestys");
-    $("direction").classList.toggle("ascending",!descending);
+    for(const button of $("columns").children){
+      const active=button.dataset.sort===sort,name=button.textContent;
+      button.className=active?(descending?"descending":"ascending"):"";
+      button.setAttribute("aria-pressed",String(active));
+      button.setAttribute("aria-label",name+(active?(descending?", laskeva järjestys":", nouseva järjestys"):""));
+      button.querySelector("use").setAttribute("href",active?"#down":"#updown");
+    }
     if(current)show(current);else contents(false);
     $("titles").scrollTop=0;
   }
@@ -169,8 +171,12 @@ function start(data) {
     show(t,move,!t);
   }
   $("query").oninput=$("topic").onchange=filter;
-  $("sort").onchange=()=>{descending=$("sort").value==="date";arrange()};
-  $("direction").onclick=()=>{descending=!descending;arrange()};
+  $("columns").onclick=e=>{
+    const button=e.target.closest("button");if(!button)return;
+    descending=button.dataset.sort===sort&&!descending;
+    sort=button.dataset.sort;
+    arrange();
+  };
   $("clear").onclick=()=>{reset();filter();$("query").focus()};
   $("all").onclick=()=>{reset();filter();browse(false)};
   $("titles").onclick=e=>{
@@ -202,7 +208,7 @@ function start(data) {
   arrange();
   locate(false);
 }
-fetch("../uutiset.json").then(r=>{
+fetch("../uutiset.json",{cache:"no-cache"}).then(r=>{
   if(!r.ok)throw Error("Aineiston lataus");
   return r.json();
 }).then(start).catch(()=>{

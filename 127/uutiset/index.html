@@ -9,8 +9,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
 <title>Uutisluonnokset · ITY 1/2027</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../assets/ity.css">
-<link rel="stylesheet" href="../../assets/uutiset.css">
+<link rel="stylesheet" href="../../assets/ity.css?v=160b6b25be">
+<link rel="stylesheet" href="../../assets/uutiset.css?v=237813bf0d">
 </head>
 <body class="news">
 <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
@@ -53,7 +53,7 @@
 <h2>Näin luet luonnoksia</h2>
 <p>Voit seurata numeron 1/2027 valmistelua koko kauden ajan. Juttuja täydennetään uusien tietojen myötä. Vain osa luonnoksista päätyy lehteen. Suomalaisten tapahtumien kuvaukset perustuvat julkisesti saatavilla oleviin tietoihin.</p>
 <p>Jokaisella jutulla on pysyvä UUT-tunnus. Voit jakaa suoran linkin juttuun. Päiväys kertoo luonnoksen version, ja merkkimäärä lasketaan leipätekstistä välilyönteineen ilman kappaleenvaihtoja.</p>
-<p>Voit järjestää luettelon päiväyksen, tunnuksen, otsikon, aihepiirin tai merkkimäärän mukaan. Valikon vieressä oleva painike kääntää järjestyksen. Edellinen ja Seuraava noudattavat valittua järjestystä.</p>
+<p>Järjestä luettelo painamalla sen yläpuolella olevaa sarakkeen nimeä. Toinen painallus kääntää järjestyksen. Edellinen ja Seuraava noudattavat valittua järjestystä.</p>
 <p>Jutun lopusta pääset lukemaan julkaisuja suoraan. S-tunnus avaa havainnon lähdetaulukossa. Joidenkin ulkomaisten lähteiden lukeminen voi edellyttää tilausta.</p>
 <button type="button" class="text" id="closeHelp">Sulje ohje</button>
 </section>
@@ -65,12 +65,9 @@
 <div class="finder">
 <label class="search"><svg aria-hidden="true"><use href="#magn"/></svg><input id="query" type="search" aria-label="Hae luonnoksista" placeholder="Hae sanaa tai tunnusta" autocomplete="off"></label>
 <label class="sel"><select id="topic" aria-label="Aihepiiri"><option value="">Kaikki aihepiirit</option></select><svg aria-hidden="true"><use href="#down"/></svg></label>
-<div class="sorter">
-<label class="sel"><select id="sort" aria-label="Järjestä luonnokset" autocomplete="off"><option value="date" selected>Päiväys</option><option value="id">Tunnus</option><option value="title">Otsikko</option><option value="topic">Aihepiiri</option><option value="chars">Merkkimäärä</option></select><svg aria-hidden="true"><use href="#down"/></svg></label>
-<button type="button" id="direction" title="Käännä järjestys"><svg aria-hidden="true"><use href="#arrow"/></svg><span id="directionLabel"></span></button>
-</div>
 <div class="tally"><span id="matches" role="status"></span><button type="button" class="text" id="clear" hidden>Tyhjennä haku</button></div>
 </div>
+<div class="columns" id="columns" role="group" aria-label="Järjestä luettelo"><button type="button" data-sort="id">Tunnus<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="date">Päiväys<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="title">Otsikko<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="chars">Merkit<svg aria-hidden="true"><use href="#updown"/></svg></button></div>
 <nav id="titles" aria-label="Uutisten otsikot"></nav>
 </div>
 </aside>
@@ -99,5 +96,5 @@
 <div id="failure" hidden><h2>Luonnoksia ei saatu avattua</h2><p>Päivitä sivu tai <a href="../uutiset.json">avaa aineisto erikseen</a>.</p></div>
 </main>
 <footer class="wrap"><span>ITY &nbsp; / &nbsp; 1/2027</span><span>Ilmapuolustuksen uutisia</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
-<script src="../../assets/uutiset.js"></script>
+<script src="../../assets/uutiset.js?v=768e7506e8"></script>
 </body></html>
