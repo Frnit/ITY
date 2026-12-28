@@ -152,23 +152,36 @@
     },
     {
       "id": "UUT-007",
-      "title": "Ukrainassa oli vielä kymmeniä lennokkeja ilmassa aamuraportin aikaan",
+      "title": "Ukraina ilmoitti torjuneensa valtaosan risteilyohjuksista ja lennokeista",
       "date": "2026-12-28",
       "topic": "Ukrainan ilmapuolustus",
       "paragraphs": [
-        "Venäjän ohjus- ja lennokki-isku jätti 11.12. osan asukkaista Kiovassa ja usealla muulla alueella ilman sähköä. Ukrainan ilmavoimien mukaan Venäjä käytti iskussa muun muassa 36 risteilyohjusta ja 158 lennokkia. Puoleenpäivään mennessä puolustajat ilmoittivat ampuneensa alas tai muuten estäneensä 31 risteilyohjuksen, kolmen ballistisen ohjuksen ja 130 lennokin iskut. Osumia kirjattiin 23 paikassa.",
-        "Viikkoa myöhemmin 18.12. kello 7.30 ilmavoimat ilmoitti havainneensa edellisillasta lähtien 192 isku- ja harhautuslennokkia. Niistä 131 oli suihkumoottorisia. Puolustajat ilmoittivat torjuneensa tai häirinneensä kaikkiaan 153 lennokkia, joista 99 oli suihkumoottorisia.",
-        "Joulukuun 20. päivän aamuna samaan kellonaikaan lennokkeja oli kirjattu jo 311. Suihkumoottorisia oli silti vähemmän kuin kahta päivää aiemmin, kaikkiaan 125. Puolustajien mukaan 230 lennokkia oli pudotettu tai niiden toiminta oli estetty. Ilmassa oli vielä jopa 60 lennokkia.",
-        "Myös 27.12. kello kahdeksan isku oli yhä käynnissä. Ilmavoimien mukaan yön 229 lennokista 192 oli ammuttu alas tai niiden toiminta oli estetty häirinnällä. Noin 15 lennokkia oli vielä ilmassa.",
-        "Kesken iskun julkaistuista luvuista ei voi laskea, kuinka moni lennokki pääsi lopulta perille. Ilmavoimien torjuntalukuihin sisältyvät myös häirinnällä pysäytetyt lennokit."
+        "Ukrainan ilmavoimien mukaan ilmapuolustus torjui kaikki 25 H-101-risteilyohjusta, jotka Venäjä laukaisi 4.12. illalla alkaneessa iskussa. Venäjä käytti myös ballistisia ohjuksia ja 123 lennokkia. Lennokeista 92 oli pudotettu tai niiden toiminta oli estetty 5.12. kello kymmeneen mennessä. Osumia kirjattiin silti 36 paikassa. Aiemmassa iskussa 1.12. Venäjä laukaisi 36 risteilyohjusta, joista ilmavoimat ilmoitti kello 15 torjuneensa 23. Usean ohjuksen kohtalo oli tuolloin vielä selvittämättä.",
+        "Venäjän isku jätti 11.12. osan asukkaista Kiovassa ja usealla muulla alueella ilman sähköä. Ilmavoimien mukaan Venäjä käytti muun muassa 36 risteilyohjusta ja 158 lennokkia. Puoleenpäivään mennessä puolustajat ilmoittivat torjuneensa 31 risteilyohjusta, kolme ballistista ohjusta ja 130 lennokkia. Osumia kirjattiin 23 paikassa.",
+        "Ilmavoimat ilmoitti 18.12. torjuneensa 153 lennokkia 192:sta ja 20.12. puolestaan 230 lennokkia 311:stä. Suihkumoottorisia oli ensin 131 ja kaksi päivää myöhemmin 125. Joulukuun 20. päivän aamuna ilmassa oli vielä jopa 60 lennokkia. Aamulla 27.12. torjuttuja oli 192 yön 229 lennokista, ja noin 15 oli yhä ilmassa.",
+        "Luvut julkaistiin osin kesken iskujen, joten niistä ei voi laskea, kuinka moni lennokki pääsi lopulta perille. Torjuntalukuihin sisältyvät myös häirinnällä pysäytetyt lennokit."
       ],
       "observations": [
+        "S047",
+        "S049",
         "S098",
         "S185",
         "S160",
         "S239"
       ],
       "links": [
+        {
+          "label": "Ukrainan ilmavoimat 1.12. · tilanne kello 15",
+          "url": "https://t.me/s/kpszsu/101122"
+        },
+        {
+          "label": "Ukrainan ilmavoimat 5.12. · aamuraportti",
+          "url": "https://t.me/s/kpszsu?before=102225"
+        },
+        {
+          "label": "Ukrinform 5.12. · torjunnat ja osumapaikat",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html"
+        },
         {
           "label": "UNN 11.12. · ilmavoimien luvut",
           "url": "https://unn.ua/en/news/russia-launched-more-than-three-dozen-missiles-at-ukraine-including-zircon-missiles-ballistic-missiles-were-shot-down-details-from-the-ukrainian-air-force"
@@ -1156,32 +1169,15 @@
     },
     {
       "id": "UUT-041",
-      "title": "Ukraina ilmoitti torjuneensa kaikki 25 risteilyohjusta",
+      "mergedInto": "UUT-007",
+      "title": "Yhdistetty uutiseen UUT-007",
       "date": "2026-12-28",
       "topic": "Ukrainan ilmapuolustus",
       "paragraphs": [
-        "Ukrainan ilmavoimien mukaan ilmapuolustus torjui kaikki 25 H-101-risteilyohjusta, jotka Venäjä laukaisi 4.12. illalla alkaneessa iskussa. Venäjä käytti myös ballistisia ohjuksia ja lähetti matkaan 123 lennokkia. Lennokeista 92 oli pudotettu tai niiden toiminta oli estetty 5.12. kello kymmeneen mennessä.",
-        "Aiemmassa iskussa 1.12. Venäjä laukaisi 36 risteilyohjusta. Ilmavoimat ilmoitti kello 15 torjuneensa niistä 23. Tuolloin usean risteilyohjuksen kohtalo oli vielä selvittämättä.",
-        "Ilmavoimat kirjasi 5.12. osumia 36 paikassa. Lisäksi kahdeksaan paikkaan putosi alas ammuttuja lennokkeja tai niiden osia. Risteilyohjusten torjuntatulos kuvaa siten vain yhtä osaa iskusta."
+        "Tämä luonnos on yhdistetty uutiseen UUT-007. Tunnusta UUT-041 ei käytetä uudelleen."
       ],
-      "observations": [
-        "S047",
-        "S049"
-      ],
-      "links": [
-        {
-          "label": "Ukrainan ilmavoimat 1.12. · tilanne kello 15",
-          "url": "https://t.me/s/kpszsu/101122"
-        },
-        {
-          "label": "Ukrainan ilmavoimat 5.12. · aamuraportti",
-          "url": "https://t.me/s/kpszsu?before=102225"
-        },
-        {
-          "label": "Ukrinform 5.12. · torjunnat ja osumapaikat",
-          "url": "https://www.ukrinform.net/amp/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html"
-        }
-      ]
+      "observations": [],
+      "links": []
     },
     {
       "id": "UUT-042",

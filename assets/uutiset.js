@@ -44,7 +44,8 @@ function start(data) {
       ...t.paragraphs,...t.links.map(l=>l.label)].join(" ")));
   }
   $("stamp").textContent="Päivitetty "+fmt(data.updated);
-  $("status").textContent=items.length+" luonnosta";
+  const total=items.filter(t=>!t.mergedInto).length;
+  $("status").textContent=total+" luonnosta";
   const topics = [...new Set(items.map(t=>t.topic))].sort((a,b)=>a.localeCompare(b,"fi"));
   topics.forEach(t=>$("topic").add(new Option(t,t)));
   let current, hits=items, timer;
@@ -73,7 +74,7 @@ function start(data) {
     const labels = hits.map(t=>{
       const a = link("#"+t.id,"");
       const meta=document.createElement("span");
-      meta.textContent=t.id+" · "+fmt(t.date)+" · "+characters(t)+" merkkiä";
+      meta.textContent=t.id+" · "+fmt(t.date)+(t.mergedInto?"":" · "+characters(t)+" merkkiä");
       a.append(meta,document.createTextNode(t.title));
       if(t===current)a.setAttribute("aria-current","page");
       return a;
@@ -85,8 +86,9 @@ function start(data) {
       const y=active.getBoundingClientRect().top-list.getBoundingClientRect().top;
       if(y<0||y+active.offsetHeight>list.clientHeight)list.scrollTop+=y-12;
     }
-    $("matches").textContent=hits.length===items.length?"Kaikki "+items.length+" luonnosta":hits.length+" / "+items.length+" luonnosta";
-    $("browseLabel").textContent="Selaa ja hae ("+hits.length+")";
+    const found=hits.filter(t=>!t.mergedInto).length;
+    $("matches").textContent=hits.length===items.length?"Kaikki "+total+" luonnosta":found+" / "+total+" luonnosta";
+    $("browseLabel").textContent="Selaa ja hae ("+found+")";
     $("clear").hidden=!$("query").value&&!$("topic").value;
   }
   function show(t,move=false,missing=false){
@@ -106,13 +108,16 @@ function start(data) {
     $("headline").textContent=t.title;
     $("version").dateTime=t.date;
     $("version").textContent=fmt(t.date);
-    $("chars").textContent=characters(t)+" merkkiä";
+    $("chars").textContent=t.mergedInto?"":characters(t)+" merkkiä";
+    $("mark").textContent=t.mergedInto?"Yhdistetty":"Luonnos";
+    $("openSelector").hidden=$("references").hidden=!!t.mergedInto;
     $("category").textContent=t.topic;
     $("copyLabel").textContent="Kopioi linkki";
     $("address").hidden=true;
     $("body").replaceChildren(...t.paragraphs.map(p=>{
       const el=document.createElement("p");el.textContent=p;return el;
     }));
+    if(t.mergedInto)$("body").append(link("#"+t.mergedInto,"Avaa "+t.mergedInto));
     $("observations").replaceChildren(...t.observations.map(id=>{
       const a=link("../#"+id,id);a.append(icon("arrow"));return a;
     }));

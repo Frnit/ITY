@@ -74,13 +74,13 @@
 <div id="sheet">
 <div id="noMatch" hidden><h2>Ei osumia</h2><p>Kokeile toista hakusanaa tai muuta aihepiiriä.</p><button id="all" class="text">Näytä kaikki luonnokset</button></div>
 <article id="story" aria-labelledby="headline">
-<div class="kicker"><span class="draftMark">Luonnos</span><span id="uut"></span><span id="category"></span></div>
+<div class="kicker"><span class="draftMark" id="mark">Luonnos</span><span id="uut"></span><span id="category"></span></div>
 <h2 id="headline" tabindex="-1"></h2>
 <div class="storymeta"><time id="version"></time><span id="chars"></span><button type="button" id="copy"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.6 1.6M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.6-1.6"/></svg><span id="copyLabel" role="status">Kopioi linkki</span></button></div>
 <input id="address" readonly hidden aria-label="Kopioitava linkki">
 <div id="body"></div>
 <a id="openSelector" href="../koosta/">Avaa uutisvalitsimessa <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-<section class="references">
+<section class="references" id="references">
 <h3>Jutun lähteet</h3>
 <ul id="originals"></ul>
 <div class="related"><span>Lähdetaulukossa</span><div id="observations"></div></div>
@@ -96,5 +96,5 @@
 <div id="failure" hidden><h2>Luonnoksia ei saatu avattua</h2><p>Päivitä sivu tai <a href="../uutiset.json">avaa aineisto erikseen</a>.</p></div>
 </main>
 <footer class="wrap"><span>ITY &nbsp; / &nbsp; 1/2027</span><span>Ilmapuolustuksen uutisia</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
-<script src="../../assets/uutiset.js?v=768e7506e8"></script>
+<script src="../../assets/uutiset.js?v=3c15f37303"></script>
 </body></html>
