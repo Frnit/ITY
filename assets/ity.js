@@ -191,7 +191,7 @@ function start(data){
  sorts();filter();paint();window.addEventListener("hashchange",locate);
  if(location.hash)locate();
  // Hakemisto toimii myös silloin, kun luonnostiedostoa ei saada ladattua.
- fetch('./uutiset.json').then(r=>r.ok?r.json():null).then(news=>{
+ fetch('./uutiset.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(news=>{
    if(!news||news.issue!==data.issue||!Array.isArray(news.items))return;
    for(const t of news.items){
      if(!/^UUT-\d{3,6}$/.test(t.id)||!Array.isArray(t.observations))continue;
@@ -211,4 +211,4 @@ function start(data){
  }).catch(()=>{});
 }
 function fail(err){$("failure").hidden=false;$("stamp").textContent="Lataus epäonnistui";$("app").hidden=true;console.error(err)}
-fetch("./lahteet.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>start(data)).catch(fail);
+fetch("./lahteet.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>start(data)).catch(fail);

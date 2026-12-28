@@ -9,9 +9,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
 <title>Uutisvalitsin · ITY 1/2027</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../assets/ity.css">
-<link rel="stylesheet" href="../../assets/uutiset.css">
-<link rel="stylesheet" href="../../assets/koosta.css">
+<link rel="stylesheet" href="../../assets/ity.css?v=160b6b25be">
+<link rel="stylesheet" href="../../assets/uutiset.css?v=237813bf0d">
+<link rel="stylesheet" href="../../assets/koosta.css?v=96213dda11">
 </head>
 <body class="news compose">
 <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
@@ -53,6 +53,7 @@
 <section id="help" hidden>
 <h2>Näin kokoat uutiset</h2>
 <p>Rastita uutiset ja avaa jutut nuolesta tarkistaaksesi tekstit ja lähteet. Kooste noudattaa valintajärjestystä. Voit vaihtaa järjestystä ylös- ja alasnuolilla. Muokkaa otsikko ja ingressi vastaamaan valintaasi.</p>
+<p>Järjestä luettelo painamalla sen yläpuolella olevaa sarakkeen nimeä. Toinen painallus kääntää järjestyksen. Koosteen järjestys ei muutu, mutta <b>Valitse näkyvät</b> lisää uutiset näkyvässä järjestyksessä.</p>
 <p><b>Leipätekstin</b> pituuteen lasketaan kappaleet välilyönteineen. <b>Lehteen</b> lasketaan lisäksi väliotsikot sekä yhteinen otsikko ja ingressi kerran. Tunnisteet, UUT-numerot, rivinvaihdot ja lähteet jäävät laskennan ulkopuolelle. Laskuri käyttää Unicode-merkkejä NFC-muodossa. Noin 16 000 merkkiä ja 8–15 uutista ovat suuntaa antavia tavoitteita.</p>
 <p><b>Työversio</b> säilyttää UUT-tunnukset. <b>Word-malliin</b> tuotettu teksti jättää ne pois ja rajaa ingressin 100 merkkiin. Molemmissa tiedostoissa on kirjoittajaohjeen mukaiset tekstitunnisteet. TXT on välivaihe. Tarkista tiedot, lähteet ja teksti ennen kuin viimeistelet jutut lehden Word-mallissa.</p>
 <p><b>Lisäaiheissa</b> näkyvät lähdetaulukon havainnot, joihin nykyiset luonnokset eivät viittaa. Voit ladata niistä erillisen listan jatkotyötä varten. Kun havainto saa ensimmäisen viittauksensa, se poistuu lisäaiheista.</p>
@@ -74,6 +75,7 @@
 </div>
 <div id="subset" hidden></div>
 <div class="tools"><span id="results" role="status"></span><button class="text" id="clear" hidden>Poista rajaukset</button><button class="text" id="selectAll">Valitse näkyvät</button><label class="only"><input type="checkbox" id="only"> Vain valitut</label></div>
+<div class="columns" id="columns" role="group" aria-label="Järjestä luettelo"><button type="button" data-sort="id">Tunnus<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="date">Päiväys<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="topic">Aihepiiri<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="title">Otsikko<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="chars">Merkit<svg aria-hidden="true"><use href="#updown"/></svg></button></div>
 <div id="rows"></div>
 <p id="empty" hidden>Ei osumia. Kokeile toista hakua tai poista rajaus.</p>
 </section>
@@ -119,5 +121,5 @@
 <pre id="previewText"></pre>
 <button class="primary" id="downloadPreview">Lataa TXT</button>
 </dialog>
-<script src="../../assets/koosta.js"></script>
+<script src="../../assets/koosta.js?v=2289f0805a"></script>
 </body></html>

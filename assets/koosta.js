@@ -63,7 +63,7 @@ function collect(news, sources) {
     throw Error("Väärä tai tyhjä aineisto");
   const entries = new Map(), used = new Set(), stories = [], ideas = [];
   const allIds = new Set(sources.entries.map(s => s.id));
-  const add = (t,list) => {
+  const add = (t,list,day) => {
     if (entries.has(t.id) || !plain(t.title) || !plain(t.topic)) throw Error("Virhe aineistossa");
     for (const l of t.links) {
       const url = new URL(l.url);
@@ -72,7 +72,7 @@ function collect(news, sources) {
     }
     const terms = fold([t.id,t.title,t.topic,...t.observations,...t.paragraphs,
       ...t.links.map(l=>l.label)].join(" "));
-    const record = {t,terms,version:JSON.stringify(t),complete:t.links.length>0 &&
+    const record = {t,terms,day,version:JSON.stringify(t),complete:t.links.length>0 &&
       t.observations.length>0 && t.observations.every(id => allIds.has(id))};
     entries.set(t.id,record);
     list.push(record);
@@ -81,14 +81,14 @@ function collect(news, sources) {
     if (!isNews(t.id) || !t.paragraphs.length || !t.paragraphs.every(plain) ||
         !t.observations.every(isSource)) throw Error("Luonnos");
     t.observations.forEach(id => used.add(id));
-    add(t, stories);
+    add(t, stories, t.date);
   }
   for (const e of sources.entries.slice().reverse()) {
     if (!isSource(e.id)) throw Error("Havainto");
     if (used.has(e.id)) continue;
     add({id:e.id,title:e.label,topic:sources.subjects[e.subject],paragraphs:[],observations:[e.id],
       date:(e.flag==="arvio" ? "Arvio " : "") + (e.dates.map(date).join(", ") || "Aika avoin"),
-      links:e.links.map(k => ({label:sources.sources[k].name,url:sources.sources[k].url}))}, ideas);
+      links:e.links.map(k => ({label:sources.sources[k].name,url:sources.sources[k].url}))}, ideas, e.dates.slice().sort().at(-1) || "");
   }
   return {entries,stories,ideas,used};
 }
@@ -129,6 +129,16 @@ function start(data) {
   const picks = {stories:new Map(),ideas:new Map()};
   let mode = "stories", selected = picks.stories, file, refs;
   const workTitle = $("headline"), lead = $("lead");
+  // Lajittelu toimii kuten lähdetaulukossa. Rivit, joilta päivä puuttuu, ovat aina viimeisinä.
+  const alpha = (a,b) => a.localeCompare(b,"fi",{sensitivity:"base",numeric:true});
+  const orders = {
+    id:() => 0,
+    date:(a,b) => alpha(a.day,b.day),
+    topic:(a,b) => alpha(a.t.topic,b.t.topic),
+    title:(a,b) => alpha(a.t.title,b.t.title),
+    chars:(a,b) => length(a.t)-length(b.t)
+  };
+  const sorting = {stories:{key:"id",descending:false},ideas:{key:"id",descending:true}};
   const marks = new Map();
   let subset = null;
   const storage = kind => "ITY127.koosta.1."+kind;
@@ -175,7 +185,21 @@ function start(data) {
     $(kind).onclick=()=>switchTo(kind);
   }
 
-  function makeRow({t,complete}) {
+  function arrange() {
+    const {key,descending}=sorting[mode], sign=descending ? -1 : 1;
+    lists[mode].sort((a,b)=>(key==="date" && !a.day-!b.day) || sign*(orders[key](a,b) || alpha(a.t.id,b.t.id)));
+    for (const button of $("columns").children) {
+      const active=button.dataset.sort===key;
+      button.hidden=button.dataset.sort==="chars" && mode==="ideas";
+      button.className=active ? (descending ? "descending" : "ascending") : "";
+      button.setAttribute("aria-pressed",String(active));
+      button.setAttribute("aria-label",button.textContent+(active ? (descending ? ", laskeva järjestys" : ", nouseva järjestys") : ""));
+      button.querySelector("use").setAttribute("href",active ? "#down" : "#updown");
+    }
+    $("rows").append(...lists[mode].map(({t})=>marks.get(t.id).row));
+  }
+
+  function makeRow({t,complete,day}) {
     const id = t.id;
     const newsItem = isNews(id);
     const row = el("article",undefined,"pick");
@@ -187,7 +211,7 @@ function start(data) {
     box.onchange=() => toggle(id,box.checked);
     const copy=el("span"), meta=el("span",undefined,"meta");
     meta.append(el("b",id),el("span",t.topic));
-    if (newsItem) meta.append(el("span",number(length(t))+" merkkiä","size"));
+    meta.append(el("span",(day ? (t.date.startsWith("Arvio ") ? "Arvio " : "")+date(day) : "Päivä puuttuu")+(newsItem ? " · "+number(length(t))+" merkkiä" : ""),"size"));
     copy.append(meta,el("span",t.title,"title"));
     if (!complete) copy.append(el("span","Lähdeviite puuttuu","warning"));
     label.append(box,copy);
@@ -266,6 +290,7 @@ function start(data) {
     $("query").value="";
     $("only").checked=false;
     $("rows").replaceChildren(...lists[mode].map(makeRow));
+    arrange();
     refresh();
   }
 
@@ -382,10 +407,17 @@ function start(data) {
 
   $("query").oninput=$("topic").onchange=$("only").onchange=filter;
   $("selectAll").onclick=()=>{
-    for (const [id,{row}] of marks) {
-      if (!row.hidden && !selected.has(id)) selected.set(id,entries.get(id).version);
+    for (const {t:{id}} of lists[mode]) {
+      if (!marks.get(id).row.hidden && !selected.has(id)) selected.set(id,entries.get(id).version);
     }
     refresh(true);
+  };
+  $("columns").onclick=event=>{
+    const button=event.target.closest("button");
+    if (!button) return;
+    const {key,descending}=sorting[mode];
+    sorting[mode]={key:button.dataset.sort,descending:button.dataset.sort===key && !descending};
+    arrange();
   };
   $("clear").onclick=()=>{
     subset=null;
