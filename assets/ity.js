@@ -15,6 +15,11 @@ $("topLink").onclick=e=>{e.preventDefault();scrollTo(0,0)};
 function start(data){
  const {entries,types,subjects,sources}=data;
  const lookup=new Map(entries.map(e=>[e.id,e]));
+ // Sarakkeet: otsikko, luokka, nouseva ja laskeva lajittelu (arvot ovat samat kuin Järjestä-valikossa).
+ const columns={
+   obs:[["Tunnus","id","id","desc"],["Viitepäivä","date","old","new"],["Aihe","","az","za"],["Lähde","source","src","srcdesc"]],
+   refs:[["Lähde","pub","az","za"],["Viitepäivä","date","old","new"],["Havainto","","obsaz","obsza"],["Lähdetyyppi","cats","type","typedesc"]]
+ };
  let mode="obs",page=0,current="",results=[];
  const compare=(a,b)=>a.localeCompare(b,'fi',{sensitivity:'base',numeric:true});
  const sorted=obj=>Object.entries(obj).sort((a,b)=>compare(a[1],b[1]));
@@ -47,7 +52,8 @@ function start(data){
  function sorts(){
    const old=$("sort").value;
    $("sort").replaceChildren();
-   options("sort",[["new","Uusin päivä ensin"],["old","Vanhin päivä ensin"],["az",mode==="obs"?"Aihe A–Ö":"Julkaisija A–Ö"],...(mode==="obs"?[["id","Tunnus S001–"],["desc","Suurin tunnus ensin"]]:[["uses","Eniten havaintoja"]])]);
+   options("sort",[["new","Uusin päivä ensin"],["old","Vanhin päivä ensin"],...(mode==="obs"?[["az","Aihe A–Ö"],["za","Aihe Ö–A"],["src","Lähde A–Ö"],["srcdesc","Lähde Ö–A"],["id","Tunnus S001–"],["desc","Suurin tunnus ensin"]]
+     :[["az","Julkaisija A–Ö"],["za","Julkaisija Ö–A"],["obsaz","Havainto A–Ö"],["obsza","Havainto Ö–A"],["type","Lähdetyyppi A–Ö"],["typedesc","Lähdetyyppi Ö–A"],["uses","Eniten havaintoja"]])]);
    if(Array.from($("sort").options).some(o=>o.value===old))$("sort").value=old;
  }
  function filter(){
@@ -71,8 +77,11 @@ function start(data){
    $("obs").querySelector("span").textContent=tmp.length;
    $("refs").querySelector("span").textContent=bySource.size;
    results=mode==="obs"?tmp:Array.from(bySource.values());
+   const text={az:e=>e.label,src:e=>sources[e.match[0]].name,obsaz:e=>lookup.get(e.related[0]).label,type:e=>types[sources[e.id].kind]};
+   const reversed={za:"az",srcdesc:"src",obsza:"obsaz",typedesc:"type"};
+   const key=text[reversed[sort]||sort],dir=reversed[sort]?-1:1;
    results.sort((a,b)=>{
-     if(sort==="az")return compare(a.label,b.label)||compare(a.id,b.id);
+     if(key)return dir*compare(key(a),key(b))||compare(a.label,b.label)||compare(a.id,b.id);
      if(sort==="id")return compare(a.id,b.id);
      if(sort==="desc")return compare(b.id,a.id);
      if(sort==="uses")return b.related.length-a.related.length||compare(a.label,b.label);
@@ -120,11 +129,15 @@ function start(data){
    }
    return h+'</div></td></tr>';
  }
+ function heading([title,cls,asc,desc]){
+   const sort=$("sort").value,state=sort===asc?"ascending":sort===desc?"descending":"";
+   return '<th scope="col"'+(cls?' class="'+cls+'"':'')+(state?' aria-sort="'+state+'"':'')+'><button type="button" data-sort="'+(state==="ascending"?desc:asc)+'">'+title+icon(state?'down':'updown')+'</button></th>';
+ }
  function paint(){
    const isObs=mode==="obs";
    $("obs").setAttribute("aria-pressed",isObs);$("refs").setAttribute("aria-pressed",!isObs);
    const n=results.length,pages=Math.ceil(n/num),start=page*num;
-   $("head").innerHTML='<tr>'+(isObs?'<th class="id">Tunnus</th><th class="date">Viitepäivä</th><th>Aihe</th><th class="source">Lähde</th>':'<th class="pub">Lähde</th><th class="date">Viitepäivä</th><th>Havainto</th><th class="cats">Lähdetyyppi</th>')+'<th class="expand" aria-label="Lisätiedot"></th></tr>';
+   $("head").innerHTML='<tr>'+columns[mode].map(heading).join("")+'<th class="expand" aria-label="Lisätiedot"></th></tr>';
    $("list").innerHTML=results.slice(start,start+num).map(row).join("");
    $("amount").innerHTML=(n?'<b>'+(start+1)+'–'+Math.min(start+num,n)+'</b> / ':'')+n+(isObs?(n===1?' havainto':' havaintoa'):(n===1?' lähde':' lähdettä'));
    $("empty").hidden=!!n;$("pages").hidden=pages<=1;
@@ -155,6 +168,12 @@ function start(data){
    paint();const after=$(id).getBoundingClientRect().top;
    if(after<0||Math.abs(after-before)>100)$(id).scrollIntoView({block:"start"});
    if(wasClick)$(id).querySelector('button').focus({preventScroll:true});
+ };
+ $("head").onclick=event=>{
+   const button=event.target.closest("button");if(!button)return;
+   const index=button.parentElement.cellIndex;
+   $("sort").value=button.dataset.sort;update();
+   $("head").rows[0].cells[index].querySelector("button").focus({preventScroll:true});
  };
  $("prev").onclick=()=>goto(page-1);$("next").onclick=()=>goto(page+1);
  $("page").onchange=()=>goto(Number($("page").value));

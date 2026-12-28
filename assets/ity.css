@@ -48,6 +48,12 @@ table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;fon
 th{font-size:12px;color:#435d6e;letter-spacing:.9px;font-weight:680;text-transform:uppercase;background:#eaf0f4;padding:13px 14px}
 td{padding:16px 14px;vertical-align:middle;overflow-wrap:anywhere;border-top:1px solid #dfe7ed}
 th:first-child,td:first-child{padding-left:22px}th:last-child,td:last-child{padding-right:21px}
+thead th:not(.expand){padding:0}
+th.id,th.date{font:680 12px/1.5 "Segoe UI",system-ui,Arial,sans-serif;color:#435d6e}
+th button{width:100%;padding:13px 14px;justify-content:start;text-align:left;letter-spacing:inherit;text-transform:inherit;gap:5px}
+th:first-child button{padding-left:22px}th button:hover,th[aria-sort] button{color:var(--accent)}th button:hover{background:#dde8ed}
+th button:focus-visible{outline-offset:-3px}
+th button svg{width:14px;height:14px;opacity:.55}th[aria-sort] svg{opacity:1;stroke-width:2.6}th[aria-sort=ascending] svg{transform:rotate(180deg)}
 th.id{width:10%}th.date{width:15%}th.source{width:27%}th.expand{width:8%}th.pub{width:29%}th.cats{width:20%}
 .main:hover{background:#f7fbfa}.main.open{background:#eff8f6}.main{cursor:pointer}
 .id{font:600 14px/1.35 Consolas,"Courier New",monospace;color:#4f6979}.date{font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
@@ -78,7 +84,8 @@ footer span:first-child{font-weight:650}footer a{margin-left:auto}
 @media(max-width:980px){
 .filters{grid-template-columns:1fr 1fr}.ring{right:-135px;opacity:.5}
 th,td{padding:13px 10px}th:first-child,td:first-child{padding-left:14px}th:last-child,td:last-child{padding-right:14px}
-th.date{width:16%}.date{font-size:13px}.wrap{padding-inline:22px}.name{font-size:15px}
+th button{padding:13px 10px;letter-spacing:.3px;gap:3px}th:first-child button{padding-left:14px}
+th.id{width:13%}th.date{width:17%}.date{font-size:13px}.wrap{padding-inline:22px}.name{font-size:15px}
 }
 @media(max-width:730px){
 .wrap{padding-inline:16px}.ring{opacity:.28;right:-213px}
@@ -96,7 +103,7 @@ header .wrap{padding-bottom:23px}.dateline{font-size:13px;gap:9px}#status{paddin
 .search input{font-size:16px;padding-left:38px}.search svg{left:10px;width:19px}
 .tools{margin:11px 0 9px;font-size:13px}.order select{font-size:13px;padding-left:3px;padding-right:19px}
 .frame{border-radius:8px}
-table,tbody,td{display:block}thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+table,tbody,td{display:block}thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}thead button{visibility:hidden}
 .main{display:grid;grid-template-columns:auto 1fr 36px;grid-template-areas:'i d f' 't t f' 'l l l';padding:13px 14px 15px;gap:7px 12px;align-items:center;border-top:1px solid var(--line)}
 .main:first-child{border-top:none}.main.ref{grid-template-areas:'d d f' 'l l f' 't t t';grid-template-columns:auto minmax(0,1fr) 36px}
 .main td,.main td:first-child,.main td:last-child{padding:0;border:0;min-width:0}
