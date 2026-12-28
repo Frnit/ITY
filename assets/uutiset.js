@@ -31,7 +31,7 @@ $("topLink").onclick = e => {e.preventDefault();scrollTo(0,0);$("about").focus({
 
 function start(data) {
   if(data.issue !== "1/2027" || !data.items.length)throw Error("Aineisto");
-  const items = data.items.slice().sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id));
+  const items = data.items.slice();
   const terms = new Map();
   for(const t of items){
     if(!/^UUT-\d{3,6}$/.test(t.id) || terms.has(t.id) || !t.title ||
@@ -48,6 +48,17 @@ function start(data) {
   const topics = [...new Set(items.map(t=>t.topic))].sort((a,b)=>a.localeCompare(b,"fi"));
   topics.forEach(t=>$("topic").add(new Option(t,t)));
   let current, hits=items, timer;
+  const text = (a,b) => a.localeCompare(b,"fi",{sensitivity:"base",numeric:true});
+  const byId = (a,b) => text(a.id,b.id);
+  // Lajittelut: vertailu sekä nousevan ja laskevan järjestyksen nimi. Alkujärjestys on uusin ensin.
+  const orders = {
+    date:{compare:(a,b)=>text(a.date,b.date),names:["Vanhin ensin","Uusin ensin"]},
+    id:{compare:byId,names:["Pienin ensin","Suurin ensin"]},
+    title:{compare:(a,b)=>text(a.title,b.title),names:["A–Ö","Ö–A"]},
+    topic:{compare:(a,b)=>text(a.topic,b.topic),names:["A–Ö","Ö–A"],extra:t=>t.topic},
+    chars:{compare:(a,b)=>characters(a)-characters(b),names:["Lyhin ensin","Pisin ensin"],extra:t=>characters(t)+" merkkiä"}
+  };
+  let descending=true;
   const title = document.title;
 
   function browse(open) {
@@ -63,7 +74,8 @@ function start(data) {
     const labels = hits.map(t=>{
       const a = link("#"+t.id,"");
       const meta=document.createElement("span");
-      meta.textContent=t.id+"  ·  "+fmt(t.date);
+      const extra=orders[$("sort").value].extra;
+      meta.textContent=t.id+"  ·  "+fmt(t.date)+(extra?"  ·  "+extra(t):"");
       a.append(meta,document.createTextNode(t.title));
       if(t===current)a.setAttribute("aria-current","page");
       return a;
@@ -127,6 +139,16 @@ function start(data) {
       if(top<0||top>innerHeight*.45)$("reader").scrollIntoView({block:"start"});
     }
   }
+  function arrange(){
+    const {compare,names}=orders[$("sort").value],sign=descending?-1:1;
+    items.sort((a,b)=>sign*(compare(a,b)||byId(a,b)));
+    hits=items.filter(t=>hits.includes(t));
+    $("directionLabel").textContent=names[Number(descending)];
+    $("direction").setAttribute("aria-label",names[Number(descending)]+", käännä järjestys");
+    $("direction").classList.toggle("ascending",!descending);
+    if(current)show(current);else contents(false);
+    $("titles").scrollTop=0;
+  }
   function reset(){
     $("query").value="";$("topic").value="";hits=items;
   }
@@ -147,6 +169,8 @@ function start(data) {
     show(t,move,!t);
   }
   $("query").oninput=$("topic").onchange=filter;
+  $("sort").onchange=()=>{descending=$("sort").value==="date";arrange()};
+  $("direction").onclick=()=>{descending=!descending;arrange()};
   $("clear").onclick=()=>{reset();filter();$("query").focus()};
   $("all").onclick=()=>{reset();filter();browse(false)};
   $("titles").onclick=e=>{
@@ -175,6 +199,7 @@ function start(data) {
   };
   window.addEventListener("hashchange",()=>locate(true));
   $("reader").hidden=false;
+  arrange();
   locate(false);
 }
 fetch("../uutiset.json").then(r=>{
