@@ -1,7 +1,7 @@
 "use strict";
 
 const $ = id => document.getElementById(id);
-const issue = "1/2027", goal = 16000, base = "https://frnit.github.io/ITY/127/";
+let issue, goal, base, prefix, waiting;
 const embedded = $("edition");
 const cleanPage = embedded ? null : document.documentElement.cloneNode(true);
 const date = iso => iso.split("-").reverse().map(Number).join(".");
@@ -59,7 +59,7 @@ function download(name, text, type="text/plain") {
 }
 
 function collect(news, sources) {
-  if (news.issue !== issue || sources.issue !== issue || !news.items.length || !sources.entries.length)
+  if (news.issue !== issue || sources.issue !== issue || !sources.entries.length || (!news.items.length && !waiting))
     throw Error("Väärä tai tyhjä aineisto");
   const entries = new Map(), used = new Set(), stories = [], ideas = [];
   const allIds = new Set(sources.entries.map(s => s.id));
@@ -104,33 +104,36 @@ async function offline(data) {
     return response.text();
   };
   const assets = [...page.querySelectorAll('link[rel="stylesheet"],script[src]')];
-  await Promise.all(assets.map(async asset => {
-    if (asset.tagName === "LINK") {
-      asset.replaceWith(el("style",await read(asset.href)));
-    } else {
-      const info = el("script",JSON.stringify(data).replace(/</g,"\\u003c"));
-      info.id = "edition";
-      info.type = "application/json";
-      const code = await read(asset.src);
-      asset.replaceWith(info,el("script",code));
-    }
-  }));
+  const info = el("script",JSON.stringify(data).replace(/</g,"\\u003c"));
+  info.id = "edition";
+  info.type = "application/json";
+  page.querySelector("script[src]").before(info);
+  await Promise.all(assets.map(async asset => asset.replaceWith(asset.tagName === "LINK" ?
+    el("style",await read(asset.href)) : el("script",await read(asset.src)))));
   page.querySelector('meta[http-equiv]').content =
     "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'";
   for (const a of page.querySelectorAll("a[href]")) {
     if (a.hasAttribute("aria-current")) a.href="#top";
     else if (!a.getAttribute("href").startsWith("#")) a.href=new URL(a.getAttribute("href"),base+"koosta/").href;
   }
-  download("ITY127_uutisvalitsin.html","<!doctype html>\n"+page.outerHTML,"text/html");
+  download(prefix+"_uutisvalitsin.html","<!doctype html>\n"+page.outerHTML,"text/html");
 }
 
 function start(data) {
-  const [news,sources] = data;
+  const [settings,news,sources] = data;
+  ({issue,goal,base,prefix,waiting} = openIssue(settings));
+  if (waiting && news.issue===issue && sources.issue===issue && !news.items.length && !sources.entries.length) {
+    showWaiting("Valittavaa ei vielä ole","Valitsin avautuu, kun numeron "+issue+" lähdetaulukossa on ensimmäiset havainnot.");
+    return;
+  }
   const {entries,stories,ideas,used} = collect(news,sources);
   const lists = {stories,ideas};
   const picks = {stories:new Map(),ideas:new Map()};
   let mode = "stories", selected = picks.stories, file, refs;
   const workTitle = $("headline"), lead = $("lead");
+  workTitle.defaultValue = settings.title;
+  lead.defaultValue = settings.lead;
+  $("progress").max = goal;
   // Lajittelu toimii kuten lähdetaulukossa. Rivit, joilta päivä puuttuu, ovat aina viimeisinä.
   const alpha = (a,b) => a.localeCompare(b,"fi",{sensitivity:"base",numeric:true});
   const orders = {
@@ -143,7 +146,7 @@ function start(data) {
   const sorting = {stories:{key:"id",descending:false},ideas:{key:"id",descending:true}};
   const marks = new Map();
   let subset = null;
-  const storage = kind => "ITY127.koosta.1."+kind;
+  const storage = kind => prefix+".koosta.1."+kind;
   const packet = kind => ({
     schema:1,issue,kind,updated:{news:news.updated,sources:sources.updated},
     ...(kind==="stories" ? {title:workTitle.value,lead:lead.value} : {}),
@@ -368,12 +371,12 @@ function start(data) {
     $("review").hidden=!pending.length;
     $("review").textContent="Tarkista muuttuneet ja puuttuvat valinnat ennen lataamista ("+pending.join(", ")+").";
     if (isIdeas) {
-      file={name:"ITY127_aiheet.txt",text:refs};
+      file={name:prefix+"_aiheet.txt",text:refs};
       $("jump").textContent="Aiheet ("+selected.size+")";
     } else {
       const result=compose(items,title,intro,word);
       const {total}=result;
-      file={name:word ? "ITY127_Word-malliin.txt" : "ITY127_tyo.txt",text:result.text};
+      file={name:word ? prefix+"_Word-malliin.txt" : prefix+"_tyo.txt",text:result.text};
       $("bodyCount").textContent="Leipäteksti "+number(result.body);
       $("total").textContent=number(total);
       $("progress").value=total;
@@ -447,8 +450,8 @@ function start(data) {
   };
   $("close").onclick=()=>$("dialog").close();
   $("downloadPreview").onclick=$("download").onclick=()=>download(file.name,file.text);
-  $("refs").onclick=()=>download("ITY127_lahteet.txt",refs);
-  $("save").onclick=()=>download(mode==="stories" ? "ITY127_valinnat.json" : "ITY127_aihevalinnat.json",
+  $("refs").onclick=()=>download(prefix+"_lahteet.txt",refs);
+  $("save").onclick=()=>download(mode==="stories" ? prefix+"_valinnat.json" : prefix+"_aihevalinnat.json",
     JSON.stringify(packet(mode),null,2),"application/json");
   $("load").onclick=()=>$("file").click();
   $("file").onchange=async()=>{
@@ -468,7 +471,7 @@ function start(data) {
       filter();
       persist();
       $("message").textContent="Tiedostosta avattiin "+selected.size+" valintaa.";
-    } catch { $("message").textContent="Tiedosto ei kelpaa. Avaa numeron 1/2027 valintatiedosto (JSON)."; }
+    } catch { $("message").textContent="Tiedosto ei kelpaa. Avaa numeron "+issue+" valintatiedosto (JSON)."; }
   };
 
   $("stamp").textContent=(embedded ? "Offline · " : "")+"Luonnokset "+date(news.updated)+" · Lähteet "+date(sources.updated);
@@ -484,7 +487,7 @@ function start(data) {
     const id=location.hash.slice(1).toUpperCase();
     const ids=id.startsWith("AIHEET=") ? id.slice(7).split(",") : [];
     const limit=ids.length && ids.every(isSource) ? new Set(ids) : null;
-    switchTo(limit || id==="AIHEET" || (isSource(id) && entries.has(id)) ? "ideas" : "stories",limit);
+    switchTo(limit || !stories.length || id==="AIHEET" || (isSource(id) && entries.has(id)) ? "ideas" : "stories",limit);
     if (marks.has(id)) showRow(id);
   }
   openLink();
@@ -500,7 +503,7 @@ $("closeHelp").onclick=()=>{help(false);$("about").focus()};
 async function init() {
   try {
     const data=embedded ? JSON.parse(embedded.textContent) :
-      await Promise.all(["uutiset","lahteet"].map(async name=>{
+      await Promise.all(["numero","uutiset","lahteet"].map(async name=>{
         const response=await fetch("../"+name+".json",{cache:"no-cache"});
         if (!response.ok) throw Error("Lataus");
         return response.json();

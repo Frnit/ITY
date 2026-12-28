@@ -7,11 +7,11 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0d273b">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>Uutisvalitsin · ITY 1/2027</title>
+<title>Uutisvalitsin · ITY</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../assets/ity.css?v=5f6e919eab">
+<link rel="stylesheet" href="../../assets/ity.css?v=fa049b71e8">
 <link rel="stylesheet" href="../../assets/uutiset.css?v=237813bf0d">
-<link rel="stylesheet" href="../../assets/koosta.css?v=96213dda11">
+<link rel="stylesheet" href="../../assets/koosta.css?v=e7e9a307f4">
 </head>
 <body class="news compose">
 <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
@@ -39,7 +39,7 @@
 <circle cx="82" cy="-47" r="9" stroke="#8ff5d4"/><path d="m-133 51 9-12 8 12-8-4Z" fill="#9ad7d0"/>
 </g></svg></div>
 <div class="wrap">
-<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue">1/2027</span>
+<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue" data-issue></span>
 <button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Käyttöohje</button></div>
 <h1>Uutisvalitsin</h1>
 <div class="dateline"><span id="stamp">Ladataan aineistoa…</span><span id="status">Valinnat pysyvät selaimessasi</span></div>
@@ -54,13 +54,14 @@
 <h2>Näin kokoat uutiset</h2>
 <p>Rastita uutiset ja avaa jutut nuolesta tarkistaaksesi tekstit ja lähteet. Kooste noudattaa valintajärjestystä. Voit vaihtaa järjestystä ylös- ja alasnuolilla. Muokkaa otsikko ja ingressi vastaamaan valintaasi.</p>
 <p>Järjestä luettelo painamalla sen yläpuolella olevaa sarakkeen nimeä. Toinen painallus kääntää järjestyksen. Koosteen järjestys ei muutu, mutta <b>Valitse näkyvät</b> lisää uutiset näkyvässä järjestyksessä.</p>
-<p><b>Leipätekstin</b> pituuteen lasketaan kappaleet välilyönteineen. <b>Lehteen</b> lasketaan lisäksi väliotsikot sekä yhteinen otsikko ja ingressi kerran. Tunnisteet, UUT-numerot, rivinvaihdot ja lähteet jäävät laskennan ulkopuolelle. Laskuri käyttää Unicode-merkkejä NFC-muodossa. Noin 16 000 merkkiä ja 8–15 uutista ovat suuntaa antavia tavoitteita.</p>
+<p><b>Leipätekstin</b> pituuteen lasketaan kappaleet välilyönteineen. <b>Lehteen</b> lasketaan lisäksi väliotsikot sekä yhteinen otsikko ja ingressi kerran. Tunnisteet, UUT-numerot, rivinvaihdot ja lähteet jäävät laskennan ulkopuolelle. Laskuri käyttää Unicode-merkkejä NFC-muodossa. Noin <span data-goal></span> merkkiä ja <span data-stories></span> uutista ovat suuntaa antavia tavoitteita.</p>
 <p><b>Työversio</b> säilyttää UUT-tunnukset. <b>Word-malliin</b> tuotettu teksti jättää ne pois ja rajaa ingressin 100 merkkiin. Molemmissa tiedostoissa on kirjoittajaohjeen mukaiset tekstitunnisteet. TXT on välivaihe. Tarkista tiedot, lähteet ja teksti ennen kuin viimeistelet jutut lehden Word-mallissa.</p>
 <p><b>Lisäaiheissa</b> näkyvät lähdetaulukon havainnot, joihin nykyiset luonnokset eivät viittaa. Voit ladata niistä erillisen listan jatkotyötä varten. Kun havainto saa ensimmäisen viittauksensa, se poistuu lisäaiheista.</p>
 <p>Valinnat säilyvät tässä välilehdessä, jos selain sallii sen. Tallenna kumpikin lista omana JSON-tiedostonaan jatkaaksesi myöhemmin. Avatessasi tiedoston näet, mitkä valinnat ovat muuttuneet tai poistuneet. Voit ladata myös koko valitsimen ilman omia valintojasi ja avata sen ilman verkkoyhteyttä.</p>
 <button class="text" id="closeHelp">Sulje ohje</button>
 </section>
 <noscript><p>Uutisvalitsin tarvitsee JavaScriptin toimiakseen.</p></noscript>
+<section id="waiting" hidden><h2></h2><p></p></section>
 <section id="failure" hidden><h2>Aineistoa ei saatu avattua</h2><p>Päivitä sivu tai avaa <a href="../uutiset/">uutisluonnokset</a> erikseen.</p></section>
 <div id="workspace" hidden>
 <section id="pool" aria-label="Valitse aineisto" tabindex="-1">
@@ -82,8 +83,8 @@
 <aside id="basket" tabindex="-1" aria-labelledby="basketTitle">
 <div class="heading"><h2 id="basketTitle">Kooste <span id="qty"></span></h2><button class="text" id="resetList">Tyhjennä</button></div>
 <div id="meter" aria-live="polite">
-<div class="line"><strong id="total"></strong><span> / 16 000 merkkiä lehteen</span></div>
-<progress id="progress" max="16000" value="0" aria-label="Lehteen tuleva teksti"></progress>
+<div class="line"><strong id="total"></strong><span> / <span data-goal></span> merkkiä lehteen</span></div>
+<progress id="progress" value="0" aria-label="Lehteen tuleva teksti"></progress>
 <div class="line"><span id="bodyCount"></span><b id="balance"></b></div>
 </div>
 <p id="startHint"></p>
@@ -92,8 +93,8 @@
 <div id="common">
 <details id="editor" open>
 <summary>Otsikko ja ingressi <span id="leadSize"></span></summary>
-<label>Otsikko<input id="headline" value="Ilmapuolustuksen uutisia"></label>
-<label>Ingressi<textarea id="lead" rows="3">Eurooppa tilaa ohjuksia yhdessä. Ukrainassa talven iskut koettelevat ilmapuolustusta.</textarea></label>
+<label>Otsikko<input id="headline"></label>
+<label>Ingressi<textarea id="lead" rows="3"></textarea></label>
 </details>
 <fieldset>
 <legend>Tekstitiedoston muoto</legend>
@@ -115,11 +116,12 @@
 <button id="jump" class="primary"></button>
 </div>
 </main>
-<footer class="wrap"><span>ITY &nbsp; / &nbsp; 1/2027</span><button class="text" id="offline" hidden>Lataa valitsin offline-käyttöön</button><a href="#top">Sivun alkuun ↑</a></footer>
+<footer class="wrap"><span>ITY &nbsp; / &nbsp; <span data-issue></span></span><button class="text" id="offline" hidden>Lataa valitsin offline-käyttöön</button><a href="#top">Sivun alkuun ↑</a></footer>
 <dialog id="dialog" aria-labelledby="previewName">
 <div class="heading"><h2 id="previewName"></h2><button class="text" id="close">Sulje ✕</button></div>
 <pre id="previewText"></pre>
 <button class="primary" id="downloadPreview">Lataa TXT</button>
 </dialog>
-<script src="../../assets/koosta.js?v=02b53e164d"></script>
+<script src="../../assets/numero.js?v=911b7f9adb"></script>
+<script src="../../assets/koosta.js?v=38f8170468"></script>
 </body></html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0d273b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Ilmapuolustuksen lähteet · ITY</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/ity.css?v=fa049b71e8">
+<link rel="stylesheet" href="../assets/uutiset.css?v=237813bf0d">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="ext" viewBox="0 0 24 24"><path d="M7 17 18 6M8 6h10v10"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="updown" viewBox="0 0 24 24"><path d="m7 9 5-5 5 5M7 15l5 5 5-5"/></symbol>
+<symbol id="magn" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.15"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6Z"/></symbol>
+</svg>
+<header>
+<div class="ring" aria-hidden="true">
+<svg viewBox="0 0 550 300" width="550" height="300"><defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#88ccc8" stroke-opacity=".20"/></pattern>
+<linearGradient id="fan"><stop stop-color="#5dddd0" stop-opacity=".05"/><stop offset="1" stop-color="#5dddd0" stop-opacity=".26"/></linearGradient>
+</defs>
+<rect width="550" height="300" fill="url(#grid)"/>
+<g transform="translate(288 160)" stroke="#77c3bc" stroke-opacity=".40" fill="none">
+<circle r="48"/><circle r="95"/><circle r="140"/><circle r="186"/><circle r="190" stroke-dasharray="1 9"/><circle r="238"/>
+<path d="M0-160V160M-285 0H290M-171 171l342-342M-171-171l342 342" stroke-opacity=".25"/>
+<path d="M0 0 98-158A186 186 0 0 1 173-68Z" fill="url(#fan)" stroke="none"/>
+<path d="m0 0 173-68" stroke="#79f0db" stroke-opacity=".88"/>
+<g fill="#88edcf" stroke="none"><circle r="3"/><circle cx="82" cy="-47" r="3.5"/><circle cx="-112" cy="-83" r="3"/><circle cx="-46" cy="84" r="2.5"/><circle cx="135" cy="40" r="3"/></g>
+<circle cx="82" cy="-47" r="9" stroke="#8ff5d4"/><path d="m-133 51 9-12 8 12-8-4Z" fill="#9ad7d0"/>
+</g></svg></div>
+<div class="wrap">
+<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue" data-issue></span>
+<button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Tietoa koonnista</button></div>
+<h1>Ilmapuolustuksen lähteet</h1>
+<div class="dateline"><span id="stamp">Ladataan lähteitä…</span><span id="status"></span></div>
+<nav class="sections" aria-label="Numeron sisältö">
+<a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></svg>Lähdetaulukko</a>
+<a href="./uutiset/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20a2 2 0 0 1-2-2V4h15v14a2 2 0 0 0 4 0V8h-4M5 20h15M7 8h7M7 12h7M7 16h4"/></svg>Uutisluonnokset <span class="draftTotal" hidden></span></a>
+<a href="./koosta/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 12 3.5 3.5L17 9"/></svg>Uutisvalitsin</a>
+</nav>
+</div></header>
+<main class="wrap">
+
+<section id="help" hidden>
+<h2>Tietoa koonnista</h2>
+<p><a href="./uutiset/">Uutisluonnoksista</a> voit lukea keskeneräisiä juttuja ja tarkistaa niiden lähteet. Havainnon yhteydessä oleva UUT-tunnus avaa kyseisen luonnoksen. Tunnusta voi käyttää myös haussa.</p>
+<p>Tämä on numeron <span data-issue></span> valmistelussa kerätty lähdehakemisto. Se sisältää myös taustalähteitä varsinaisen seurantajakson ulkopuolelta. Aiheotsikot kuvaavat hakemiston sisältöä. Ne eivät ole alkuperäisjulkaisujen otsikoita eivätkä vahvistuksia tapahtumista.</p>
+<p><strong>Havainnot</strong> kokoaa samaa havaintoa koskevat julkaisut yhteen. Tunnus, esimerkiksi S054, pysyy samana. <strong>Lähteet</strong> näyttää kunkin verkko-osoitteen kerran ja luettelee siihen liittyvät havainnot. Avaa rivi nähdäksesi kaikki viitteet. Lähdelinkit avautuvat uuteen välilehteen.</p>
+<p><strong>Tiivistelmä</strong> avautuu havainnon riviltä ja on mukana haussa. Tiivistelmät on kirjoitettu seurannan muistiinpanoista. Useimpia ei ole vielä tarkistettu alkuperäislähteistä, joten varmista tiedot lähdelinkeistä.</p>
+<p><strong>Viitepäivä</strong> on havainnolle kirjattu lähdepäivä. Jos päiviä on useita, rivillä näkyy niistä uusin ja muut löytyvät lisätiedoista. Yksittäisen linkin julkaisupäivä voi olla eri, etenkin taustalähteillä. Kuukausihaku huomioi kaikki kirjatut päivät. Tähti (*) tarkoittaa arvioitua päivää. Viiva merkitsee puuttuvaa päiväystä.</p>
+<p>Järjestä taulukko painamalla sarakkeen otsikkoa. Toinen painallus kääntää järjestyksen. Samat järjestykset löytyvät myös taulukon yläpuolen valikosta, jota käytetään puhelimessa. Rivit, joilta päivä puuttuu, ovat päiväjärjestyksessä aina viimeisinä.</p>
+<p>Lähdetyyppi kuvaa julkaisukanavaa. Se ei ole arvio tiedon luotettavuudesta. Osa linkeistä voi edellyttää tilausta tai kirjautumista. Sisältö ja saatavuus voivat muuttua. Tämä on itsenäinen lähdekoonti.</p>
+<button type="button" class="text" id="closeHelp">Sulje ohje</button>
+</section>
+<noscript>Lähdetaulukko tarvitsee JavaScriptin. <a href="./lahteet.json">Avaa lähteet JSON-muodossa</a>.</noscript>
+<section id="app" hidden aria-label="Lähdehakemisto">
+<div class="tabs" role="group" aria-label="Selaustapa">
+<button id="obs" aria-pressed="true">Havainnot <span></span></button>
+<button id="refs" aria-pressed="false">Lähteet <span></span></button>
+<button class="text" id="reset">Tyhjennä rajaukset</button></div>
+<div class="filters">
+<label class="search"><svg><use href="#magn"/></svg><input id="q" type="search" placeholder="Hae aihetta, julkaisijaa tai tunnusta" aria-label="Haku" autocomplete="off" spellcheck="false"></label>
+<label class="sel"><select id="subject" aria-label="Aihepiiri"><option value="">Kaikki aihepiirit</option></select><svg><use href="#down"/></svg></label>
+<label class="sel"><select id="kind" aria-label="Lähdetyyppi"><option value="">Kaikki lähdetyypit</option></select><svg><use href="#down"/></svg></label>
+<label class="sel"><select id="month" aria-label="Julkaisukuukausi"><option value="">Kaikki kuukaudet</option></select><svg><use href="#down"/></svg></label>
+</div>
+<div class="tools"><div id="amount" role="status" aria-live="polite"></div><label class="sel order"><select id="sort" aria-label="Järjestä"></select><svg><use href="#down"/></svg></label></div>
+<div class="frame"><table aria-label="Hakutulokset"><thead id="head"></thead><tbody id="list"></tbody></table>
+<div id="empty" hidden><h2>Ei osumia</h2><p>Kokeile lyhyempää hakusanaa tai muuta rajauksia.</p><button class="text" id="clear">Näytä kaikki</button></div></div>
+<div class="pages" id="pages"><button id="prev" aria-label="Edellinen sivu"><svg><use href="#arrow"/></svg>Edellinen</button>
+<label class="sel"><select id="page" aria-label="Sivu"></select><svg><use href="#down"/></svg></label>
+<button id="next" aria-label="Seuraava sivu">Seuraava<svg><use href="#arrow"/></svg></button></div>
+</section>
+<section id="waiting" hidden><h2></h2><p></p></section>
+<div id="failure" hidden><h2>Aineistoa ei saatu avattua</h2><p>Päivitä sivu tai <a href="./lahteet.json">avaa aineisto erikseen</a>.</p></div>
+</main>
+<footer class="wrap"><span>ITY &nbsp; / &nbsp; <span data-issue></span></span><span>Koonti julkisista lähteistä</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
+<script src="../assets/numero.js?v=911b7f9adb"></script>
+<script src="../assets/ity.js?v=43449b201e"></script>
+</body></html>

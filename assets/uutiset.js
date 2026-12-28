@@ -29,8 +29,12 @@ $("about").onclick = () => help($("help").hidden);
 $("closeHelp").onclick = () => {help(false);$("about").focus()};
 $("topLink").onclick = e => {e.preventDefault();scrollTo(0,0);$("about").focus({preventScroll:true})};
 
-function start(data) {
-  if(data.issue !== "1/2027" || !data.items.length)throw Error("Aineisto");
+function start(settings,data) {
+  if(data.issue !== settings.issue || (!data.items.length && !settings.waiting))throw Error("Aineisto");
+  if(!data.items.length){
+    showWaiting("Luonnoksia ei vielä ole","Numeron "+settings.issue+" uutisluonnokset tulevat tälle sivulle, kun ensimmäiset jutut on kirjoitettu.");
+    return;
+  }
   const items = data.items.slice();
   const terms = new Map();
   for(const t of items){
@@ -97,7 +101,7 @@ function start(data) {
     contents(true);
     $("story").hidden=!t;
     $("noMatch").hidden=!!t;
-    document.title=t?t.title+" · "+t.id+" · ITY 1/2027":title;
+    document.title=t?t.title+" · "+t.id+" · ITY "+settings.issue:title;
     if(!t){
       $("noMatch").querySelector("h2").textContent=missing?"Luonnosta ei löytynyt":"Ei osumia";
       $("noMatch").querySelector("p").textContent=missing?"Tarkista linkin UUT-tunnus.":"Kokeile toista hakusanaa tai muuta aihepiiriä.";
@@ -213,9 +217,9 @@ function start(data) {
   arrange();
   locate(false);
 }
-fetch("../uutiset.json",{cache:"no-cache"}).then(r=>{
+Promise.all(["numero","uutiset"].map(name=>fetch("../"+name+".json",{cache:"no-cache"}).then(r=>{
   if(!r.ok)throw Error("Aineiston lataus");
   return r.json();
-}).then(start).catch(()=>{
+}))).then(([settings,data])=>start(openIssue(settings),data)).catch(()=>{
   $("reader").hidden=true;$("failure").hidden=false;$("stamp").textContent="Lataus epäonnistui";
 });

@@ -12,7 +12,13 @@ function help(show){$("help").hidden=!show;$("about").setAttribute("aria-expande
 $("about").onclick=()=>help($("help").hidden);
 $("closeHelp").onclick=()=>{help(false);$("about").focus()};
 $("topLink").onclick=e=>{e.preventDefault();scrollTo(0,0)};
-function start(data){
+function start(settings,data){
+ if(data.issue!==settings.issue)throw Error("Väärä numero");
+ if(!data.entries.length){
+   if(!settings.waiting)throw Error("Tyhjä aineisto");
+   showWaiting("Tiedonkeruu ei ole vielä alkanut",settings.waiting);
+   return;
+ }
  const {entries,types,subjects,sources}=data;
  const lookup=new Map(entries.map(e=>[e.id,e]));
  const drafts=new Map();
@@ -39,7 +45,7 @@ function start(data){
    e.dates.sort();e.date=e.dates.at(-1)||"";
    e.links.forEach(id=>allRefs[id].push(e.id));
    e.i=i;
-   entryText[e.id]=norm([e.id,"ITY127-"+e.id,e.label,subjects[e.subject],e.dates.map(fmt).join(" "),e.dates.join(' ')].join(" "));
+   entryText[e.id]=norm([e.id,settings.prefix+"-"+e.id,e.label,subjects[e.subject],e.dates.map(fmt).join(" "),e.dates.join(' ')].join(" "));
  });
  const months=Array.from(new Set(entries.flatMap(e=>e.dates.map(d=>d.slice(0,7))))).sort().reverse();
  options("subject",sorted(subjects));options("kind",sorted(types));
@@ -224,4 +230,5 @@ function start(data){
  }).catch(()=>{});
 }
 function fail(err){$("failure").hidden=false;$("stamp").textContent="Lataus epäonnistui";$("app").hidden=true;console.error(err)}
-fetch("./lahteet.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>start(data)).catch(fail);
+Promise.all(["numero","lahteet"].map(name=>fetch("./"+name+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})))
+  .then(([settings,data])=>start(openIssue(settings),data)).catch(fail);
