@@ -1,0 +1,25 @@
+{
+  "issue": "2/2027",
+  "updated": "2026-12-28",
+  "subjects": {
+    "H": "Hankinnat ja teollisuus",
+    "A": "Ilmavalvonta ja aluevalvonta",
+    "J": "Ohjukset ja järjestelmät",
+    "L": "Lennokintorjunta",
+    "U": "Ukrainan ilmapuolustus",
+    "V": "Avaruus ja satelliitit",
+    "Y": "Kansainvälinen yhteistyö",
+    "K": "Ilmaiskut ja infrastruktuuri",
+    "P": "Politiikka ja rahoitus"
+  },
+  "types": {
+    "O": "Viranomaiset ja järjestöt",
+    "E": "Yritykset ja tiedotteet",
+    "M": "Uutismedia",
+    "A": "Katsaukset ja analyysit",
+    "S": "Sosiaalinen media",
+    "X": "Muut julkaisut"
+  },
+  "entries": [],
+  "sources": {}
+}

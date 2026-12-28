@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0d273b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Uutisvalitsin · ITY</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/ity.css?v=fa049b71e8">
+<link rel="stylesheet" href="../../assets/uutiset.css?v=237813bf0d">
+<link rel="stylesheet" href="../../assets/koosta.css?v=e7e9a307f4">
+</head>
+<body class="news compose">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="ext" viewBox="0 0 24 24"><path d="M7 17 18 6M8 6h10v10"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="updown" viewBox="0 0 24 24"><path d="m7 9 5-5 5 5M7 15l5 5 5-5"/></symbol>
+<symbol id="magn" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.15"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6Z"/></symbol>
+</svg>
+<header>
+<div class="ring" aria-hidden="true">
+<svg viewBox="0 0 550 300" width="550" height="300"><defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#88ccc8" stroke-opacity=".20"/></pattern>
+<linearGradient id="fan"><stop stop-color="#5dddd0" stop-opacity=".05"/><stop offset="1" stop-color="#5dddd0" stop-opacity=".26"/></linearGradient>
+</defs>
+<rect width="550" height="300" fill="url(#grid)"/>
+<g transform="translate(288 160)" stroke="#77c3bc" stroke-opacity=".40" fill="none">
+<circle r="48"/><circle r="95"/><circle r="140"/><circle r="186"/><circle r="190" stroke-dasharray="1 9"/><circle r="238"/>
+<path d="M0-160V160M-285 0H290M-171 171l342-342M-171-171l342 342" stroke-opacity=".25"/>
+<path d="M0 0 98-158A186 186 0 0 1 173-68Z" fill="url(#fan)" stroke="none"/>
+<path d="m0 0 173-68" stroke="#79f0db" stroke-opacity=".88"/>
+<g fill="#88edcf" stroke="none"><circle r="3"/><circle cx="82" cy="-47" r="3.5"/><circle cx="-112" cy="-83" r="3"/><circle cx="-46" cy="84" r="2.5"/><circle cx="135" cy="40" r="3"/></g>
+<circle cx="82" cy="-47" r="9" stroke="#8ff5d4"/><path d="m-133 51 9-12 8 12-8-4Z" fill="#9ad7d0"/>
+</g></svg></div>
+<div class="wrap">
+<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue" data-issue></span>
+<button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Käyttöohje</button></div>
+<h1>Uutisvalitsin</h1>
+<div class="dateline"><span id="stamp">Ladataan aineistoa…</span><span id="status">Valinnat pysyvät selaimessasi</span></div>
+<nav class="sections" aria-label="Numeron sisältö">
+<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></svg>Lähdetaulukko</a>
+<a href="../uutiset/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20a2 2 0 0 1-2-2V4h15v14a2 2 0 0 0 4 0V8h-4M5 20h15M7 8h7M7 12h7M7 16h4"/></svg>Uutisluonnokset</a>
+<a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 12 3.5 3.5L17 9"/></svg>Uutisvalitsin</a>
+</nav>
+</div></header>
+<main class="wrap">
+<section id="help" hidden>
+<h2>Näin kokoat uutiset</h2>
+<p>Rastita uutiset ja avaa jutut nuolesta tarkistaaksesi tekstit ja lähteet. Kooste noudattaa valintajärjestystä. Voit vaihtaa järjestystä ylös- ja alasnuolilla. Muokkaa otsikko ja ingressi vastaamaan valintaasi.</p>
+<p>Järjestä luettelo painamalla sen yläpuolella olevaa sarakkeen nimeä. Toinen painallus kääntää järjestyksen. Koosteen järjestys ei muutu, mutta <b>Valitse näkyvät</b> lisää uutiset näkyvässä järjestyksessä.</p>
+<p><b>Leipätekstin</b> pituuteen lasketaan kappaleet välilyönteineen. <b>Lehteen</b> lasketaan lisäksi väliotsikot sekä yhteinen otsikko ja ingressi kerran. Tunnisteet, UUT-numerot, rivinvaihdot ja lähteet jäävät laskennan ulkopuolelle. Laskuri käyttää Unicode-merkkejä NFC-muodossa. Noin <span data-goal></span> merkkiä ja <span data-stories></span> uutista ovat suuntaa antavia tavoitteita.</p>
+<p><b>Työversio</b> säilyttää UUT-tunnukset. <b>Word-malliin</b> tuotettu teksti jättää ne pois ja rajaa ingressin 100 merkkiin. Molemmissa tiedostoissa on kirjoittajaohjeen mukaiset tekstitunnisteet. TXT on välivaihe. Tarkista tiedot, lähteet ja teksti ennen kuin viimeistelet jutut lehden Word-mallissa.</p>
+<p><b>Lisäaiheissa</b> näkyvät lähdetaulukon havainnot, joihin nykyiset luonnokset eivät viittaa. Voit ladata niistä erillisen listan jatkotyötä varten. Kun havainto saa ensimmäisen viittauksensa, se poistuu lisäaiheista.</p>
+<p>Valinnat säilyvät tässä välilehdessä, jos selain sallii sen. Tallenna kumpikin lista omana JSON-tiedostonaan jatkaaksesi myöhemmin. Avatessasi tiedoston näet, mitkä valinnat ovat muuttuneet tai poistuneet. Voit ladata myös koko valitsimen ilman omia valintojasi ja avata sen ilman verkkoyhteyttä.</p>
+<button class="text" id="closeHelp">Sulje ohje</button>
+</section>
+<noscript><p>Uutisvalitsin tarvitsee JavaScriptin toimiakseen.</p></noscript>
+<section id="waiting" hidden><h2></h2><p></p></section>
+<section id="failure" hidden><h2>Aineistoa ei saatu avattua</h2><p>Päivitä sivu tai avaa <a href="../uutiset/">uutisluonnokset</a> erikseen.</p></section>
+<div id="workspace" hidden>
+<section id="pool" aria-label="Valitse aineisto" tabindex="-1">
+<div class="tabs">
+<button id="stories" aria-pressed="true">Luonnokset <span></span></button>
+<button id="ideas" aria-pressed="false">Lisäaiheet <span></span></button>
+</div>
+<p id="ideaIntro" hidden>Näihin havaintoihin ei vielä viitata luonnoksissa. Samasta aiheesta voi olla useita havaintoja. Kerää kiinnostavat aiheet omalle listalleen.</p>
+<div class="filters">
+<label class="search"><svg aria-hidden="true"><use href="#magn"/></svg><input id="query" type="search" aria-label="Haku" placeholder="Hae sanaa tai tunnusta"></label>
+<label class="sel"><select id="topic" aria-label="Aihepiiri"></select><svg aria-hidden="true"><use href="#down"/></svg></label>
+</div>
+<div id="subset" hidden></div>
+<div class="tools"><span id="results" role="status"></span><button class="text" id="clear" hidden>Poista rajaukset</button><button class="text" id="selectAll">Valitse näkyvät</button><label class="only"><input type="checkbox" id="only"> Vain valitut</label></div>
+<div class="columns" id="columns" role="group" aria-label="Järjestä luettelo"><button type="button" data-sort="id">Tunnus<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="date">Päiväys<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="topic">Aihepiiri<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="title">Otsikko<svg aria-hidden="true"><use href="#updown"/></svg></button><button type="button" data-sort="chars">Merkit<svg aria-hidden="true"><use href="#updown"/></svg></button></div>
+<div id="rows"></div>
+<p id="empty" hidden>Ei osumia. Kokeile toista hakua tai poista rajaus.</p>
+</section>
+<aside id="basket" tabindex="-1" aria-labelledby="basketTitle">
+<div class="heading"><h2 id="basketTitle">Kooste <span id="qty"></span></h2><button class="text" id="resetList">Tyhjennä</button></div>
+<div id="meter" aria-live="polite">
+<div class="line"><strong id="total"></strong><span> / <span data-goal></span> merkkiä lehteen</span></div>
+<progress id="progress" value="0" aria-label="Lehteen tuleva teksti"></progress>
+<div class="line"><span id="bodyCount"></span><b id="balance"></b></div>
+</div>
+<p id="startHint"></p>
+<div id="review" role="alert" hidden></div>
+<ol id="order" aria-label="Valintajärjestys"></ol>
+<div id="common">
+<details id="editor" open>
+<summary>Otsikko ja ingressi <span id="leadSize"></span></summary>
+<label>Otsikko<input id="headline"></label>
+<label>Ingressi<textarea id="lead" rows="3"></textarea></label>
+</details>
+<fieldset>
+<legend>Tekstitiedoston muoto</legend>
+<label><input type="radio" name="format" id="work" checked>Työversio</label>
+<label><input type="radio" name="format" id="word">Word-malliin</label>
+</fieldset>
+<p id="formatNote"></p>
+</div>
+<div id="validation" role="status" hidden></div>
+<div class="actions">
+<button class="secondary" id="preview">Esikatsele</button>
+<button class="primary" id="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Lataa TXT</span></button>
+</div>
+<button class="text" id="refs">Lataa lähdeluettelo (TXT)</button>
+<div class="files"><button class="text" id="save">Tallenna valinnat</button><button class="text" id="load">Avaa valinnat</button><input id="file" type="file" hidden accept=".json,application/json"></div>
+<div id="message" role="status"></div>
+<button id="backList" class="text">↑ Takaisin listaan</button>
+</aside>
+<button id="jump" class="primary"></button>
+</div>
+</main>
+<footer class="wrap"><span>ITY &nbsp; / &nbsp; <span data-issue></span></span><button class="text" id="offline" hidden>Lataa valitsin offline-käyttöön</button><a href="#top">Sivun alkuun ↑</a></footer>
+<dialog id="dialog" aria-labelledby="previewName">
+<div class="heading"><h2 id="previewName"></h2><button class="text" id="close">Sulje ✕</button></div>
+<pre id="previewText"></pre>
+<button class="primary" id="downloadPreview">Lataa TXT</button>
+</dialog>
+<script src="../../assets/numero.js?v=911b7f9adb"></script>
+<script src="../../assets/koosta.js?v=38f8170468"></script>
+</body></html>

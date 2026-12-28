@@ -7,9 +7,9 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0d273b">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>Ilmapuolustuksen lähteet · ITY 1/2027</title>
+<title>Ilmapuolustuksen lähteet · ITY</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/ity.css?v=5f6e919eab">
+<link rel="stylesheet" href="../assets/ity.css?v=fa049b71e8">
 <link rel="stylesheet" href="../assets/uutiset.css?v=237813bf0d">
 </head>
 <body>
@@ -38,7 +38,7 @@
 <circle cx="82" cy="-47" r="9" stroke="#8ff5d4"/><path d="m-133 51 9-12 8 12-8-4Z" fill="#9ad7d0"/>
 </g></svg></div>
 <div class="wrap">
-<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue">1/2027</span>
+<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue" data-issue></span>
 <button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Tietoa koonnista</button></div>
 <h1>Ilmapuolustuksen lähteet</h1>
 <div class="dateline"><span id="stamp">Ladataan lähteitä…</span><span id="status"></span></div>
@@ -53,7 +53,7 @@
 <section id="help" hidden>
 <h2>Tietoa koonnista</h2>
 <p><a href="./uutiset/">Uutisluonnoksista</a> voit lukea keskeneräisiä juttuja ja tarkistaa niiden lähteet. Havainnon yhteydessä oleva UUT-tunnus avaa kyseisen luonnoksen. Tunnusta voi käyttää myös haussa.</p>
-<p>Tämä on numeron 1/2027 valmistelussa kerätty lähdehakemisto. Se sisältää myös taustalähteitä varsinaisen seurantajakson ulkopuolelta. Aiheotsikot kuvaavat hakemiston sisältöä. Ne eivät ole alkuperäisjulkaisujen otsikoita eivätkä vahvistuksia tapahtumista.</p>
+<p>Tämä on numeron <span data-issue></span> valmistelussa kerätty lähdehakemisto. Se sisältää myös taustalähteitä varsinaisen seurantajakson ulkopuolelta. Aiheotsikot kuvaavat hakemiston sisältöä. Ne eivät ole alkuperäisjulkaisujen otsikoita eivätkä vahvistuksia tapahtumista.</p>
 <p><strong>Havainnot</strong> kokoaa samaa havaintoa koskevat julkaisut yhteen. Tunnus, esimerkiksi S054, pysyy samana. <strong>Lähteet</strong> näyttää kunkin verkko-osoitteen kerran ja luettelee siihen liittyvät havainnot. Avaa rivi nähdäksesi kaikki viitteet. Lähdelinkit avautuvat uuteen välilehteen.</p>
 <p><strong>Tiivistelmä</strong> avautuu havainnon riviltä ja on mukana haussa. Tiivistelmät on kirjoitettu seurannan muistiinpanoista. Useimpia ei ole vielä tarkistettu alkuperäislähteistä, joten varmista tiedot lähdelinkeistä.</p>
 <p><strong>Viitepäivä</strong> on havainnolle kirjattu lähdepäivä. Jos päiviä on useita, rivillä näkyy niistä uusin ja muut löytyvät lisätiedoista. Yksittäisen linkin julkaisupäivä voi olla eri, etenkin taustalähteillä. Kuukausihaku huomioi kaikki kirjatut päivät. Tähti (*) tarkoittaa arvioitua päivää. Viiva merkitsee puuttuvaa päiväystä.</p>
@@ -80,8 +80,10 @@
 <label class="sel"><select id="page" aria-label="Sivu"></select><svg><use href="#down"/></svg></label>
 <button id="next" aria-label="Seuraava sivu">Seuraava<svg><use href="#arrow"/></svg></button></div>
 </section>
+<section id="waiting" hidden><h2></h2><p></p></section>
 <div id="failure" hidden><h2>Aineistoa ei saatu avattua</h2><p>Päivitä sivu tai <a href="./lahteet.json">avaa aineisto erikseen</a>.</p></div>
 </main>
-<footer class="wrap"><span>ITY &nbsp; / &nbsp; 1/2027</span><span>Koonti julkisista lähteistä</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
-<script src="../assets/ity.js?v=12dbd72992"></script>
+<footer class="wrap"><span>ITY &nbsp; / &nbsp; <span data-issue></span></span><span>Koonti julkisista lähteistä</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
+<script src="../assets/numero.js?v=911b7f9adb"></script>
+<script src="../assets/ity.js?v=43449b201e"></script>
 </body></html>

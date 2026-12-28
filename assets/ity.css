@@ -19,7 +19,8 @@ h2{font-size:21px;margin:0 0 12px;line-height:1.3}
 .dateline{font-size:15px;gap:15px;color:#d0e3e7;flex-wrap:wrap}
 #stamp:before{content:"";display:inline-block;width:7px;height:7px;background:#74e1c0;border-radius:100%;margin-right:9px;vertical-align:2px}
 #status{border-left:1px solid #6c8492;padding-left:14px}
-#help,#private,#failure{margin-top:22px;border:1px solid var(--line);border-radius:8px;padding:22px 26px;background:#fff}
+#help,#private,#failure,#waiting{margin-top:22px;border:1px solid var(--line);border-radius:8px;padding:22px 26px;background:#fff}
+#waiting{margin-bottom:32px}
 #private{background:#fff5da;border-color:#e3c673}#private b{margin-right:8px}
 #help p{max-width:86ch;font-size:15px;margin:10px 0}
 a,.text{color:var(--accent);text-decoration:none;font-weight:600}
@@ -117,7 +118,7 @@ table,tbody,td{display:block}thead{position:absolute;clip-path:inset(100%);heigh
 .detail{display:block}.detail td:first-child{padding:0}.panel{padding:5px 15px 16px}
 .linkrow{display:block}.linkrow .tag{text-align:left;max-width:none}.out{font-size:14px}
 .pages{gap:12px;justify-content:space-between}.pages button{font-size:13px;padding:8px;gap:4px}.pages select{padding-left:0}
-#help,#private,#failure{padding:15px}dl{display:block}dd{margin:2px 0 12px}
+#help,#private,#failure,#waiting{padding:15px}dl{display:block}dd{margin:2px 0 12px}
 footer.wrap{gap:8px;flex-wrap:wrap;font-size:12px}footer span:nth-child(2){display:none}
 }
 @media(max-width:440px){#reset{font-size:0}#reset:after{content:"Nollaa";font-size:13px}.tabs{gap:12px}.dateline{font-size:12px}#status{border:0;padding:0}.order{max-width:51%}.main{column-gap:8px}.pages{gap:6px}.pages svg{width:14px}}
