@@ -1168,6 +1168,18 @@
       ]
     },
     {
+      "id": "UUT-041",
+      "mergedInto": "UUT-007",
+      "title": "Yhdistetty uutiseen UUT-007",
+      "date": "2026-12-28",
+      "topic": "Ukrainan ilmapuolustus",
+      "paragraphs": [
+        "Tämä luonnos on yhdistetty uutiseen UUT-007. Tunnusta UUT-041 ei käytetä uudelleen."
+      ],
+      "observations": [],
+      "links": []
+    },
+    {
       "id": "UUT-042",
       "title": "Viron puolustusministeri perää halvempia keinoja torjua satoja lennokkeja",
       "date": "2026-12-28",

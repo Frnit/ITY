@@ -219,7 +219,7 @@ function start(data){
      }
    }
    const total=document.querySelector('.draftTotal');
-   if(total){total.textContent=news.items.length;total.hidden=false}
+   if(total){total.textContent=news.items.filter(t=>!t.mergedInto).length;total.hidden=false}
    repaint();
  }).catch(()=>{});
 }

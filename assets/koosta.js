@@ -78,6 +78,8 @@ function collect(news, sources) {
     list.push(record);
   };
   for (const t of news.items) {
+    // Yhdistetty luonnos säilyy aineistossa vain, jotta sen tunnusta ei käytetä uudelleen.
+    if (t.mergedInto) continue;
     if (!isNews(t.id) || !t.paragraphs.length || !t.paragraphs.every(plain) ||
         !t.observations.every(isSource)) throw Error("Luonnos");
     t.observations.forEach(id => used.add(id));
