@@ -67,6 +67,7 @@ th.id{width:10%}th.date{width:15%}th.source{width:27%}th.expand{width:8%}th.pub{
 .open .fold{background:var(--accent);color:white;border-color:var(--accent)}.open .fold svg{transform:rotate(180deg)}
 .detail>td{padding:0;border-top:none}.panel{padding:6px 26px 20px max(24px,10%);background:#eff8f6;border-bottom:1px solid #c5ddd9}
 .detailshead{justify-content:space-between;gap:14px;color:#426466;font-size:13px;font-weight:600;margin:0 0 9px}
+.summary{font-size:16px;line-height:1.55;max-width:75ch;margin:0 0 14px;overflow-wrap:anywhere}
 .linkrow{padding-block:11px;gap:14px;border-top:1px solid #d1e4e0}.linkrow>div{min-width:0;flex:1}
 .linkrow .tag{font-size:13px;max-width:170px;text-align:right}.linkrow button{justify-content:start;text-align:left}
 .suburl{font-size:12px;overflow-wrap:anywhere}.back{color:var(--accent);font-weight:620}
