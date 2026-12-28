@@ -17,11 +17,16 @@ header .wrap:has(.sections){padding-bottom:0}
 .finder select{height:42px;width:100%;border:1px solid #bbcbd4;border-radius:7px;background:white}
 .finder .search input{height:43px;padding-left:40px}
 .finder .search svg{left:12px;width:18px}
+.sorter{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.finder .sorter .sel{margin-top:0}
+#direction{height:42px;border:1px solid #bbcbd4;border-radius:7px;background:white;font-size:15px;color:var(--accent);font-weight:600;white-space:nowrap}
+#direction:hover{background:var(--faint)}
+#direction svg{width:16px;height:16px;transform:rotate(90deg)}#direction.ascending svg{transform:rotate(-90deg)}
 .tally{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--muted);gap:8px;padding:16px 0 12px}
 #titles{overflow-y:auto;scrollbar-color:#b0c5cd transparent;scrollbar-width:thin;border-top:1px solid var(--line)}
 #titles a{display:block;color:var(--ink);font-size:16px;font-weight:600;line-height:1.36;letter-spacing:-.08px;padding:15px 20px 17px;border-bottom:1px solid #e0e8ec;overflow-wrap:anywhere}
 #titles a:last-child{border-bottom:0}
-#titles a span{display:block;color:var(--muted);font-size:12px;font-weight:550;letter-spacing:.35px;margin-bottom:5px;font-variant-numeric:tabular-nums;white-space:pre}
+#titles a span{display:block;color:var(--muted);font-size:12px;font-weight:550;letter-spacing:.35px;margin-bottom:5px;font-variant-numeric:tabular-nums;white-space:pre-wrap}
 #titles a:hover{background:#f4f8fa;text-decoration:none}
 #titles a[aria-current]{background:#e5f5f0;color:#004e47;box-shadow:inset 4px 0 var(--accent)}
 #titles a[aria-current] span{color:var(--accent)}
