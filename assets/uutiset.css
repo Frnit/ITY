@@ -95,7 +95,17 @@ header .wrap:has(.sections){padding-bottom:0}
  #sheet{padding-inline:14px}.sections .draftTotal{display:none}
  #copy{margin-left:0}#position{font-size:12px}.readnav svg{width:14px}
 }
+@media(max-width:540px){
+ .sections,.news .sections{gap:14px;justify-content:space-between}
+ .sections a svg,.sections .draftTotal{display:none}
+ .sections a{font-size:clamp(12px,3.55vw,15px)}
+}
+@media(max-width:365px){
+ .sections,.news .sections{gap:6px}
+ .sections a{font-size:11.5px}
+}
 @media print{
+ #openSelector{display:none}
  .sections,#rail,#copy,.readnav,#address,#help{display:none}
  #reader{display:block;margin:0}#sheet{border:0;box-shadow:none;padding:0}
  #body{font-size:12pt}.references{break-inside:avoid}

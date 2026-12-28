@@ -92,6 +92,7 @@ function start(data) {
       return;
     }
     $("uut").textContent=t.id;
+    $("openSelector").href="../koosta/#"+t.id;
     $("headline").textContent=t.title;
     $("version").dateTime=t.date;
     $("version").textContent=fmt(t.date);
