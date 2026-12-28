@@ -673,6 +673,7 @@
         "Lc51b4ec60d",
         "Lc8c2a62cc3",
         "L5a3f8da107",
+        "L9cdfcbc2aa",
         "L44f94e0392",
         "L0e7a039364",
         "L1ecfe2bf5f",
@@ -2822,6 +2823,7 @@
       ],
       "flag": "useita",
       "links": [
+        "Lbd63520076",
         "Lb82277a6ba",
         "Lce758c4ea1",
         "Lad73e7fc0c",
@@ -2830,8 +2832,7 @@
         "L0d5433c8f4",
         "L4b9a49e3e0",
         "Lab699dcf6f",
-        "L67e6bce500",
-        "Lbd63520076"
+        "L67e6bce500"
       ]
     },
     {
@@ -3135,7 +3136,7 @@
   "sources": {
     "L8a4d05b9b8": {
       "name": "Ruotsin puolustusvoimat · Mynewsdesk",
-      "kind": "E",
+      "kind": "O",
       "url": "https://www.mynewsdesk.com/forsvarsmakten/pressreleases/sweden-deploys-patriot-to-strengthen-natos-eastern-flank-3471049"
     },
     "Ldcb58e86dd": {
@@ -3433,6 +3434,11 @@
       "kind": "E",
       "url": "https://www.mesko.com.pl/aktualnosci/pioruny-beda-chronic-litwe-i-holandie-podpisano-kolejne-umowy-wykonawcze"
     },
+    "L9cdfcbc2aa": {
+      "name": "MESKO",
+      "kind": "E",
+      "url": "https://www.mesko.com.pl/aktualnosci/pgz-przekazuje-mesko-36875-mln-zl-produkcja-piorunow-wzrosnie-do-2500-zestawow-r"
+    },
     "L44f94e0392": {
       "name": "Liettuan puolustusmateriaalivirasto",
       "kind": "O",
@@ -3625,7 +3631,7 @@
     },
     "Lca4c737e53": {
       "name": "Ruotsin puolustusvoimat · Mynewsdesk",
-      "kind": "E",
+      "kind": "O",
       "url": "https://www.mynewsdesk.com/forsvarsmakten/pressreleases/swedish-patriot-air-defence-system-deployed-to-poland-3486476"
     },
     "L58b627c8bb": {
@@ -3795,7 +3801,7 @@
     },
     "L5e92300454": {
       "name": "Rajavartiolaitos · ePressi",
-      "kind": "E",
+      "kind": "O",
       "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-rakentaa-uutta-droonien-havainnointi-ja-torjuntakykya-yhdessa-teollisuuden-kanssa.html"
     },
     "Le3df8829a2": {
@@ -4300,7 +4306,7 @@
     },
     "L0d5433c8f4": {
       "name": "Rajavartiolaitos · ePressi",
-      "kind": "E",
+      "kind": "O",
       "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-tutkii-23.12.2026-tapahtunutta-epailtya-alueloukkausta.html?c=Laki"
     },
     "L4b9a49e3e0": {
@@ -4350,7 +4356,7 @@
     },
     "L71239ae1ca": {
       "name": "Rajavartiolaitos · ePressi",
-      "kind": "E",
+      "kind": "O",
       "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-on-aloittanut-tutkinnan-epaillysta-alueloukkauksesta-suomenlahdella.html"
     },
     "L8f5f928673": {
