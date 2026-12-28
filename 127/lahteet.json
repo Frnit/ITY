@@ -1652,7 +1652,8 @@
       ],
       "flag": "useita",
       "links": [
-        "Laf7b215f6d"
+        "Laf7b215f6d",
+        "L46a0399e18"
       ]
     },
     {
@@ -1676,7 +1677,8 @@
       ],
       "flag": "",
       "links": [
-        "L5e92300454"
+        "L5e92300454",
+        "L99ffa13ccd"
       ]
     },
     {
@@ -4607,6 +4609,16 @@
       "name": "Yhdysvaltain kongressi",
       "kind": "O",
       "url": "https://www.congress.gov/119/crec/2025/07/28/171/129/modified/CREC-2025-07-28-pt1-PgS4765-3.htm"
+    },
+    "L46a0399e18": {
+      "name": "Reuters · Internazionale",
+      "kind": "M",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war"
+    },
+    "L99ffa13ccd": {
+      "name": "Sensofusion · MFN",
+      "kind": "E",
+      "url": "https://www.mfn.se/ind/a/sensofusion/sisapiiritieto-sensofusion-osana-konsortiota-joka-toimittaa-droonien-havainnointi-ja-torjuntakykya-rajavartiolaitokselle-31a9b119"
     }
   }
 }
