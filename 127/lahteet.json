@@ -415,7 +415,8 @@
       ],
       "flag": "",
       "links": [
-        "Lf07f036679"
+        "Lf07f036679",
+        "Le20fa82d5d"
       ]
     },
     {
@@ -660,7 +661,8 @@
       ],
       "flag": "",
       "links": [
-        "L6297a3c653"
+        "L6297a3c653",
+        "Ldb6508191d"
       ]
     },
     {
@@ -700,7 +702,8 @@
         "La2abd33836",
         "Le76827beb3",
         "L60495684be",
-        "L00cc4cfc7f"
+        "L00cc4cfc7f",
+        "L8c29f23ab4"
       ]
     },
     {
@@ -844,7 +847,8 @@
       ],
       "flag": "",
       "links": [
-        "Lf1ef3bbe8a"
+        "Lf1ef3bbe8a",
+        "Laf90973597"
       ]
     },
     {
@@ -852,11 +856,13 @@
       "subject": "L",
       "label": "Puolan San-lennokintorjuntajärjestelmä",
       "dates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "flag": "",
       "links": [
-        "Lf12ee5be12"
+        "Lf12ee5be12",
+        "L0fca75ab42"
       ]
     },
     {
@@ -1659,7 +1665,8 @@
       "flag": "useita",
       "links": [
         "Laf7b215f6d",
-        "L46a0399e18"
+        "L46a0399e18",
+        "L7d9f9e0bbf"
       ]
     },
     {
@@ -2177,11 +2184,13 @@
       "subject": "H",
       "label": "Norjan NASAMS-ohjushankinnat",
       "dates": [
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-18"
       ],
       "flag": "",
       "links": [
-        "L682b748143"
+        "L682b748143",
+        "L1088954ee1"
       ]
     },
     {
@@ -2338,7 +2347,9 @@
       ],
       "flag": "",
       "links": [
-        "Laaed881d21"
+        "Laaed881d21",
+        "L9470791afb",
+        "L56edf1ecb4"
       ]
     },
     {
@@ -2715,7 +2726,8 @@
       ],
       "flag": "",
       "links": [
-        "L6b7437c821"
+        "L6b7437c821",
+        "Lcdabfd948e"
       ]
     },
     {
@@ -2980,7 +2992,8 @@
         "Le10fba1b3a",
         "L5d0253da3c",
         "L345a20a6ce",
-        "Lfdd284ce39"
+        "Lfdd284ce39",
+        "L2e89077290"
       ]
     },
     {
@@ -3038,7 +3051,8 @@
       "links": [
         "Lbe38385c5d",
         "L4ff047641e",
-        "L9f881c4147"
+        "L9f881c4147",
+        "Lef2867de47"
       ]
     },
     {
@@ -3053,7 +3067,8 @@
       "links": [
         "La216310c9a",
         "Lf6161616a1",
-        "L484fa532c0"
+        "L484fa532c0",
+        "La397a6a08d"
       ]
     },
     {
@@ -3081,7 +3096,8 @@
       "flag": "",
       "links": [
         "L48538114a5",
-        "L45644dad01"
+        "L45644dad01",
+        "L35bc6f4de3"
       ]
     },
     {
@@ -4655,6 +4671,76 @@
       "name": "Sensofusion · MFN",
       "kind": "E",
       "url": "https://www.mfn.se/ind/a/sensofusion/sisapiiritieto-sensofusion-osana-konsortiota-joka-toimittaa-droonien-havainnointi-ja-torjuntakykya-rajavartiolaitokselle-31a9b119"
+    },
+    "Ldb6508191d": {
+      "name": "Euromaidan Press",
+      "kind": "M",
+      "url": "https://euromaidanpress.com/2026/12/03/allies-fund-them-hegseth-hasnt-signed-40-patriot-missiles-for-ukraine-have-waited-since-august-sources-tell-reuters/"
+    },
+    "L7d9f9e0bbf": {
+      "name": "LB.ua",
+      "kind": "M",
+      "url": "https://en.lb.ua/news/2026/12/14/54442_zelenskyy_says_missile.html"
+    },
+    "L8c29f23ab4": {
+      "name": "Yhdysvaltain ulkoministeriö",
+      "kind": "O",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25"
+    },
+    "Lef2867de47": {
+      "name": "Al Jazeera",
+      "kind": "M",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+    },
+    "L1088954ee1": {
+      "name": "Norjan suurkäräjät",
+      "kind": "O",
+      "url": "https://stortinget.no/no/Saker-og-publikasjoner/Vedtak/Vedtak/Sak/?p=200537"
+    },
+    "L35bc6f4de3": {
+      "name": "Yhdysvaltain puolustushallinto",
+      "kind": "O",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+    },
+    "Le20fa82d5d": {
+      "name": "The Kyiv Independent",
+      "kind": "M",
+      "url": "https://kyivindependent.com/ukrainian-combat-lasers-intercept-russian-jet-powered-drone-for-first-time/"
+    },
+    "L2e89077290": {
+      "name": "RMF24",
+      "kind": "M",
+      "url": "https://www.rmf24.pl/index.php/regiony/lublin/news-gieran-5-spadl-kolo-hrubieszowa-byl-wyposazony-w-glowice-boj%2CnIdn%2C1031853"
+    },
+    "Lcdabfd948e": {
+      "name": "LB.ua",
+      "kind": "M",
+      "url": "https://en.lb.ua/news/2026/12/22/55754_reuters_nato_allies_deploy.html"
+    },
+    "L0fca75ab42": {
+      "name": "Puolan asevarusteluvirasto",
+      "kind": "O",
+      "url": "https://www.wojsko-polskie.pl/au/pdf/aktualnosci/komunikat-o-san/#page=1"
+    },
+    "L9470791afb": {
+      "name": "Radio Svoboda",
+      "kind": "M",
+      "url": "https://www.radiosvoboda.org/a/chekhiya-ukrayina-vidnosyny-posol-vasyl-zvarych-intervyu/33922794.html"
+    },
+    "L56edf1ecb4": {
+      "name": "ČT24",
+      "kind": "M",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kyjev-uzavrel-smlouvu-na-ctyri-letouny-l-39ng-skyfox-rekl-zvaryc-380627"
+    },
+    "Laf90973597": {
+      "name": "Interfax-Ukraine",
+      "kind": "M",
+      "url": "https://en.interfax.com.ua/news/general/1249357-amp.html"
+    },
+    "La397a6a08d": {
+      "name": "Yhdysvaltain puolustushallinto",
+      "kind": "O",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/"
     }
   }
 }
