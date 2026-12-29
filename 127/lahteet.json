@@ -3167,6 +3167,63 @@
         "L6a64aa36e9",
         "L28986eeb9b"
       ]
+    },
+    {
+      "id": "S250",
+      "subject": "J",
+      "label": "Norincon kerroksellinen ilmatorjunta Zhuhaissa",
+      "dates": [
+        "2026-12-10"
+      ],
+      "flag": "",
+      "links": [
+        "L2a5b3058c5",
+        "Ldcdaaf4066"
+      ]
+    },
+    {
+      "id": "S251",
+      "subject": "H",
+      "label": "Venäjän ilmatorjunnan vienti ja Hanoin messut",
+      "dates": [
+        "2026-12-10"
+      ],
+      "flag": "",
+      "links": [
+        "L6ae234dab9",
+        "Ld13c13ca34",
+        "L68b0309d9f",
+        "L4df5078073",
+        "Lf32147409a"
+      ]
+    },
+    {
+      "id": "S252",
+      "subject": "J",
+      "label": "Vietnamin 37 millimetrin tykkijärjestelmä",
+      "dates": [
+        "2026-12-14",
+        "2026-12-17"
+      ],
+      "flag": "",
+      "links": [
+        "L082d171baa",
+        "L516501621d"
+      ]
+    },
+    {
+      "id": "S253",
+      "subject": "H",
+      "label": "Intian viides S-400-järjestelmä",
+      "dates": [
+        "2026-09-11",
+        "2026-11-28"
+      ],
+      "flag": "",
+      "links": [
+        "Lf7a060315f",
+        "Lf45a722acc"
+      ]
     }
   ],
   "sources": {
@@ -4764,6 +4821,61 @@
       "name": "Yle",
       "kind": "M",
       "url": "https://yle.fi/a/74-20264280"
+    },
+    "L2a5b3058c5": {
+      "name": "TASS",
+      "kind": "M",
+      "url": "https://tass.ru/ekonomika/28401841"
+    },
+    "Ldcdaaf4066": {
+      "name": "The Star / RIA Novosti",
+      "kind": "M",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/china-unveils-microwave-weapon-for-countering-drone-swarms"
+    },
+    "L6ae234dab9": {
+      "name": "Kreml",
+      "kind": "O",
+      "url": "http://special.kremlin.ru/events/president/transcripts/81516"
+    },
+    "Ld13c13ca34": {
+      "name": "TASS",
+      "kind": "M",
+      "url": "https://tass.com/politics/2232991"
+    },
+    "L68b0309d9f": {
+      "name": "TASS",
+      "kind": "M",
+      "url": "https://tass.com/defense/2232319"
+    },
+    "L4df5078073": {
+      "name": "TASS",
+      "kind": "M",
+      "url": "https://tass.com/defense/2232291"
+    },
+    "Lf32147409a": {
+      "name": "Amalantra",
+      "kind": "X",
+      "url": "https://amalantra.ru/rosoboroneksport-na-vietnam-defence-expo-2026/"
+    },
+    "L082d171baa": {
+      "name": "Asian Military Review",
+      "kind": "M",
+      "url": "https://www.asianmilitaryreview.com/2026/12/videx-2026-vietnam-showcases-two-new-mobile-gun-based-air-defence-systems/"
+    },
+    "L516501621d": {
+      "name": "Army Recognition",
+      "kind": "M",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/vietnam-unveils-new-37mm-self-propelled-air-defense-system-to-counter-drones-and-low-flying-threats"
+    },
+    "Lf7a060315f": {
+      "name": "Indian Defence News",
+      "kind": "M",
+      "url": "https://www.indiandefensenews.in/2026/11/india-set-to-receive-final-s-400-air.html"
+    },
+    "Lf45a722acc": {
+      "name": "Kommersant",
+      "kind": "M",
+      "url": "https://www.kommersant.ru/doc/8941418"
     }
   }
 }

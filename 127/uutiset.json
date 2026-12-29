@@ -1435,6 +1435,91 @@
           "url": "https://yle.fi/a/74-20264280"
         }
       ]
+    },
+    {
+      "id": "UUT-052",
+      "title": "Norinco esitteli nelikerroksisen ilmatorjunnan",
+      "date": "2026-12-29",
+      "topic": "Ilmatorjuntaa idästä",
+      "paragraphs": [
+        "Kiinalainen asevalmistaja Norinco esitteli Zhuhain ilmailunäyttelyssä 7.–13.12. ilmatorjunnan ja lennokintorjunnan kokonaisuuden, jossa on neljä kerrosta. Rakenteesta kertoi venäläinen uutistoimisto TASS näyttelyosaston kaavion perusteella. Etäisyyksille ei löytynyt riippumatonta vahvistusta.",
+        "Uloimman Sky Dragon -kerroksen ilmoitetaan havaitsevan maalit enintään 380 kilometrin ja torjuvan ne enintään 100 kilometrin etäisyydeltä. Seuraava kerros, Sky Net, torjuu maaleja 20 kilometriin asti. Siihen kuuluu ohjuksia, 76 millimetrin tykki, laser ja mikroaaltoase HPM-3000. Kiinalaismedian mukaan mikroaaltoase tehoaa pieniin lennokkeihin yli kolmen kilometrin päähän.",
+        "Liikkuvia joukkoja suojaa Sky Sword, jonka torjuntaetäisyys on niin ikään 20 kilometriä. Ryhmätason Sky Dome häiritsee lennokkeja viiden kilometrin ja torjuu maaleja tulella kuuden kilometrin etäisyydelle asti. Sen välineisiin kuuluu kannettava laser."
+      ],
+      "observations": [
+        "S250"
+      ],
+      "links": [
+        {
+          "label": "TASS 10.12. · Norincon osasto, kerrokset ja etäisyydet (venäjäksi)",
+          "url": "https://tass.ru/ekonomika/28401841"
+        },
+        {
+          "label": "The Star / RIA Novosti 10.12. · mikroaaltoase HPM-3000",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/china-unveils-microwave-weapon-for-countering-drone-swarms"
+        }
+      ]
+    },
+    {
+      "id": "UUT-053",
+      "title": "Venäjä esitteli Hanoissa ilmatorjuntaa, jota se ei Putinin mukaan nyt vie",
+      "date": "2026-12-29",
+      "topic": "Ilmatorjuntaa idästä",
+      "paragraphs": [
+        "Venäjän asevientiyhtiö Rosoboronexport toi Hanoin puolustusmessuille 10.–13.12. Antidroonikupoliksi kutsutun lennokintorjunnan kokonaisuuden. Siihen kuuluvat Pantsir-SMD-E-ohjusjärjestelmä, olalta laukaistava Verba, 30 millimetrin Tsitadel-tykki ja häirintälaitteita. Yhtiön edustajan mukaan Pantsirin pieni TKB-1055-ohjus torjuu lennokkeja enintään seitsemän kilometrin etäisyydeltä. Järjestelmän suuremman ohjuksen kantama on 20 kilometriä.",
+        "Messujen avauspäivänä presidentti Vladimir Putin sanoi Iranista puhuessaan, ettei Venäjä toimita ilmatorjuntaa ulkomarkkinoille ennen kuin sen omat tarpeet on täytetty. Hän ei kertonut, koskeeko linjaus myös jo tehtyjä sopimuksia.",
+        "Intia odottaa yhä viidettä ja viimeistä vuonna 2018 tilaamaansa S-400-järjestelmää. Rosoboronexport lupasi syyskuussa täyttää sopimuksen vuonna 2026. Marraskuun lopun intialaistietojen mukaan järjestelmän odotetaan saapuvan helmikuuhun 2027 mennessä."
+      ],
+      "observations": [
+        "S251",
+        "S253"
+      ],
+      "links": [
+        {
+          "label": "Kreml 10.12. · Putinin lausunto, puhtaaksikirjoitus (venäjäksi)",
+          "url": "http://special.kremlin.ru/events/president/transcripts/81516"
+        },
+        {
+          "label": "TASS 10.12. · Pantsir-SMD-E:n ohjukset ja kantamat",
+          "url": "https://tass.com/defense/2232319"
+        },
+        {
+          "label": "Amalantra 11.12. · Antidroonikupolin kokoonpano (venäjäksi)",
+          "url": "https://amalantra.ru/rosoboroneksport-na-vietnam-defence-expo-2026/"
+        },
+        {
+          "label": "Kommersant 11.9. · Rosoboronexportin lupaus Intian toimituksista (venäjäksi)",
+          "url": "https://www.kommersant.ru/doc/8941418"
+        },
+        {
+          "label": "Indian Defence News 28.11. · viidennen S-400:n aikataulu",
+          "url": "https://www.indiandefensenews.in/2026/11/india-set-to-receive-final-s-400-air.html"
+        }
+      ]
+    },
+    {
+      "id": "UUT-054",
+      "title": "Vietnam asensi 37 millimetrin kaksoistykin kuorma-autoon",
+      "date": "2026-12-29",
+      "topic": "Ilmatorjuntaa idästä",
+      "paragraphs": [
+        "Vietnamilainen puolustusteknologiayhtiö Viettel esitteli Hanoin puolustusmessuilla 10.12. kuorma-auton alustalle asennetun 37 millimetrin kaksoistykin. Se on tarkoitettu lentokoneiden, helikopterien ja lennokkien torjuntaan. Army Recognitionin mukaan aseet pohjautuvat kiinalaiseen Type 65 -ilmatorjuntatykkiin. Esillä oli järjestelmän ainoa prototyyppi.",
+        "Täydessä kokoonpanossa yksi liikkuva tutka johtaisi kuutta ajoneuvoa. Maalia voidaan seurata tutkalla, optisilla antureilla tai molemmilla. Viettelin mukaan maalin lukituksesta tulen avaamiseen kuluu enintään neljä sekuntia.",
+        "Viettel esitteli myös John Cockerill Defencen kanssa kehitettävän 25 millimetrin lennokintorjuntatykin panssariajoneuvon alustalla. Sen asetorni oli vielä mallikappale."
+      ],
+      "observations": [
+        "S252"
+      ],
+      "links": [
+        {
+          "label": "Asian Military Review 17.12. · molemmat tykkijärjestelmät",
+          "url": "https://www.asianmilitaryreview.com/2026/12/videx-2026-vietnam-showcases-two-new-mobile-gun-based-air-defence-systems/"
+        },
+        {
+          "label": "Army Recognition 14.12. · 37 millimetrin järjestelmän tekniikka",
+          "url": "https://www.armyrecognition.com/news/army-news/2026/vietnam-unveils-new-37mm-self-propelled-air-defense-system-to-counter-drones-and-low-flying-threats"
+        }
+      ]
     }
   ]
 }
