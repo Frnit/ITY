@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "id": "UUT-001",
@@ -1410,6 +1410,29 @@
         {
           "label": "Army Recognition · Egyptin tilaus ja sen laajuus",
           "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt"
+        }
+      ]
+    },
+    {
+      "id": "UUT-051",
+      "title": "Suomi hankkii lennokintorjuntatutkia Alankomaista",
+      "date": "2026-12-29",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Puolustusministeri Antti Häkkänen valtuutti Puolustusvoimat hankkimaan lennokkien torjuntaan käytettävän tutkajärjestelmän. Puolustusministeriö kertoi päätöksestä 29.12. Järjestelmän toimittaa alankomaalainen Robin Radar Systems. Sopimuksen arvonlisäveroton arvo on noin 80 miljoonaa euroa.",
+        "Hankinta kuuluu ilmapuolustuksen taistelujärjestelmän kehittämisohjelmaan. Häkkäsen mukaan sen avulla voidaan nopeasti lisätä kykyä havaita ja torjua lennokkeja. Ministeriö ei kertonut tutkien tyyppiä, määrää tai toimitusaikaa."
+      ],
+      "observations": [
+        "S249"
+      ],
+      "links": [
+        {
+          "label": "Puolustusministeriö 29.12. · hankintavaltuutus, toimittaja ja hinta",
+          "url": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia"
+        },
+        {
+          "label": "Yle 29.12. · uutinen hankinnasta",
+          "url": "https://yle.fi/a/74-20264280"
         }
       ]
     }

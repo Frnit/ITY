@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "subjects": {
     "H": "Hankinnat ja teollisuus",
     "A": "Ilmavalvonta ja aluevalvonta",
@@ -3154,6 +3154,19 @@
         "Lb040b2439e",
         "La216310c9a"
       ]
+    },
+    {
+      "id": "S249",
+      "subject": "L",
+      "label": "Puolustusvoimien lennokintorjuntatutkien hankinta",
+      "dates": [
+        "2026-12-29"
+      ],
+      "flag": "",
+      "links": [
+        "L6a64aa36e9",
+        "L28986eeb9b"
+      ]
     }
   ],
   "sources": {
@@ -4741,6 +4754,16 @@
       "name": "Yhdysvaltain puolustushallinto",
       "kind": "O",
       "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/"
+    },
+    "L6a64aa36e9": {
+      "name": "Suomen puolustusministeriö",
+      "kind": "O",
+      "url": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia"
+    },
+    "L28986eeb9b": {
+      "name": "Yle",
+      "kind": "M",
+      "url": "https://yle.fi/a/74-20264280"
     }
   }
 }
