@@ -3223,6 +3223,39 @@
         "Lf7a060315f",
         "Lf45a722acc"
       ]
+    },
+    {
+      "id": "S254",
+      "subject": "L",
+      "label": "Ka-52-helikopterit lennokintorjunnassa",
+      "dates": [
+        "2026-12-13",
+        "2026-12-22"
+      ],
+      "flag": "",
+      "links": [
+        "L9bb79e7a8a",
+        "L5f60095b0a",
+        "La7477796aa"
+      ]
+    },
+    {
+      "id": "S255",
+      "subject": "J",
+      "label": "Kiinan GJ-12-lennokki ja KJ-600-tutkakone Zhuhaissa",
+      "dates": [
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-23"
+      ],
+      "flag": "",
+      "links": [
+        "L923e1aba24",
+        "L267273925c",
+        "Lf94e2e6e2c",
+        "Le7c3499e55",
+        "L25b4df0ddc"
+      ]
     }
   ],
   "sources": {
@@ -4870,6 +4903,46 @@
       "name": "Kommersant",
       "kind": "M",
       "url": "https://www.kommersant.ru/doc/8941418"
+    },
+    "L9bb79e7a8a": {
+      "name": "TASS",
+      "kind": "M",
+      "url": "https://tass.com/defense/2239253"
+    },
+    "L5f60095b0a": {
+      "name": "Militarnyi",
+      "kind": "M",
+      "url": "https://militarnyi.com/en/news/russians-confirm-loss-of-ka-52-helicopter/"
+    },
+    "La7477796aa": {
+      "name": "Technology.org",
+      "kind": "M",
+      "url": "https://www.technology.org/2026/12/13/russia-lost-yet-another-ka-52/"
+    },
+    "L923e1aba24": {
+      "name": "Xinhua",
+      "kind": "M",
+      "url": "https://en.people.cn/n3/2026/1208/c90000-20526994.html"
+    },
+    "Le7c3499e55": {
+      "name": "Xinhua",
+      "kind": "M",
+      "url": "https://en.people.cn/n3/2026/1210/c90000-20527836.html"
+    },
+    "L267273925c": {
+      "name": "Asian Military Review",
+      "kind": "M",
+      "url": "https://www.asianmilitaryreview.com/2026/12/chinese-unmanned-aerial-systems-are-showcased-at-zhuhai-air-show/"
+    },
+    "Lf94e2e6e2c": {
+      "name": "FlightGlobal",
+      "kind": "M",
+      "url": "https://www.flightglobal.com/military-uavs/2026/12/china-flexes-broad-cca-and-uncrewed-ambitions-but-key-details-stay-hidden/"
+    },
+    "L25b4df0ddc": {
+      "name": "Defense Mirror",
+      "kind": "M",
+      "url": "https://defensemirror.com/news/42418/China_to_Debut_Naval_J_35_Stealth_Fighter__Z_20F_Helicopter_and_KJ_600_in_Airshow_China_2026_Flying_Displays"
     }
   }
 }

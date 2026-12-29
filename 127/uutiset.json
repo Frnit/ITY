@@ -1520,6 +1520,70 @@
           "url": "https://www.armyrecognition.com/news/army-news/2026/vietnam-unveils-new-37mm-self-propelled-air-defense-system-to-counter-drones-and-low-flying-threats"
         }
       ]
+    },
+    {
+      "id": "UUT-055",
+      "title": "Venäjä käyttää Ka-52-helikoptereita lennokkien torjuntaan",
+      "date": "2026-12-29",
+      "topic": "Ilmatorjuntaa idästä",
+      "paragraphs": [
+        "Venäjän valtiollinen asekonserni Rostec kertoi 22.12. uutistoimisto TASSille, että Ka-52-taisteluhelikopterit ovat pudottaneet tuhansia ukrainalaisia lennokkeja. Yksittäisten miehistöjen tilille se laskee useita satoja pudotuksia. Luvuille ei ole riippumatonta vahvistusta.",
+        "Rostecin mukaan helikopteri pystyy sovittamaan nopeutensa maalina olevan lennokin nopeuteen. Aseina ovat tykki, ilmataisteluohjukset, uudistetut Vihr-panssarintorjuntaohjukset ja ilmasta maahan -ohjukset. Tähtäysjärjestelmää on Rostecin mukaan parannettu sodan kokemusten perusteella.",
+        "Joulukuun alkupuolella Venäjä menetti yhden Ka-52:n miehistöineen, kertoi ukrainalainen Militarnyi venäläisiin Telegram-kanaviin viitaten. Yhden kanavan mukaan kone oli torjumassa ukrainalaisia lennokkeja. Tiedot tapahtumien kulusta ovat ristiriitaisia."
+      ],
+      "observations": [
+        "S254"
+      ],
+      "links": [
+        {
+          "label": "TASS 22.12. · Rostecin ilmoitus Ka-52:n aseista ja pudotuksista",
+          "url": "https://tass.com/defense/2239253"
+        },
+        {
+          "label": "Militarnyi 13.12. · helikopterin ja miehistön menetys",
+          "url": "https://militarnyi.com/en/news/russians-confirm-loss-of-ka-52-helicopter/"
+        },
+        {
+          "label": "Technology.org 13.12. · toinen kuvaus menetyksestä",
+          "url": "https://www.technology.org/2026/12/13/russia-lost-yet-another-ka-52/"
+        }
+      ]
+    },
+    {
+      "id": "UUT-056",
+      "title": "Kiina esitteli ilmatorjunnan lamauttamiseen tarkoitetun lennokin",
+      "date": "2026-12-29",
+      "topic": "Ilmatorjuntaa idästä",
+      "paragraphs": [
+        "Kiinan ilmavoimat toi häivelennokki GJ-12:n ensimmäistä kertaa Zhuhain ilmailunäyttelyyn 7.–13.12. Näyttelyssä annettujen tietojen mukaan sen tehtäviin kuuluvat vihollisen ilmatorjunnan lamauttaminen, ilmaherruustehtävät ja lähitulituki. Lennokki voi kantaa ilmataisteluohjuksia ja ilmasta maahan -täsmäaseita.",
+        "Maanäyttelyssä oli kaksi erilaista lennokkia, jotka molemmat esiteltiin GJ-12:na. Toinen niistä nähtiin jo Pekingin paraatissa syyskuussa 2025. FlightGlobal arvioi, että toinen versio voi olla tarkoitettu iskuihin maamaaleja vastaan ja toinen ilmataisteluun. Ei ole varmaa tietoa, onko GJ-12 jo palveluskäytössä.",
+        "Kiinan laivaston KJ-600 oli niin ikään ensimmäistä kertaa mukana näyttelyssä, ja se lensi avauspäivänä 7.12. Tutkakone on suunniteltu toimimaan lentotukialukselta, ja sen tehtävä on ilmavalvonta ja ennakkovaroitus."
+      ],
+      "observations": [
+        "S255"
+      ],
+      "links": [
+        {
+          "label": "Xinhua 8.12. · GJ-12:n tehtävät ja aseistus",
+          "url": "https://en.people.cn/n3/2026/1208/c90000-20526994.html"
+        },
+        {
+          "label": "Asian Military Review 23.12. · GJ-12:n kaksi versiota",
+          "url": "https://www.asianmilitaryreview.com/2026/12/chinese-unmanned-aerial-systems-are-showcased-at-zhuhai-air-show/"
+        },
+        {
+          "label": "FlightGlobal 11.12. · arvio versioiden tehtävistä",
+          "url": "https://www.flightglobal.com/military-uavs/2026/12/china-flexes-broad-cca-and-uncrewed-ambitions-but-key-details-stay-hidden/"
+        },
+        {
+          "label": "Xinhua 10.12. · laivaston koneet ja KJ-600:n lento",
+          "url": "https://en.people.cn/n3/2026/1210/c90000-20527836.html"
+        },
+        {
+          "label": "Defense Mirror · KJ-600:n ensiesiintyminen näyttelyssä",
+          "url": "https://defensemirror.com/news/42418/China_to_Debut_Naval_J_35_Stealth_Fighter__Z_20F_Helicopter_and_KJ_600_in_Airshow_China_2026_Flying_Displays"
+        }
+      ]
     }
   ]
 }
