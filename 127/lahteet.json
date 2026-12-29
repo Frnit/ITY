@@ -3190,7 +3190,6 @@
       ],
       "flag": "",
       "links": [
-        "L6ae234dab9",
         "Ld13c13ca34",
         "L68b0309d9f",
         "L4df5078073",
@@ -4831,11 +4830,6 @@
       "name": "The Star / RIA Novosti",
       "kind": "M",
       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/china-unveils-microwave-weapon-for-countering-drone-swarms"
-    },
-    "L6ae234dab9": {
-      "name": "Kreml",
-      "kind": "O",
-      "url": "http://special.kremlin.ru/events/president/transcripts/81516"
     },
     "Ld13c13ca34": {
       "name": "TASS",
