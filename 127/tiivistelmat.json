@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "id": "S001",
@@ -993,6 +993,10 @@
     {
       "id": "S248",
       "summary": "Yhdysvaltain ulkoministeriö hyväksyi 24.7.2025 Egyptille mahdollisen NASAMS-kaupan, jonka arvo on noin 4,67 miljardia dollaria. Kokonaisuuteen kuuluu muun muassa neljä Sentinel-tutkaa sekä AMRAAM-ER- ja AIM-120C-8-ohjuksia, ja sitä rahoitetaan Yhdysvaltain sotilasavulla."
+    },
+    {
+      "id": "S249",
+      "summary": "Puolustusministeri Antti Häkkänen valtuutti Puolustusvoimat hankkimaan lennokkien torjuntaan tutkajärjestelmän alankomaalaiselta Robin Radar Systemsiltä, puolustusministeriö ilmoitti 29.12. Sopimuksen arvonlisäveroton arvo on noin 80 miljoonaa euroa."
     }
   ]
 }
