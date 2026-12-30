@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "S001",
@@ -768,7 +768,7 @@
     },
     {
       "id": "S192",
-      "summary": "Yhdysvaltain edustajainhuoneen Kiina-valiokunta suositteli 17.12. edullisen ilmatorjunnan yhteiskehitystä ja -tuotantoa Taiwanin kanssa. Suositus on yksi kymmenestä, joilla valiokunta haluaa vahvistaa Taiwanin pelotetta."
+      "summary": "Yhdysvaltain edustajainhuoneen Kiina-erityisvaliokunta suositteli 17.12. edullisten lyhyen kantaman torjunta-aseiden yhteiskehitystä ja -tuotantoa Taiwanin kanssa. Työssä hyödynnettäisiin NGSRI-ohjelman tekniikkaa ja Ukrainan kokemuksia torjuntalennokeista."
     },
     {
       "id": "S193",
@@ -928,11 +928,11 @@
     },
     {
       "id": "S232",
-      "summary": "Yhdysvallat valmistelee New York Timesin nimettömien lähteiden mukaan mahdollisia iskuja Kuubaan, ja kohteiksi on punnittu muun muassa lennokkeja ja ilmatorjuntaa. Presidentti Trump sanoi 25.12. päättävänsä asiasta parin seuraavan viikon aikana."
+      "summary": "Yhdysvallat iski 28.12. neljällä F-35A-hävittäjällä Havannan satamaan tuhotakseen Kuuban miehittämättömiä aseita. Asevoimien mukaan pommit laukaistiin uhka-alueen ulkopuolelta eikä yhdysvaltalaisia koneita tai aluksia ammuttu; Kuuban mukaan yksi ihminen loukkaantui."
     },
     {
       "id": "S233",
-      "summary": "Yhdysvallat ei ole B. Cookin mukaan oppinut Iranin sodasta, että halvoilla lennokeilla voi pakottaa vastustajan kalliiseen torjuntaan. Cook arvioi, ettei maa investoi riittävästi torjuntalennokkeihin ja ilmavalvontaan Floridan suojaamiseksi."
+      "summary": "Kuuban lennokkien uhasta on ristiriitaisia arvioita. B. Cook piti niitä 26.12. vaarana Etelä-Floridalle, mutta iskun jälkeen useat asiantuntijat arvioivat julkaistuissa kuvissa näkyvien lennokkien kantaman lyhyeksi."
     },
     {
       "id": "S234",
@@ -1021,6 +1021,10 @@
     {
       "id": "S255",
       "summary": "Kiina esitteli Zhuhain ilmailunäyttelyssä 7.–13.12. häivelennokin GJ-12, jonka tehtäviin kuuluu vihollisen ilmatorjunnan lamauttaminen. Laivaston KJ-600-tutkakone oli näyttelyssä ensimmäistä kertaa."
+    },
+    {
+      "id": "S256",
+      "summary": "Taiwan vastaanotti 18. ja 21.12. yhteensä kuusi uutta F-16V Block 70 -hävittäjää, joten koneita on nyt 11 tilatusta 66:sta. Toimitusten piti alkaa vuonna 2023 ja päättyä vuonna 2026."
     }
   ]
 }

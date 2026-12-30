@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "subjects": {
     "H": "Hankinnat ja teollisuus",
     "A": "Ilmavalvonta ja aluevalvonta",
@@ -2398,7 +2398,8 @@
       ],
       "flag": "",
       "links": [
-        "La367a4d1fa"
+        "La367a4d1fa",
+        "Le1c83e773e"
       ]
     },
     {
@@ -2907,30 +2908,46 @@
     {
       "id": "S232",
       "subject": "P",
-      "label": "Kuubaa ja Yhdysvaltoja koskevat tiedot",
+      "label": "Yhdysvaltain ilmaisku Havannaan",
       "dates": [
         "2026-12-22",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-30"
       ],
       "flag": "useita",
       "links": [
         "L8f5f928673",
         "L2e843417c0",
         "L622cd34ec3",
-        "L5fc9035df5"
+        "L5fc9035df5",
+        "L13286c18d9",
+        "L34e8d33668",
+        "L0aafd2f761",
+        "L14837f496a",
+        "Le85d273a37",
+        "L534b881208",
+        "L9c0820168f",
+        "L1074f92ed1",
+        "Ldb15c74877"
       ]
     },
     {
       "id": "S233",
       "subject": "L",
-      "label": "Kuuba ja lennokintorjunnan kustannukset",
+      "label": "Kuuban lennokkiuhan arviot",
       "dates": [
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29"
       ],
       "flag": "",
       "links": [
-        "L25417c0275"
+        "L25417c0275",
+        "L4f9b1980e5",
+        "L79fe1c8829",
+        "L1f064aaf1e"
       ]
     },
     {
@@ -3255,6 +3272,30 @@
         "Lf94e2e6e2c",
         "Le7c3499e55",
         "L25b4df0ddc"
+      ]
+    },
+    {
+      "id": "S256",
+      "subject": "H",
+      "label": "Taiwanin F-16V Block 70 -toimitukset",
+      "dates": [
+        "2026-10-02",
+        "2026-10-13",
+        "2026-10-15",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-27"
+      ],
+      "flag": "",
+      "links": [
+        "L4e70bf50ed",
+        "L7e0676639c",
+        "L518173cfbd",
+        "L8838d1bb8c",
+        "La40cfc6462",
+        "L43ab2372fd",
+        "L533fa1d55b"
       ]
     }
   ],
@@ -4943,6 +4984,106 @@
       "name": "Defense Mirror",
       "kind": "M",
       "url": "https://defensemirror.com/news/42418/China_to_Debut_Naval_J_35_Stealth_Fighter__Z_20F_Helicopter_and_KJ_600_in_Airshow_China_2026_Flying_Displays"
+    },
+    "L13286c18d9": {
+      "name": "Yhdysvaltain puolustusministeriö",
+      "kind": "O",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
+    },
+    "L34e8d33668": {
+      "name": "Rev",
+      "kind": "X",
+      "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+    },
+    "L0aafd2f761": {
+      "name": "Breaking Defense",
+      "kind": "M",
+      "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+    },
+    "L14837f496a": {
+      "name": "CBS News",
+      "kind": "M",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    "Le85d273a37": {
+      "name": "Fox News",
+      "kind": "M",
+      "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
+    },
+    "L534b881208": {
+      "name": "Reuters / MarketScreener",
+      "kind": "M",
+      "url": "https://in.marketscreener.com/news/how-the-us-strikes-on-cuba-unfolded-ce7959d8dd8cf625"
+    },
+    "L9c0820168f": {
+      "name": "Infobae",
+      "kind": "M",
+      "url": "https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/"
+    },
+    "L1074f92ed1": {
+      "name": "CNN / Yahoo",
+      "kind": "M",
+      "url": "https://www.yahoo.com/news/world/articles/soviet-era-missiles-short-range-131641105.html"
+    },
+    "Ldb15c74877": {
+      "name": "Yhdysvaltain ilmavoimat",
+      "kind": "O",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104573/gbu-39b-small-diameter-bomb-weapon-system/"
+    },
+    "L4f9b1980e5": {
+      "name": "The War Zone",
+      "kind": "M",
+      "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+    },
+    "L79fe1c8829": {
+      "name": "Fox News",
+      "kind": "M",
+      "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn"
+    },
+    "L1f064aaf1e": {
+      "name": "Al Jazeera",
+      "kind": "M",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
+    },
+    "Le1c83e773e": {
+      "name": "Yhdysvaltain edustajainhuone",
+      "kind": "O",
+      "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/ten-recommendations-for-taiwan-operationalizing-deterrence.pdf"
+    },
+    "L4e70bf50ed": {
+      "name": "Focus Taiwan",
+      "kind": "M",
+      "url": "https://focustaiwan.tw/politics/202612180007"
+    },
+    "L7e0676639c": {
+      "name": "Focus Taiwan",
+      "kind": "M",
+      "url": "https://focustaiwan.tw/politics/202612210017"
+    },
+    "L518173cfbd": {
+      "name": "Taiwan News",
+      "kind": "M",
+      "url": "https://www.taiwannews.com.tw/news/6493371"
+    },
+    "L8838d1bb8c": {
+      "name": "Taipei Times",
+      "kind": "M",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/10/13/2003865857"
+    },
+    "La40cfc6462": {
+      "name": "Storm Media",
+      "kind": "M",
+      "url": "https://world.storm.mg/articles/1172174"
+    },
+    "L43ab2372fd": {
+      "name": "Focus Taiwan",
+      "kind": "M",
+      "url": "https://focustaiwan.tw/politics/202610020020"
+    },
+    "L533fa1d55b": {
+      "name": "Air Data News",
+      "kind": "M",
+      "url": "https://www.airdatanews.com/taiwan-has-received-just-11-of-66-f-16-fighters-due-by-end-of-2026/"
     }
   }
 }
