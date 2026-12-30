@@ -1478,6 +1478,51 @@
       ]
     },
     {
+      "id": "UUT-050",
+      "title": "Ukraina kertoi iskeneensä ohjusosien tehtaaseen vain omilla ohjuksillaan",
+      "date": "2026-12-31",
+      "topic": "Ilmaiskut ja infrastruktuuri",
+      "paragraphs": [
+        "Ukraina iski yöllä 27.12. Elektrodetalin tehtaaseen Karatševissa Brjanskin alueella, noin 115 kilometrin päässä rajasta. Presidentti Volodymyr Zelenskyin mukaan Venäjän alueelle iskettiin ensimmäistä kertaa yksinomaan ukrainalaisilla ohjuksilla: FP-5- ja Neptun-risteilyohjuksilla sekä ballistisilla Sapsan- ja FP-7-ohjuksilla. Tehdas valmistaa sähköliittimiä muun muassa Iskander-K- ja Kinžal-ohjuksiin.",
+        "Seurantaryhmä Exilenova+ tulkitsi 28.12. satelliittikuvasta, että ainakin yksi ohjus osui tuotantorakennukseen. Kuvan heikon laadun vuoksi muita osumia ei voitu vahvistaa. Brjanskin kuvernöörin mukaan kolme ihmistä haavoittui ja yli 160 asuintaloa vaurioitui.",
+        "Venäjän puolustusministeriö ilmoitti 27.12. torjuneensa vuorokauden aikana neljä FP-5 Flamingo -risteilyohjusta, kaksi operatiivis-taktista ohjusta ja 479 lennokkia. Torjuntojen paikkaa se ei kertonut. Ukrainalaisen CyberBoroshno-ryhmän mukaan lennokit sitoivat alueen ilmatorjuntaa noin kaksi tuntia ennen ohjuksia. Tietoa ei ole vahvistettu riippumattomasti.",
+        "Valmistaja Fire Pointin mukaan kiinteäpolttoaineisen FP-7:n kantama on enintään 200 kilometriä ja taistelukärki 150 kiloa."
+      ],
+      "observations": [
+        "S247"
+      ],
+      "links": [
+        {
+          "label": "Ukrainan asevoimat 27.12. · presidentin ilmoitus",
+          "url": "https://www.zsu.gov.ua/news/vpershe-tsil-na-terytorii-rosii-urazheno-vykliuchno-ukrainskoiu-balistychnoiu-raketoiu"
+        },
+        {
+          "label": "Kyiv Independent 27.12. · kohde ja käytetyt ohjukset",
+          "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/"
+        },
+        {
+          "label": "Militarnyi 28.12. · satelliittikuva osumasta",
+          "url": "https://militarnyi.com/en/news/at-least-one-missile-strikes-elektroda-factory-in-karachev/"
+        },
+        {
+          "label": "TASS 27.12. · Venäjän ilmoittamat torjunnat",
+          "url": "https://tass.ru/armiya-i-opk/28457309"
+        },
+        {
+          "label": "Defence Blog 27.12. · kuvernöörin tiedot vahingoista",
+          "url": "https://defence-blog.com/ukraine-says-its-own-ballistic-missiles-hit-plant-in-russia/"
+        },
+        {
+          "label": "Ukraine’s Arms Monitor 28.12. · hyökkäyksen kulku",
+          "url": "https://www.ukrainesarmsmonitor.com/p/arms-trends-in-ukraine-21-december"
+        },
+        {
+          "label": "Janes · FP-7-ohjuksen tiedot",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/fire-point-confirms-ukraine-hit-russian-target-with-fp-7-tactical-ballistic-missile"
+        }
+      ]
+    },
+    {
       "id": "UUT-051",
       "title": "Suomi hankkii lennokintorjuntatutkia Alankomaista",
       "date": "2026-12-29",

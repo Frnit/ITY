@@ -3147,7 +3147,8 @@
       "subject": "J",
       "label": "Ukrainan omat ballistiset ohjukset",
       "dates": [
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "flag": "",
       "links": [
@@ -3155,7 +3156,13 @@
         "L1dd3858fa1",
         "Lbf4d419437",
         "Le85dee6179",
-        "L0064197e86"
+        "L0064197e86",
+        "Lbec4b38cc5",
+        "Ld11777f8b1",
+        "Lb938c4b0d0",
+        "L0f036bf09d",
+        "L6d39b8c87e",
+        "L9fe0ed91cd"
       ]
     },
     {
@@ -5084,6 +5091,36 @@
       "name": "Air Data News",
       "kind": "M",
       "url": "https://www.airdatanews.com/taiwan-has-received-just-11-of-66-f-16-fighters-due-by-end-of-2026/"
+    },
+    "Lbec4b38cc5": {
+      "name": "The Kyiv Independent",
+      "kind": "M",
+      "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/"
+    },
+    "Ld11777f8b1": {
+      "name": "Militarnyi",
+      "kind": "M",
+      "url": "https://militarnyi.com/en/news/at-least-one-missile-strikes-elektroda-factory-in-karachev/"
+    },
+    "Lb938c4b0d0": {
+      "name": "TASS",
+      "kind": "M",
+      "url": "https://tass.ru/armiya-i-opk/28457309"
+    },
+    "L0f036bf09d": {
+      "name": "Defence Blog",
+      "kind": "M",
+      "url": "https://defence-blog.com/ukraine-says-its-own-ballistic-missiles-hit-plant-in-russia/"
+    },
+    "L6d39b8c87e": {
+      "name": "Ukraine’s Arms Monitor",
+      "kind": "A",
+      "url": "https://www.ukrainesarmsmonitor.com/p/arms-trends-in-ukraine-21-december"
+    },
+    "L9fe0ed91cd": {
+      "name": "Janes",
+      "kind": "M",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/fire-point-confirms-ukraine-hit-russian-target-with-fp-7-tactical-ballistic-missile"
     }
   }
 }
