@@ -111,7 +111,7 @@ async function offline(data) {
   await Promise.all(assets.map(async asset => asset.replaceWith(asset.tagName === "LINK" ?
     el("style",await read(asset.href)) : el("script",await read(asset.src)))));
   page.querySelector('meta[http-equiv]').content =
-    "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'";
+    "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'";
   for (const a of page.querySelectorAll("a[href]")) {
     if (a.hasAttribute("aria-current")) a.href="#top";
     else if (!a.getAttribute("href").startsWith("#")) a.href=new URL(a.getAttribute("href"),base+"koosta/").href;
@@ -474,7 +474,7 @@ function start(data) {
     } catch { $("message").textContent="Tiedosto ei kelpaa. Avaa numeron "+issue+" valintatiedosto (JSON)."; }
   };
 
-  $("stamp").textContent=(embedded ? "Offline · " : "")+"Luonnokset "+date(news.updated)+" · Lähteet "+date(sources.updated);
+  showIssueSummary(sources, news, !!embedded);
   $("workspace").hidden=false;
   $("offline").hidden=!!embedded;
   $("offline").onclick=async()=>{

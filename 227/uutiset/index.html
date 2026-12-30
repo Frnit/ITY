@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#0d273b">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>Uutisluonnokset · ITY</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e2c42'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%237de5cf'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#bf3048">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; font-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Uutisluonnokset · ITY Uutistutka</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23bf3048'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/ity.css?v=fa049b71e8">
 <link rel="stylesheet" href="../../assets/uutiset.css?v=237813bf0d">
+<link rel="stylesheet" href="../../assets/ity-ilme.css?v=c02a5ce55a">
 </head>
 <body class="news">
 <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
@@ -23,32 +24,19 @@
 <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6Z"/></symbol>
 </svg>
 <header>
-<div class="ring" aria-hidden="true">
-<svg viewBox="0 0 550 300" width="550" height="300"><defs>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#88ccc8" stroke-opacity=".20"/></pattern>
-<linearGradient id="fan"><stop stop-color="#5dddd0" stop-opacity=".05"/><stop offset="1" stop-color="#5dddd0" stop-opacity=".26"/></linearGradient>
-</defs>
-<rect width="550" height="300" fill="url(#grid)"/>
-<g transform="translate(288 160)" stroke="#77c3bc" stroke-opacity=".40" fill="none">
-<circle r="48"/><circle r="95"/><circle r="140"/><circle r="186"/><circle r="190" stroke-dasharray="1 9"/><circle r="238"/>
-<path d="M0-160V160M-285 0H290M-171 171l342-342M-171-171l342 342" stroke-opacity=".25"/>
-<path d="M0 0 98-158A186 186 0 0 1 173-68Z" fill="url(#fan)" stroke="none"/>
-<path d="m0 0 173-68" stroke="#79f0db" stroke-opacity=".88"/>
-<g fill="#88edcf" stroke="none"><circle r="3"/><circle cx="82" cy="-47" r="3.5"/><circle cx="-112" cy="-83" r="3"/><circle cx="-46" cy="84" r="2.5"/><circle cx="135" cy="40" r="3"/></g>
-<circle cx="82" cy="-47" r="9" stroke="#8ff5d4"/><path d="m-133 51 9-12 8 12-8-4Z" fill="#9ad7d0"/>
-</g></svg></div>
 <div class="wrap">
-<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#87e2cc"/><path d="M16 1v20l16 6Z" fill="#fbfffe"/></svg>ITY</div><span class="issue" data-issue></span>
-<button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Lukuohje</button></div>
-<h1>Uutisluonnokset</h1>
-<div class="dateline"><span id="stamp">Ladataan luonnoksia…</span><span id="status">Tekstit voivat vielä muuttua</span></div>
+<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#ffffff"/><path d="M16 1v20l16 6Z" fill="#ffb5c3"/></svg>ITY</div><span class="issue" data-issue></span>
+<button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Ohje</button></div>
+<h1>Uutistutka</h1>
+<p class="motto">Ilmapuolustuksen tapahtumat yhdellä silmäyksellä</p>
+<div class="dateline"><span id="stamp">Ladataan aineistoa…</span><span id="status"></span></div>
 <nav class="sections" aria-label="Numeron sisältö">
 <a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></svg>Lähdetaulukko</a>
-<a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20a2 2 0 0 1-2-2V4h15v14a2 2 0 0 0 4 0V8h-4M5 20h15M7 8h7M7 12h7M7 16h4"/></svg>Uutisluonnokset </a>
+<a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20a2 2 0 0 1-2-2V4h15v14a2 2 0 0 0 4 0V8h-4M5 20h15M7 8h7M7 12h7M7 16h4"/></svg>Uutisluonnokset</a>
 <a href="../koosta/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 12 3.5 3.5L17 9"/></svg>Uutisvalitsin</a>
 </nav>
 </div></header>
-<main class="wrap">
+<main class="wrap" aria-label="Uutisluonnokset">
 <section id="help" hidden>
 <h2>Näin luet luonnoksia</h2>
 <p>Voit seurata numeron <span data-issue></span> valmistelua koko kauden ajan. Juttuja täydennetään uusien tietojen myötä. Vain osa luonnoksista päätyy lehteen. Suomalaisten tapahtumien kuvaukset perustuvat julkisesti saatavilla oleviin tietoihin.</p>
@@ -97,6 +85,6 @@
 <div id="failure" hidden><h2>Luonnoksia ei saatu avattua</h2><p>Päivitä sivu tai <a href="../uutiset.json">avaa aineisto erikseen</a>.</p></div>
 </main>
 <footer class="wrap"><span>ITY &nbsp; / &nbsp; <span data-issue></span></span><span>Ilmapuolustuksen uutisia</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
-<script src="../../assets/numero.js?v=911b7f9adb"></script>
-<script src="../../assets/uutiset.js?v=181ae14827"></script>
+<script src="../../assets/numero.js?v=8fc19f8370"></script>
+<script src="../../assets/uutiset.js?v=4de92583da"></script>
 </body></html>

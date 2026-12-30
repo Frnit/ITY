@@ -50,8 +50,7 @@ function start(settings,data){
  const months=Array.from(new Set(entries.flatMap(e=>e.dates.map(d=>d.slice(0,7))))).sort().reverse();
  options("subject",sorted(subjects));options("kind",sorted(types));
  options("month",[...months.map(d=>[d,mnames[Number(d.slice(5))-1]+" "+d.slice(0,4)]),["none","Päivä puuttuu"]]);
- $("stamp").textContent="Päivitetty "+fmt(data.updated);
- $("status").textContent=Object.keys(subjects).length+" aihepiiriä";
+ showIssueSummary(data, null);
  $("obs").querySelector("span").textContent=entries.length;
  $("refs").querySelector("span").textContent=Object.keys(sources).length;
 
@@ -224,8 +223,7 @@ function start(settings,data){
        entryText[id]+=' '+norm(t.id.replace("-","")+' '+t.title);
      }
    }
-   const total=document.querySelector('.draftTotal');
-   if(total){total.textContent=news.items.filter(t=>!t.mergedInto).length;total.hidden=false}
+   showIssueSummary(data, news);
    repaint();
  }).catch(()=>{});
 }

@@ -12,6 +12,31 @@ function openIssue(settings) {
   return {...settings,code,prefix:"ITY"+code,base:"https://frnit.github.io/ITY/"+code+"/"};
 }
 
+// Yhteinen tilarivi. Alisivut toimivat myös silloin, kun vain niiden oma aineisto on saatavilla.
+function showIssueSummary(sources, news, offline = false) {
+  const format = iso => iso.split("-").reverse().map(Number).join(".");
+  const sourceDate = sources?.updated;
+  const newsDate = news?.updated;
+  let stamp;
+  if (sourceDate && newsDate && sourceDate !== newsDate) {
+    stamp = "Lähteet " + format(sourceDate) + " · Luonnokset " + format(newsDate);
+  } else {
+    const label = !news ? "Lähteet " : !sources ? "Luonnokset " : "Päivitetty ";
+    stamp = label + format(sourceDate || newsDate);
+  }
+  const totals = [];
+  if (sources) {
+    const count = sources.entries.length;
+    totals.push(count + (count === 1 ? " havainto" : " havaintoa"));
+  }
+  if (news) {
+    const count = news.items.filter(t => !t.mergedInto).length;
+    totals.push(count + (count === 1 ? " luonnos" : " luonnosta"));
+  }
+  document.getElementById("stamp").textContent = (offline ? "Offline · " : "") + stamp;
+  document.getElementById("status").textContent = totals.join(" · ");
+}
+
 // Tyhjä aineisto on sallittu vain numerossa, jonka asetuksissa on waiting-teksti. Muuten se on virhe.
 function showWaiting(title, text) {
   const box = document.getElementById("waiting");

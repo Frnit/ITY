@@ -47,9 +47,13 @@ function start(settings,data) {
     terms.set(t.id,normalize([t.id,t.id.replace("-",""),t.title,t.topic,...t.observations,
       ...t.paragraphs,...t.links.map(l=>l.label)].join(" ")));
   }
-  $("stamp").textContent="Päivitetty "+fmt(data.updated);
+  showIssueSummary(null, data);
   const total=items.filter(t=>!t.mergedInto).length;
-  $("status").textContent=total+" luonnosta";
+  // Täydennä otsake estämättä luonnosten avaamista.
+  fetch("../lahteet.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(sources=>{
+    if(sources?.issue===data.issue && Array.isArray(sources.entries))
+      showIssueSummary(sources, data);
+  }).catch(()=>{});
   const topics = [...new Set(items.map(t=>t.topic))].sort((a,b)=>a.localeCompare(b,"fi"));
   topics.forEach(t=>$("topic").add(new Option(t,t)));
   let current, hits=items, timer;
@@ -101,7 +105,7 @@ function start(settings,data) {
     contents(true);
     $("story").hidden=!t;
     $("noMatch").hidden=!!t;
-    document.title=t?t.title+" · "+t.id+" · ITY "+settings.issue:title;
+    document.title=t?t.title+" · "+t.id+" · ITY Uutistutka "+settings.issue:title;
     if(!t){
       $("noMatch").querySelector("h2").textContent=missing?"Luonnosta ei löytynyt":"Ei osumia";
       $("noMatch").querySelector("p").textContent=missing?"Tarkista linkin UUT-tunnus.":"Kokeile toista hakusanaa tai muuta aihepiiriä.";
