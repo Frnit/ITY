@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "UUT-001",
@@ -1414,6 +1414,70 @@
       ]
     },
     {
+      "id": "UUT-049",
+      "title": "Yhdysvallat kertoi iskeneensä Havannaan ilmatorjunnan ulottumattomista",
+      "date": "2026-12-31",
+      "topic": "Ilmaiskut ja infrastruktuuri",
+      "paragraphs": [
+        "Yhdysvallat iski neljällä F-35A-hävittäjällä Havannan satamaan varhain 28.12. Asevoimien komentajien neuvoston puheenjohtajan, kenraali Dan Cainen mukaan tavoitteena oli tuhota Kuuban miehittämättömät aseet, suojata Guantánamon tukikohtaa ja varautua lähetystön evakuointiin. Pommit osuivat kohteeseen kello 8.57 Suomen aikaa, 32 minuuttia presidentti Donald Trumpin käskyn jälkeen.",
+        "Tiedustelu- ja ilmatankkauskoneet lähtivät matkaan ennen hävittäjiä. Aseina oli pienikokoisia SDB-liitopommeja, Trumpin mukaan yhteensä 32. Pommien tarkkaa versiota ei ole kerrottu. Yhdysvaltain ilmavoimat ilmoittaa SDB-pommin GBU-39-version kantamaksi yli 74 kilometriä.",
+        "Cainen mukaan pommit laukaistiin uhka-alueen ulkopuolelta. Myös CBS:n ja Fox Newsin viranomaislähteet kertoivat, etteivät koneet käyneet Kuuban ilmatilassa. Trump taas sanoi niiden lentäneen saaren yli. Laukaisuetäisyyttä ei ole julkistettu.",
+        "Cainen mukaan yhdysvaltalaisia ilma-aluksia tai aluksia ei ammuttu. Tieto ei kerro, havaitsiko Kuuba hyökkäyksen tai yrittikö se torjua pommeja. Siitä ei ole julkista tietoa, ei myöskään elektronisesta häirinnästä tai ilmatorjunnan lamauttamisesta. Kuuban ilmatorjuntaan kuuluu neuvostovalmisteisia S-75- ja S-125-ohjuksia. Kansainvälinen strategisen tutkimuksen instituutti IISS arvioi, että maan kalusto on vanhentunutta ja sen toimintakunnossa on puutteita.",
+        "Yhdysvallat kertoi osuneensa neljään varastoon, joissa oli lennokkeja. Reutersin mukaan satelliittikuvissa näkyy vaurioita ainakin kuudessa rakennuksessa. Tuhottujen aseiden määrää ei ole vahvistettu riippumattomasti. Presidentti Miguel Díaz-Canelin mukaan yksi ihminen loukkaantui ja asevoimien yrityksen tilat vaurioituivat.",
+        "Trump kutsui lennokkeja uhaksi Yhdysvalloille mutta myönsi, ettei suunnitellusta hyökkäyksestä ollut löytynyt lausumaa. The War Zone arvioi kuvissa näkyvien aseistettujen lennokkien kantaman selvästi alle 160 kilometriksi. Myös tutkija Spencer Faragasso piti niitä lyhyen kantaman laitteina, jotka tuskin yltäisivät Yhdysvaltain mantereelle. Kuuban koko lennokkikalustosta kuvat eivät kerro."
+      ],
+      "observations": [
+        "S232",
+        "S233"
+      ],
+      "links": [
+        {
+          "label": "Yhdysvaltain puolustusministeriö 28.12. · iskun tavoitteet",
+          "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
+        },
+        {
+          "label": "Rev 28.12. · tiedotustilaisuuden puhtaaksikirjoitus",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Breaking Defense 28.12. · koneet ja aseet",
+          "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/"
+        },
+        {
+          "label": "CBS News 28.12. · laukaisu ilmatilan ulkopuolelta",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "label": "Fox News 28.12. · Trumpin ja viranomaisen lausunnot",
+          "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
+        },
+        {
+          "label": "Reuters 30.12. · operaation kulku ja satelliittikuvat",
+          "url": "https://in.marketscreener.com/news/how-the-us-strikes-on-cuba-unfolded-ce7959d8dd8cf625"
+        },
+        {
+          "label": "Infobae 28.12. · Kuuban presidentin lausunto",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/"
+        },
+        {
+          "label": "CNN 28.12. · Kuuban ilmatorjunta ja IISS:n arvio",
+          "url": "https://www.yahoo.com/news/world/articles/soviet-era-missiles-short-range-131641105.html"
+        },
+        {
+          "label": "Yhdysvaltain ilmavoimat · GBU-39-liitopommi",
+          "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104573/gbu-39b-small-diameter-bomb-weapon-system/"
+        },
+        {
+          "label": "The War Zone 28.12. · lennokkien tekninen arvio",
+          "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+        },
+        {
+          "label": "Fox News 29.12. · asiantuntijat lennokkien kantamasta",
+          "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn"
+        }
+      ]
+    },
+    {
       "id": "UUT-051",
       "title": "Suomi hankkii lennokintorjuntatutkia Alankomaista",
       "date": "2026-12-29",
@@ -1582,6 +1646,75 @@
         {
           "label": "Defense Mirror · KJ-600:n ensiesiintyminen näyttelyssä",
           "url": "https://defensemirror.com/news/42418/China_to_Debut_Naval_J_35_Stealth_Fighter__Z_20F_Helicopter_and_KJ_600_in_Airshow_China_2026_Flying_Displays"
+        }
+      ]
+    },
+    {
+      "id": "UUT-057",
+      "title": "Yhdysvaltain valiokunta ehdottaa edullista ilmatorjuntaa Taiwanin kanssa",
+      "date": "2026-12-31",
+      "topic": "Politiikka ja rahoitus",
+      "paragraphs": [
+        "Yhdysvaltain edustajainhuoneen Kiina-erityisvaliokunta suositteli 17.12., että Yhdysvallat ja Taiwan kehittäisivät ja valmistaisivat yhdessä edullisia lyhyen kantaman torjunta-aseita. Niitä käytettäisiin lennokkeja, helikoptereita, lentokoneita ja muita matalalla lentäviä maaleja vastaan. Näin Taiwanin rajalliset Patriot- ja Sky Bow -ohjukset säästyisivät vaativimpiin torjuntatehtäviin.",
+        "Valiokunta hyödyntäisi tekniikkaa Yhdysvaltain NGSRI-ohjelmasta, jossa etsitään seuraajaa Stinger-ohjukselle. Mallia otettaisiin myös Ukrainan edullisista torjuntalennokeista. Yhteisiä osia ja ampumatarvikkeita voitaisiin valmistaa rinnakkain molemmissa maissa, ja tuotanto suunniteltaisiin alusta alkaen suuriin määriin.",
+        "Kyse on valiokunnan suosituksesta, ei hankinta- tai rahoituspäätöksestä. Suosituksessa ei mainita hankkeen hintaa. Sen mukaan ulko- ja puolustusministeriön pitäisi myös purkaa vientivalvonnan ja lupamenettelyjen tarpeettomia esteitä."
+      ],
+      "observations": [
+        "S192",
+        "S186"
+      ],
+      "links": [
+        {
+          "label": "Kiina-erityisvaliokunta 17.12. · raportti, suositus 9 (PDF)",
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/ten-recommendations-for-taiwan-operationalizing-deterrence.pdf#page=18"
+        },
+        {
+          "label": "Kiina-erityisvaliokunta 17.12. · tiedote",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/select-committee-releases-latest-report-on-how-to-build-deterrence-for-taiwan"
+        },
+        {
+          "label": "Lockheed Martin 10.12. · NGSRI-ohjelman QuadStar",
+          "url": "https://news.lockheedmartin.com/Lockheed-Martin-Completes-First-Guided-Flight-Test-for-QuadStar-Missile"
+        }
+      ]
+    },
+    {
+      "id": "UUT-058",
+      "title": "Taiwan on saanut 11 uutta F-16V-hävittäjää 66:sta",
+      "date": "2026-12-31",
+      "topic": "Hankinnat ja teollisuus",
+      "paragraphs": [
+        "Taiwan vastaanotti 18. ja 21.12. yhteensä kuusi uutta F-16V Block 70 -hävittäjää. Jälkimmäisessä erässä tuli ensimmäinen kaksipaikkainen kone. Tilatuista 66 koneesta on nyt toimitettu 11. Toimitusten piti alkaa vuonna 2023 ja päättyä vuonna 2026, mutta ensimmäiset koneet saapuivat vasta 2.10.",
+        "Focus Taiwan kertoo viivästyksen syyksi tekniset ongelmat. Lokakuussa koneiden elektronisen omasuojajärjestelmän ohjelmisto oli vielä kehitteillä, eikä puolustusministeri Wellington Koo luvannut kaikkia koneita vuoden 2027 loppuun mennessä. Operatiivisen käytön alkua ei ole ilmoitettu.",
+        "Ilmavoimien mukaan koneet vahvistavat Taiwanin ilmapuolustusta. Ne ovat uusia eivätkä kuulu vuonna 2023 päättyneeseen ohjelmaan, jossa 139 vanhempaa F-16-konetta päivitettiin F-16V-tasolle."
+      ],
+      "observations": [
+        "S256"
+      ],
+      "links": [
+        {
+          "label": "Focus Taiwan 18.12. · kolme konetta ja aikataulu",
+          "url": "https://focustaiwan.tw/politics/202612180007"
+        },
+        {
+          "label": "Focus Taiwan 21.12. · ensimmäinen kaksipaikkainen",
+          "url": "https://focustaiwan.tw/politics/202612210017"
+        },
+        {
+          "label": "Taiwan News 27.12. · toimituserät",
+          "url": "https://www.taiwannews.com.tw/news/6493371"
+        },
+        {
+          "label": "Taipei Times 13.10. · ministerin arvio aikataulusta",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/10/13/2003865857"
+        },
+        {
+          "label": "Storm Media 15.10. · omasuojajärjestelmä",
+          "url": "https://world.storm.mg/articles/1172174"
+        },
+        {
+          "label": "Air Data News 23.12. · uudet ja päivitetyt koneet",
+          "url": "https://www.airdatanews.com/taiwan-has-received-just-11-of-66-f-16-fighters-due-by-end-of-2026/"
         }
       ]
     }
