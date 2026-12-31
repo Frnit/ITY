@@ -2740,8 +2740,10 @@
       ],
       "flag": "",
       "links": [
+        "Lda82398b9d",
         "L582f15831c",
-        "Laf0ac59ed3"
+        "Laf0ac59ed3",
+        "Ldf9adbc895"
       ]
     },
     {
@@ -5121,6 +5123,16 @@
       "name": "Janes",
       "kind": "M",
       "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/fire-point-confirms-ukraine-hit-russian-target-with-fp-7-tactical-ballistic-missile"
+    },
+    "Lda82398b9d": {
+      "name": "Suomen puolustusministeriö",
+      "kind": "O",
+      "url": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-liittyy-naton-integroituun-ilma-ja-ohjuspuolustukseen"
+    },
+    "Ldf9adbc895": {
+      "name": "Iltalehti",
+      "kind": "M",
+      "url": "https://www.iltalehti.fi/kotimaa/a/0bb4e0c8-fe02-41be-97e0-6d0a86f2e6fe"
     }
   }
 }
