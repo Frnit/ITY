@@ -1046,6 +1046,146 @@
       "credit": "Lockheed Martin",
       "status": "Käyttölupa avoinna",
       "note": "Valmistajan kuvamateriaalin käytöstä ja rajauksesta on sovittava erikseen."
+    },
+    {
+      "id": "KUV-054",
+      "stories": [
+        "UUT-001"
+      ],
+      "type": "illustration",
+      "title": "Ruotsin Patriot Linköpingissä",
+      "checked": "2026-12-31",
+      "caption": "Ruotsin Patriot-järjestelmän laukaisulaite oli esillä Malmenin lentotukikohdassa Linköpingissä 22.8.2026.",
+      "note": "Ruotsissa järjestetty lentonäytös edelsi joulukuun vastuunvaihtoa Puolassa.",
+      "source": "https://commons.wikimedia.org/wiki/File:MIM-104_Patriot_Flygdagarna_2026_01.jpg",
+      "credit": "Bene Riobó",
+      "work": "MIM-104 Patriot Flygdagarna 2026 01.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/MIM-104_Patriot_Flygdagarna_2026_01.jpg",
+      "width": 6000,
+      "height": 4000,
+      "sha1": "4d867a182fcc3b3666942406e686d386b6e4d047",
+      "preview": "KUV-054.jpg"
+    },
+    {
+      "id": "KUV-055",
+      "stories": [
+        "UUT-031"
+      ],
+      "type": "illustration",
+      "title": "Merijalkaväen G/ATOR-tutka Japanissa",
+      "checked": "2026-12-31",
+      "caption": "Yhdysvaltain merijalkaväen siirrettävä AN/TPS-80 G/ATOR -tutka Kadenan lentotukikohdassa Japanissa 26.6.2025. Uusi MRADR on eri tutkamalli.",
+      "note": "Kuva havainnollistaa merijalkaväen käytössä olevaa tutkakalustoa.",
+      "source": "https://commons.wikimedia.org/wiki/File:System_Integration-_Airmen_and_Marines_collaborate_to_broaden_air_defense_capabilities_(9141335).jpg",
+      "credit": "Airman 1st Class Amy Kelley / U.S. Air Force",
+      "notice": "DoW",
+      "work": "System Integration- Airmen and Marines collaborate to broaden air defense capabilities (9141335).jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:System_Integration-_Airmen_and_Marines_collaborate_to_broaden_air_defense_capabilities_(9141335).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/System_Integration-_Airmen_and_Marines_collaborate_to_broaden_air_defense_capabilities_%289141335%29.jpg",
+      "width": 4825,
+      "height": 3242,
+      "sha1": "c5ba0841f8d3b1ebb91f6a9f021da65f13aebeae",
+      "preview": "KUV-055.jpg"
+    },
+    {
+      "id": "KUV-056",
+      "stories": [
+        "UUT-032"
+      ],
+      "type": "illustration",
+      "title": "Havainnekuva ICEYEn tutkasatelliitista",
+      "checked": "2026-12-31",
+      "caption": "Alankomaiden puolustusministeriö julkaisi vuonna 2025 havainnekuvan ICEYEn valmistamasta tutkasatelliitista.",
+      "note": "Alankomaiden satelliittihankkeen yhteydessä julkaistu kuva havainnollistaa ICEYEn satelliittitekniikkaa.",
+      "source": "https://commons.wikimedia.org/wiki/File:ICEYE_SAR_satellite_Netherlands_2.jpg",
+      "credit": "Defensie Nederland – Mediacentrum Defensie / ICEYE",
+      "work": "ICEYE SAR satellite Netherlands 2.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/ICEYE_SAR_satellite_Netherlands_2.jpg",
+      "width": 1250,
+      "height": 687,
+      "sha1": "d0d7d973a48908459ca5f4a67caa253ff13200c9",
+      "preview": "KUV-056.jpg"
+    },
+    {
+      "id": "KUV-057",
+      "stories": [
+        "UUT-052"
+      ],
+      "type": "illustration",
+      "title": "Lennokintorjuntaa Zhuhain näyttelyssä",
+      "checked": "2026-12-31",
+      "caption": "Norincon ohella myös AVIC esitteli lennokintorjuntaa Zhuhain ilmailunäyttelyssä. Kuvassa on AVICin Tiandun-B-järjestelmä 11.12.2026.",
+      "note": "Vertailukuva samasta näyttelystä. Tiandun-B kuuluu AVICin tuoteperheeseen.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiandun-B_Anti-UAV_Defence_System_at_Zhuhai_Air_Show_2026.jpg",
+      "credit": "Benlisquare",
+      "work": "Tiandun-B Anti-UAV Defence System at Zhuhai Air Show 2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tiandun-B_Anti-UAV_Defence_System_at_Zhuhai_Air_Show_2026.jpg",
+      "width": 6048,
+      "height": 4024,
+      "sha1": "ffd837239f50fbc3ed7c5982be47555359799c1d",
+      "preview": "KUV-057.jpg"
+    },
+    {
+      "id": "KUV-058",
+      "stories": [
+        "UUT-054"
+      ],
+      "type": "illustration",
+      "title": "Type 65 -kaksoistykki",
+      "checked": "2026-12-31",
+      "caption": "Kiinalainen 37 millimetrin Type 65 -kaksoistykki Fort Lewisin sotamuseossa Yhdysvalloissa 26.8.2009.",
+      "note": "Army Recognitionin mukaan Viettelin esittelemä ajoneuvoase pohjautuu Type 65 -tykkiin. Kuvassa on hinattava malli.",
+      "source": "https://commons.wikimedia.org/wiki/File:Type_65_Twin_37_antiaircraft_gun.jpg",
+      "credit": "Joe Mabel",
+      "work": "Type 65 Twin 37 antiaircraft gun.jpg",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Type_65_Twin_37_antiaircraft_gun.jpg",
+      "width": 4288,
+      "height": 2848,
+      "sha1": "0740e5069fbfbf91f91ce5c6a6d72219698fb262",
+      "preview": "KUV-058.jpg"
+    },
+    {
+      "id": "KUV-059",
+      "stories": [
+        "UUT-056"
+      ],
+      "type": "illustration",
+      "title": "Kiinan ilmavoimien WZ-10 Zhuhaissa",
+      "checked": "2026-12-31",
+      "caption": "Kiinan ilmavoimat esitteli Zhuhaissa GJ-12:n rinnalla myös muita lennokkeja. Kuvassa on WZ-10 näyttelyalueella 11.12.2026.",
+      "note": "Samassa näyttelyssä kuvattu WZ-10 on eri konetyyppi kuin jutun GJ-12.",
+      "source": "https://commons.wikimedia.org/wiki/File:PLAAF_Chengdu_WZ-10_(67182)_on_display_at_Zhuhai_Air_Show_2026.jpg",
+      "credit": "Benlisquare",
+      "work": "PLAAF Chengdu WZ-10 (67182) on display at Zhuhai Air Show 2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/PLAAF_Chengdu_WZ-10_%2867182%29_on_display_at_Zhuhai_Air_Show_2026.jpg",
+      "width": 6000,
+      "height": 4000,
+      "sha1": "beda9e1e7e3260bd6972aba790a5e817d041d620",
+      "preview": "KUV-059.jpg"
+    },
+    {
+      "id": "KUV-060",
+      "stories": [
+        "UUT-031"
+      ],
+      "type": "link",
+      "title": "MRADR-tutkan kuljetuskoe Kaliforniassa",
+      "checked": "2026-12-31",
+      "source": "https://www.dvidshub.net/image/9240210/marines-with-hmh-361-conduct-mradr-lift",
+      "credit": "Lance Cpl. Richard PerezGarcia / U.S. Marine Corps",
+      "status": "Public domain · lataus DVIDSistä",
+      "note": "CH-53E-helikopteri nosti MRADR-tutkan Twentynine Palmsissa 30.7.2025. Alkuperäisen kuvan saa DVIDSin kautta erikseen. Huomioi kuvaajan nimi ja DVIDSin vastuuvapauslauseke."
     }
   ]
 }
