@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#bf3048">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; font-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Mediapankki · ITY Uutistutka</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23bf3048'/%3E%3Cpath d='M4 26L16 4l12 22-12-5Z' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/ity.css?v=fa049b71e8">
+<link rel="stylesheet" href="../../assets/uutiset.css?v=237813bf0d">
+<link rel="stylesheet" href="../../assets/ity-ilme.css?v=c02a5ce55a">
+<link rel="stylesheet" href="../../assets/osiot.css?v=0dc3b4ae26">
+<link rel="stylesheet" href="../../assets/media.css?v=1c3052d46b">
+</head>
+<body class="news">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="ext" viewBox="0 0 24 24"><path d="M7 17 18 6M8 6h10v10"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="updown" viewBox="0 0 24 24"><path d="m7 9 5-5 5 5M7 15l5 5 5-5"/></symbol>
+<symbol id="magn" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.8"/><path d="m16 16 5 5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.15"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6Z"/></symbol>
+</svg>
+<header>
+<div class="wrap">
+<div class="bar"><div class="brand"><svg width="29" height="26" viewBox="0 0 32 29" aria-hidden="true"><path d="M0 27 16 1l16 26-16-6Z" fill="#ffffff"/><path d="M16 1v20l16 6Z" fill="#ffb5c3"/></svg>ITY</div><span class="issue" data-issue></span>
+<button id="about" aria-expanded="false" aria-controls="help"><svg><use href="#info"/></svg>Ohje</button></div>
+<h1>Uutistutka</h1>
+<p class="motto">Ilmapuolustuksen tapahtumat yhdellä silmäyksellä</p>
+<div class="dateline"><span id="stamp">Ladataan aineistoa…</span><span id="status"></span></div>
+<nav class="sections" aria-label="Numeron sisältö">
+<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></svg>Lähdetaulukko</a>
+<a href="../uutiset/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20a2 2 0 0 1-2-2V4h15v14a2 2 0 0 0 4 0V8h-4M5 20h15M7 8h7M7 12h7M7 16h4"/></svg>Uutisluonnokset</a>
+<a href="../koosta/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 12 3.5 3.5L17 9"/></svg>Uutisvalitsin</a>
+<a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 5-4 3 2 5-6 5 6"/></svg>Mediapankki</a>
+</nav>
+</div></header>
+<main class="wrap" id="pankki">
+<section id="help" hidden>
+<h2>Kuvien valinta ja käyttö</h2>
+<p>Kuvan KUV-tunnus pysyy samana. UUT-tunnus avaa uutisen ja S-tunnus siihen liittyvän lähdehavainnon. Kuvan alkuperä ja käyttöehdot löytyvät kuvasivulta. Kuvituskuva esittelee esimerkiksi samaa kalustoa toisessa ajassa tai paikassa. Säilytä tämä ero myös taitossa.</p>
+<p>Valitse kuvat haluamassasi järjestyksessä. Saat luettelon kuvateksteistä, tekijöistä ja tiedostonimistä. Käytä lehteen suurinta alkuperäistiedostoa. Näkymän pienoiskuvat ovat esikatselua varten. Linkkinä esitetyt ehdokkaat eivät sisälly latauksiin.</p>
+<p>Siirry samassa välilehdessä Uutisvalitsimeen, jos haluat yhdistää jutut ja kuvat ZIP-tiedostoon. Valinnat säilyvät tässä selausistunnossa, jos selain sallii tallennuksen. Valitsimen JSON-tiedosto tallentaa jutut. Kuvat valitaan erikseen.</p>
+<p>Merkitse tekijä, lähde, lisenssi ja muutokset. Jos rajaat kuvaa, varmista lupa ja kerro rajauksesta. Älä lisää kuvaan mitään. Tarkista käyttöehdot vielä ennen julkaisua. Kuvan käyttö ei tarkoita, että sen tekijä tai julkaisija suosittelisi julkaisua.</p>
+<button type="button" class="text" id="closeHelp">Sulje ohje</button>
+</section>
+<noscript>Mediapankki tarvitsee JavaScriptin. <a href="../media.json">Avaa kuvaluettelo</a>.</noscript>
+<section id="waiting" hidden><h2></h2><p></p></section>
+<div id="failure" hidden><h2>Kuvia ei saatu avattua</h2><p>Päivitä sivu tai avaa <a href="../uutiset/">uutisluonnokset</a>.</p></div>
+<div id="gallery" hidden>
+<div class="intro">
+<div><h2>Mediapankki</h2><p>Valitse kuvat ja kokoa kuvatekstit lähdetietoineen.</p></div>
+<div class="pictureActions"><button id="deselect" hidden>Tyhjennä</button><button id="openExport" disabled>Kokoa kuvatekstit <b id="count">0</b></button></div>
+</div>
+<a id="return" href="../koosta/">Avaa uutisvalitsin ja lataa kooste kuvineen ↗</a>
+<div class="filterbar">
+<div class="modes" role="group" aria-label="Rajaa kuvia">
+<button data-show="all" aria-pressed="true">Kaikki</button>
+<button data-show="pics" aria-pressed="false">Kuvat</button>
+<button data-show="links" aria-pressed="false">Vain linkki</button>
+<button data-show="stories" aria-pressed="false">Omat uutiset</button>
+<button data-show="chosen" aria-pressed="false">Valitut kuvat</button>
+</div>
+<label class="lookup"><svg aria-hidden="true"><use href="#magn"/></svg><input id="query" type="search" placeholder="Hae aiheella tai tunnuksella" aria-label="Hae aiheella, tekijällä tai KUV-, UUT- tai S-tunnuksella"></label>
+</div>
+<p id="feedback" role="status"></p><p id="notice" role="alert"></p>
+<div id="tiles"></div>
+<section id="refsOnly" hidden><h2>Kuvat lähdesivuilla</h2><p>Näiden kuvien käyttöön liittyy rajoituksia tai avoimia kysymyksiä. Avaa kuva alkuperäisellä sivulla.</p>
+<div id="links"></div></section>
+<div id="empty" hidden><h3>Ei hakua vastaavia kuvia</h3><button id="clearFilter">Näytä kaikki</button></div>
+<div class="coda">Kuvatekstit ovat ehdotuksia. Tarkista ennen taittoa alkuperäinen kuva ja käyttöehdot. Yhdysvaltain puolustushallinnon kuvat eivät merkitse sen tukea julkaisulle.</div>
+</div>
+</main>
+<footer class="wrap"><span>ITY &nbsp; / &nbsp; <span data-issue></span></span><span>Ilmapuolustuksen uutisia</span><a href="#top" id="topLink">Sivun alkuun ↑</a></footer>
+<dialog id="light" class="viewer" aria-labelledby="pictureTitle">
+<div class="top"><h2 id="pictureTitle"></h2><button class="x">Sulje ×</button></div>
+<div id="large"></div><div id="legend"></div>
+</dialog>
+<dialog id="exportBox" class="viewer" aria-labelledby="exportTitle">
+<div class="top"><h2 id="exportTitle">Kuvatekstit ja lähteet</h2><button class="x">Sulje ×</button></div>
+<div class="form"><label for="art">Artikkelin otsikko kuvatekstiluettelossa</label><input id="art" maxlength="160">
+<p>TXT sisältää tiedostonimet valintajärjestyksessä. Lataa kuvat erikseen tai kokoa kuvat ja teksti Uutisvalitsimessa sen otsikolla.</p>
+<pre id="manifest" tabindex="0"></pre>
+<div id="footerButtons"><button id="download">Lataa kuvatekstit (TXT)</button><a href="../koosta/">Uutisvalitsimeen →</a></div>
+</div></dialog>
+<script src="../../assets/numero.js?v=8fc19f8370"></script>
+<script src="../../assets/kuvat.js?v=85052b6782"></script>
+<script src="../../assets/media.js?v=e60a4ece61"></script>
+</body></html>

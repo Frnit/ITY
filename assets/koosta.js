@@ -147,6 +147,7 @@ function start(data) {
   const marks = new Map();
   let subset = null;
   const storage = kind => prefix+".koosta.1."+kind;
+  const updatePhotos = PrintPackage.setup(prefix,issue,news,!!embedded);
   const packet = kind => ({
     schema:1,issue,kind,updated:{news:news.updated,sources:sources.updated},
     ...(kind==="stories" ? {title:workTitle.value,lead:lead.value} : {}),
@@ -367,6 +368,7 @@ function start(data) {
     const isIdeas=mode==="ideas";
     const title=workTitle.value, intro=lead.value;
     const problems=[];
+    let printTotal=0;
     refs=references(items);
     $("review").hidden=!pending.length;
     $("review").textContent="Tarkista muuttuneet ja puuttuvat valinnat ennen lataamista ("+pending.join(", ")+").";
@@ -376,6 +378,7 @@ function start(data) {
     } else {
       const result=compose(items,title,intro,word);
       const {total}=result;
+      printTotal=total;
       file={name:word ? prefix+"_Word-malliin.txt" : prefix+"_tyo.txt",text:result.text};
       $("bodyCount").textContent="Leipäteksti "+number(result.body);
       $("total").textContent=number(total);
@@ -397,6 +400,7 @@ function start(data) {
     $("refs").disabled=blocked;
     $("download").disabled=$("preview").disabled=blocked || (!isIdeas &&
       (!plain(title) || !plain(intro) || (word && (count(intro)>100 || !!incomplete.length))));
+    updatePhotos({isIdeas,blocked:$("download").disabled,items,title,text:file.text,total:printTotal});
     $("validation").hidden=!problems.length;
     $("validation").textContent=problems.join(" ");
   }

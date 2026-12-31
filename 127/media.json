@@ -1,0 +1,1051 @@
+{
+  "issue": "1/2027",
+  "updated": "2026-12-31",
+  "items": [
+    {
+      "id": "KUV-001",
+      "stories": [
+        "UUT-040"
+      ],
+      "type": "illustration",
+      "title": "Skyfox matalalennossa",
+      "checked": "2026-12-31",
+      "caption": "Aero L-39NG lensi matalalla syyskuussa 2021.",
+      "note": "Koneen tyyppi sai myöhemmin nimen Skyfox. Kuva on otettu ennen Ukrainan tilausta.",
+      "source": "https://commons.wikimedia.org/wiki/File:L-39NG_flying_low.jpg",
+      "credit": "Admiralis-generalis-Aladeen",
+      "work": "L-39NG flying low.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/L-39NG_flying_low.jpg",
+      "width": 6000,
+      "height": 4000,
+      "sha1": "7b1bb342808fae7876ac807e266c6087012367cf",
+      "preview": "KUV-001.jpg"
+    },
+    {
+      "id": "KUV-002",
+      "stories": [
+        "UUT-012",
+        "UUT-009",
+        "UUT-013"
+      ],
+      "type": "illustration",
+      "title": "Piorunin laukaisuputki ja ohjus",
+      "checked": "2026-12-31",
+      "caption": "Puolalainen Piorun-ilmatorjuntaohjusjärjestelmä oli esillä MSPO-messuilla syyskuussa 2025.",
+      "note": "Kuva on Commonsissa julkaistu rajaus tiedostosta Piorun2 MSPO25.jpg.",
+      "source": "https://commons.wikimedia.org/wiki/File:Piorun_MSPO25.jpg",
+      "credit": "Michał Derela",
+      "work": "Piorun MSPO25.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Piorun_MSPO25.jpg",
+      "width": 3805,
+      "height": 1053,
+      "sha1": "60a2850ed48fb23f8b47caac252e38a439d4816d",
+      "preview": "KUV-002.jpg"
+    },
+    {
+      "id": "KUV-003",
+      "stories": [
+        "UUT-048",
+        "UUT-008",
+        "UUT-019"
+      ],
+      "type": "illustration",
+      "title": "NASAMS II Suomessa",
+      "checked": "2026-12-31",
+      "caption": "Suomen NASAMS II -laukaisulavetti oli esillä Tammisaaren satamassa lippujuhlanpäivänä 4.6.2013.",
+      "note": "Kuva näyttää järjestelmän suomalaisen version. Säilytä kuvausmaa kuvatekstissä.",
+      "source": "https://commons.wikimedia.org/wiki/File:NASAMS_II_Lippujuhlanp%C3%A4iv%C3%A4_3.JPG",
+      "credit": "MKFI",
+      "work": "NASAMS II Lippujuhlanpäivä 3.JPG",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:NASAMS_II_Lippujuhlanp%C3%A4iv%C3%A4_3.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/NASAMS_II_Lippujuhlanp%C3%A4iv%C3%A4_3.JPG",
+      "width": 5037,
+      "height": 3355,
+      "sha1": "2a6938db42bb0db47eff3648040e8cf18bf5ea0f",
+      "preview": "KUV-003.jpg"
+    },
+    {
+      "id": "KUV-004",
+      "stories": [
+        "UUT-001"
+      ],
+      "type": "link",
+      "title": "Ruotsin Patriot Puolassa",
+      "checked": "2026-12-31",
+      "source": "https://www.mynewsdesk.com/forsvarsmakten/images/swedish-patriot-air-defence-system-in-poland-3592718",
+      "credit": "Anders Fall / Swedish Armed Forces",
+      "status": "Media Use",
+      "note": "Tiedotetta käsittelevässä jutussa kuvaa voi käyttää muuttamattomana, kuvaaja mainiten. Rajaus vaatii erillisen luvan."
+    },
+    {
+      "id": "KUV-005",
+      "stories": [
+        "UUT-028"
+      ],
+      "type": "link",
+      "title": "Laserasekoe Utahissa",
+      "checked": "2026-12-31",
+      "source": "https://www.dvidshub.net/image/10159909/directed-energy-gauntlet-puts-field-ready-lasers-test",
+      "credit": "DVIDS · 10159909",
+      "status": "Tekijä ja päivä avoinna",
+      "note": "Kuvasivu nimeää Michael Charlesin, mutta kuvateksti mainitsee myös ulkopuolisen kuvalähteen. Kuvauspäiväksi on merkitty sekä 9. että 10.12.2026."
+    },
+    {
+      "id": "KUV-006",
+      "stories": [
+        "UUT-029"
+      ],
+      "type": "event",
+      "title": "Patriot-patteri Etelä-Koreassa",
+      "checked": "2026-12-31",
+      "caption": "Yhdysvaltain maavoimien D-patterin sotilaat työskentelevät Patriot-laukaisulaitteen luona Etelä-Koreassa.",
+      "note": "Maavoimat julkaisi kuvan 18.11.2026 IBCS-hyväksynnästä kertovassa tiedotteessaan.",
+      "source": "https://www.army.mil/article/296878/delta_battery_makes_army_history_with_first_ibcs_patriot_enabled_certification_on_peninsula",
+      "credit": "Pfc. Sang Woo Choi / U.S. Army",
+      "notice": "DoW",
+      "work": "Delta Battery, 6-52 ADA Battalion, Becomes First Patriot Battery Certified on IBCS (2/3)",
+      "license": "Army.mil",
+      "terms": "https://www.army.mil/privacy/",
+      "original": "https://api.army.mil/e2/c/images/2026/11/18/13a9dfec/original.jpg",
+      "width": 1200,
+      "height": 800,
+      "sha1": "1c61fb5e68acdc63a9e8172b7bf81c1ccd318e04",
+      "preview": "KUV-006.jpg"
+    },
+    {
+      "id": "KUV-007",
+      "stories": [
+        "UUT-002"
+      ],
+      "type": "illustration",
+      "title": "Eurofighter Liettuan yllä",
+      "checked": "2026-12-31",
+      "caption": "Espanjan ilmavoimien Eurofighter valvoi Baltian ilmatilaa Liettuassa helmikuussa 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:Polic%C3%ADa_A%C3%A9rea_del_B%C3%A1ltico_en_Lituania_(25346574206).jpg",
+      "credit": "Ejército del Aire Ministerio de Defensa España",
+      "work": "Policía Aérea del Báltico en Lituania (25346574206).jpg",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Polic%C3%ADa_A%C3%A9rea_del_B%C3%A1ltico_en_Lituania_%2825346574206%29.jpg",
+      "width": 1024,
+      "height": 768,
+      "sha1": "66125208e9314fadfafb71c790288afd8dc8fb05",
+      "preview": "KUV-007.jpg"
+    },
+    {
+      "id": "KUV-008",
+      "stories": [
+        "UUT-003"
+      ],
+      "type": "illustration",
+      "title": "Romanian ilmavoimien F-16-koneita",
+      "checked": "2026-12-31",
+      "caption": "Romanian ja Yhdysvaltain ilmavoimien F-16-hävittäjät lensivät yhdessä maaliskuussa 2022.",
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_F-16_alongside_Romanian_Air_Force_F-16s_in_formation_flight.jpg",
+      "credit": "Jacob Wongwai / U.S. Air Force",
+      "notice": "DoW",
+      "work": "U.S. Air Force F-16 alongside Romanian Air Force F-16s in formation flight.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_F-16_alongside_Romanian_Air_Force_F-16s_in_formation_flight.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/U.S._Air_Force_F-16_alongside_Romanian_Air_Force_F-16s_in_formation_flight.jpg",
+      "width": 4548,
+      "height": 2958,
+      "sha1": "26dc0c522bc2eacb3843f2732a60f8338d08b7bc",
+      "preview": "KUV-008.jpg"
+    },
+    {
+      "id": "KUV-009",
+      "stories": [
+        "UUT-004",
+        "UUT-039"
+      ],
+      "type": "illustration",
+      "title": "Meropsin torjuntalennokki",
+      "checked": "2026-12-31",
+      "caption": "Puolalainen sotilas kantoi Merops-järjestelmän Surveyor-torjuntalennokkia Lipan lähellä Puolassa marraskuussa 2025.",
+      "note": "Kuva on Puolan koulutustilaisuudesta. Se havainnollistaa myös Lohtajalla käytettyä kalustoa.",
+      "source": "https://commons.wikimedia.org/wiki/File:Polish_soldier_moves_a_Surveyor_interceptor_of_the_Merops_system.jpg",
+      "credit": "Luis Garcia / U.S. Army",
+      "notice": "DoW",
+      "work": "Polish soldier moves a Surveyor interceptor of the Merops system.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:Polish_soldier_moves_a_Surveyor_interceptor_of_the_Merops_system.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Polish_soldier_moves_a_Surveyor_interceptor_of_the_Merops_system.jpg",
+      "width": 6240,
+      "height": 4160,
+      "sha1": "e55806a7db5a9a1bd85313b0a9744bd34232f827",
+      "preview": "KUV-009.jpg"
+    },
+    {
+      "id": "KUV-010",
+      "stories": [
+        "UUT-005"
+      ],
+      "type": "illustration",
+      "title": "Vartiolaiva Turva",
+      "checked": "2026-12-31",
+      "caption": "Rajavartiolaitoksen vartiolaiva Turva merellä huhtikuussa 2014.",
+      "note": "Kuva havainnollistaa merivartioston toimintaympäristöä. Uusien laitteiden sijoituspaikkoja ei ole yksilöity tässä kuvassa.",
+      "source": "https://commons.wikimedia.org/wiki/File:Patrol_vessel_Turva_from_air.jpg",
+      "credit": "Rajavartiolaitos / Merivartiomuseo Kotka",
+      "work": "Patrol vessel Turva from air.jpg",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/Patrol_vessel_Turva_from_air.jpg",
+      "width": 3550,
+      "height": 2362,
+      "sha1": "8412ee72c4bacefe0684d5b4436b4147f8282f56",
+      "preview": "KUV-010.jpg"
+    },
+    {
+      "id": "KUV-011",
+      "stories": [
+        "UUT-006"
+      ],
+      "type": "illustration",
+      "title": "Hornet ja Gripen rinnakkain",
+      "checked": "2026-12-31",
+      "caption": "Suomen ilmavoimien Hornet ja Ruotsin ilmavoimien Gripen lensivät muodostelmassa Oulun lentonäytöksessä elokuussa 2014.",
+      "source": "https://commons.wikimedia.org/wiki/File:F-18C_Hornet_JAS_39C_Gripen_1_Tour_de_Sky_Oulu_2014-08-09.JPG",
+      "credit": "MKFI",
+      "work": "F-18C Hornet JAS 39C Gripen 1 Tour de Sky Oulu 2014-08-09.JPG",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:F-18C_Hornet_JAS_39C_Gripen_1_Tour_de_Sky_Oulu_2014-08-09.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/F-18C_Hornet_JAS_39C_Gripen_1_Tour_de_Sky_Oulu_2014-08-09.JPG",
+      "width": 5184,
+      "height": 3456,
+      "sha1": "3a74a0c08704fadb4965af06c43aab6aebb692d6",
+      "preview": "KUV-011.jpg"
+    },
+    {
+      "id": "KUV-012",
+      "stories": [
+        "UUT-007",
+        "UUT-034"
+      ],
+      "type": "illustration",
+      "title": "H-101-ohjuksen jäänteitä Kiovassa",
+      "checked": "2026-12-31",
+      "caption": "Ukrainan pelastuspalvelu julkaisi elokuussa 2024 kuvan Kiovasta löytyneistä H-101-risteilyohjuksen jäänteistä.",
+      "note": "Säilytä kuvauspaikka ja vuosi myös Suomen ilmatilaa käsittelevässä jutussa. Alkuperäistiedosto on WebP-muodossa.",
+      "source": "https://commons.wikimedia.org/wiki/File:Russian_missile_Kh-101,_found_in_Kyiv,_2024-08-01_(01).webp",
+      "credit": "State Emergency Service of Ukraine / Dsns.gov.ua",
+      "work": "Russian missile Kh-101, found in Kyiv, 2024-08-01 (01).webp",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Russian_missile_Kh-101%2C_found_in_Kyiv%2C_2024-08-01_%2801%29.webp",
+      "width": 1080,
+      "height": 1080,
+      "sha1": "c477fe1fb738e312e651e8e4a708e005e5ac6d48",
+      "preview": "KUV-012.webp"
+    },
+    {
+      "id": "KUV-013",
+      "stories": [
+        "UUT-014",
+        "UUT-008"
+      ],
+      "type": "illustration",
+      "title": "NASAMS-ammunta Norjassa",
+      "checked": "2026-12-31",
+      "caption": "Norjan maavoimat laukaisi NASAMS-järjestelmän ohjuksen Andøyassa Formidable Shield -harjoituksessa 10.5.2023.",
+      "source": "https://commons.wikimedia.org/wiki/File:NASAMS_And%C3%B8ya.jpg",
+      "credit": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
+      "notice": "DoW",
+      "work": "NASAMS Andøya.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:NASAMS_And%C3%B8ya.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/NASAMS_And%C3%B8ya.jpg",
+      "width": 4096,
+      "height": 2730,
+      "sha1": "a43d269d0664ebea122c48e65e0d4a8aa3d4f47d",
+      "preview": "KUV-013.jpg"
+    },
+    {
+      "id": "KUV-014",
+      "stories": [
+        "UUT-010"
+      ],
+      "type": "illustration",
+      "title": "Starlinkin käyttäjäpääte",
+      "checked": "2026-12-31",
+      "caption": "Starlinkin antenni Ternopilin alueella Ukrainassa marraskuussa 2022.",
+      "source": "https://commons.wikimedia.org/wiki/File:Starlink_antenna_on_the_ground.jpg",
+      "credit": "Odapresste",
+      "work": "Starlink antenna on the ground.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Starlink_antenna_on_the_ground.jpg",
+      "width": 3762,
+      "height": 2823,
+      "sha1": "a4cc9e0be741b4dd84dbbafe461e11c737bcb68c",
+      "preview": "KUV-014.jpg"
+    },
+    {
+      "id": "KUV-015",
+      "stories": [
+        "UUT-011",
+        "UUT-036"
+      ],
+      "type": "illustration",
+      "title": "Lennokin jäänteet Ukrainassa",
+      "checked": "2026-12-31",
+      "caption": "Ukrainan poliisin raivaaja tutki lennokin jäänteitä Boryspilin alueella marraskuussa 2026.",
+      "note": "Lähdetiedosto nimeää lennokin Geran-5:ksi. Kuva on Ukrainasta ja aiemmasta tapauksesta.",
+      "source": "https://commons.wikimedia.org/wiki/File:Geran-5_wreck,_Boryspil_district.jpg",
+      "credit": "National Police of Ukraine",
+      "work": "Geran-5 wreck, Boryspil district.jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Geran-5_wreck%2C_Boryspil_district.jpg",
+      "width": 1536,
+      "height": 1524,
+      "sha1": "9e5460fb1a3f9fdc5eb2deca943456956301f666",
+      "preview": "KUV-015.jpg"
+    },
+    {
+      "id": "KUV-016",
+      "stories": [
+        "UUT-013",
+        "UUT-002"
+      ],
+      "type": "illustration",
+      "title": "Hävittäjiä Ämarissa",
+      "checked": "2026-12-31",
+      "caption": "Alankomaiden F-35-hävittäjiä Ämarin lentotukikohdassa Virossa vuonna 2025.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dutch_F-35_fighter_at_%C3%84mari_Air_Base_(20250401gtf1001).jpg",
+      "credit": "Netherlands Ministry of Defence",
+      "work": "Dutch F-35 fighter at Ämari Air Base (20250401gtf1001).jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dutch_F-35_fighter_at_%C3%84mari_Air_Base_%2820250401gtf1001%29.jpg",
+      "width": 3000,
+      "height": 2000,
+      "sha1": "7f6c769f503f2fd2307f2cd9f6eb014eb47cad61",
+      "preview": "KUV-016.jpg"
+    },
+    {
+      "id": "KUV-017",
+      "stories": [
+        "UUT-015",
+        "UUT-009"
+      ],
+      "type": "illustration",
+      "title": "Ranskan SAMP/T",
+      "checked": "2026-12-31",
+      "caption": "Ranskan SAMP/T-ilmatorjuntajärjestelmän laukaisuajoneuvo kansallispäivän paraatissa Pariisissa 14.7.2013.",
+      "note": "Kuvassa on alkuperäinen SAMP/T. Tanskan tilaus koskee uudempaa NG-versiota.",
+      "source": "https://commons.wikimedia.org/wiki/File:Air_Defence_Squadron_Tursan_Bastille_Day_2013_Paris_t114413.jpg",
+      "credit": "© Marie-Lan Nguyen / Wikimedia Commons",
+      "work": "Air Defence Squadron Tursan Bastille Day 2013 Paris t114413.jpg",
+      "license": "CC BY 2.5",
+      "terms": "https://creativecommons.org/licenses/by/2.5",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Air_Defence_Squadron_Tursan_Bastille_Day_2013_Paris_t114413.jpg",
+      "width": 5000,
+      "height": 3337,
+      "sha1": "48e6d0991df61e791f26d64a55e83d4771227cd6",
+      "preview": "KUV-017.jpg"
+    },
+    {
+      "id": "KUV-018",
+      "stories": [
+        "UUT-016"
+      ],
+      "type": "illustration",
+      "title": "IRIS-T SLM Berliinissä",
+      "checked": "2026-12-31",
+      "caption": "IRIS-T SLM -järjestelmän laukaisuajoneuvo oli esillä Berliinin ILA-ilmailunäyttelyssä kesäkuussa 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:Iris-T_SLM,_ILA_2024,_Schoenefeld_(ILA45484).jpg",
+      "credit": "Matti Blume",
+      "work": "Iris-T SLM, ILA 2024, Schoenefeld (ILA45484).jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/deed.fi",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Iris-T_SLM%2C_ILA_2024%2C_Schoenefeld_%28ILA45484%29.jpg",
+      "width": 4480,
+      "height": 4928,
+      "sha1": "a47315187ffa4ac476522a56957dc40a1248038f",
+      "preview": "KUV-018.jpg"
+    },
+    {
+      "id": "KUV-019",
+      "stories": [
+        "UUT-017"
+      ],
+      "type": "illustration",
+      "title": "Saksalainen Patriot",
+      "checked": "2026-12-31",
+      "caption": "Saksan Patriot-järjestelmän laukaisulaite oli esillä Fort Blississä Yhdysvalloissa syyskuussa 2007.",
+      "note": "Kuva havainnollistaa laukaisulaitetta. Ohjusversiota ei voi päätellä kuvasta.",
+      "source": "https://commons.wikimedia.org/wiki/File:German_Patriot_missile_launcher.jpg",
+      "credit": "Mark Holloway from Beatty, Nevada, USA",
+      "work": "German Patriot missile launcher.jpg",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg",
+      "width": 2832,
+      "height": 1888,
+      "sha1": "2be551af803034fea2c9f4c05ee7de066e476588",
+      "preview": "KUV-019.jpg"
+    },
+    {
+      "id": "KUV-020",
+      "stories": [
+        "UUT-018"
+      ],
+      "type": "illustration",
+      "title": "Patriotin MAN-alusta",
+      "checked": "2026-12-31",
+      "caption": "Patriot-järjestelmän laukaisulaite MAN-kuorma-auton alustalla vuonna 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:L04_660_Lenkflugk%C3%B6rperstarter_MIM-104_%C2%BBPatriot%C2%AB.jpg",
+      "credit": "Falk2",
+      "work": "L04 660 Lenkflugkörperstarter MIM-104 »Patriot«.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/L04_660_Lenkflugk%C3%B6rperstarter_MIM-104_%C2%BBPatriot%C2%AB.jpg",
+      "width": 6661,
+      "height": 4441,
+      "sha1": "3ec93118f7c69db243f3d5e0f6b672b082741221",
+      "preview": "KUV-020.jpg"
+    },
+    {
+      "id": "KUV-021",
+      "stories": [
+        "UUT-020"
+      ],
+      "type": "illustration",
+      "title": "Moldovan pääkaupunki",
+      "checked": "2026-12-31",
+      "caption": "Riemukaari Moldovan pääkaupungissa Chișinăussa toukokuussa 2019.",
+      "note": "Saab ei yksilöinyt järjestelmää. Kuva esittelee hankinnan vastaanottajamaata.",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcul_de_Triumf_din_Chi%C8%99in%C4%83u_11_-_May_-_2019_18.10.20_86.jpg",
+      "credit": "Pelin Oleg",
+      "work": "Arcul de Triumf din Chișinău 11 - May - 2019 18.10.20 86.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Arcul_de_Triumf_din_Chi%C8%99in%C4%83u_11_-_May_-_2019_18.10.20_86.jpg",
+      "width": 6016,
+      "height": 4016,
+      "sha1": "5b380d5652e27b68c557b509ffa27cd5d97d5962",
+      "preview": "KUV-021.jpg"
+    },
+    {
+      "id": "KUV-022",
+      "stories": [
+        "UUT-021"
+      ],
+      "type": "illustration",
+      "title": "Naton päämaja",
+      "checked": "2026-12-31",
+      "caption": "Naton päämaja Brysselissä helmikuussa 2018.",
+      "source": "https://commons.wikimedia.org/wiki/File:Brussels-NATO_headquarters.jpg",
+      "credit": "Romaine",
+      "work": "Brussels-NATO headquarters.jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.fi",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Brussels-NATO_headquarters.jpg",
+      "width": 4032,
+      "height": 1960,
+      "sha1": "77c50da1aca53f686f01e177d43cff9bf45af2c1",
+      "preview": "KUV-022.jpg"
+    },
+    {
+      "id": "KUV-023",
+      "stories": [
+        "UUT-038",
+        "UUT-022",
+        "UUT-051"
+      ],
+      "type": "illustration",
+      "title": "Kameralla varustettu nelikopteri",
+      "checked": "2026-12-31",
+      "caption": "Kameralla varustettu nelikopteri lennossa vuonna 2018.",
+      "note": "Yleiskuva pienestä lennokista. Kuvassa ei ole hankittua torjuntakalustoa.",
+      "source": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+      "credit": "Josh Sorenson",
+      "work": "Quadcopter camera drone in flight.jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.fi",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Quadcopter_camera_drone_in_flight.jpg",
+      "width": 5472,
+      "height": 3648,
+      "sha1": "7c2ed4c383e40c8a84584475813894d1b5c8a09b",
+      "preview": "KUV-023.jpg"
+    },
+    {
+      "id": "KUV-024",
+      "stories": [
+        "UUT-023"
+      ],
+      "type": "illustration",
+      "title": "Ukrainan ja Ranskan presidentit",
+      "checked": "2026-12-31",
+      "caption": "Volodymyr Zelenskyi ja Emmanuel Macron tapasivat Normandia-ryhmän kokouksen yhteydessä joulukuussa 2019.",
+      "note": "Arkistokuva on otettu vuosia ennen Freyja-hanketta.",
+      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Zelensky_and_Emmanuel_Macron_(2019-12-09).jpg",
+      "credit": "Пресс-служба Президента Российской Федерации / Kremlin.ru",
+      "work": "Vladimir Zelensky and Emmanuel Macron (2019-12-09).jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Vladimir_Zelensky_and_Emmanuel_Macron_%282019-12-09%29.jpg",
+      "width": 1880,
+      "height": 1160,
+      "sha1": "dc28714a02eea8d4bb4339e57e0fb07eade922d0",
+      "preview": "KUV-024.jpg"
+    },
+    {
+      "id": "KUV-025",
+      "stories": [
+        "UUT-024",
+        "UUT-057"
+      ],
+      "type": "illustration",
+      "title": "Stingerin laukaisuputki",
+      "checked": "2026-12-31",
+      "caption": "Stinger-ilmatorjuntaohjuksen laukaisuputken etupää ja tähtäinlaite.",
+      "note": "Jutun QuadStar on yksi Stingerin seuraajaehdokkaista.",
+      "source": "https://commons.wikimedia.org/wiki/File:Voorzijde_van_een_Stinger_lanceerbuis_met_richt-afvuurapparatuur_(2086-065-004).jpg",
+      "credit": "Audiovisuele Dienst Koninklijke Landmacht (AVDKL)",
+      "work": "Voorzijde van een Stinger lanceerbuis met richt-afvuurapparatuur (2086-065-004).jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Voorzijde_van_een_Stinger_lanceerbuis_met_richt-afvuurapparatuur_%282086-065-004%29.jpg",
+      "width": 2500,
+      "height": 1704,
+      "sha1": "53cde2a95ce447ed802019462de26549d3e73a07",
+      "preview": "KUV-025.jpg"
+    },
+    {
+      "id": "KUV-026",
+      "stories": [
+        "UUT-025"
+      ],
+      "type": "illustration",
+      "title": "Arrow 3 näyttelyssä",
+      "checked": "2026-12-31",
+      "caption": "Arrow 4:n edeltäjä Arrow 3 oli esillä Berliinin ILA-ilmailunäyttelyssä kesäkuussa 2024.",
+      "note": "Säilytä kuvassa näkyvän ohjuksen versionumero kuvatekstissä.",
+      "source": "https://commons.wikimedia.org/wiki/File:Arrow_3,_ILA_2024,_Schoenefeld_(ILA45487).jpg",
+      "credit": "Matti Blume",
+      "work": "Arrow 3, ILA 2024, Schoenefeld (ILA45487).jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/deed.fi",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Arrow_3%2C_ILA_2024%2C_Schoenefeld_%28ILA45487%29.jpg",
+      "width": 3654,
+      "height": 6720,
+      "sha1": "41776734ad958683a8a3ab0e42949e89f79e7872",
+      "preview": "KUV-026.jpg"
+    },
+    {
+      "id": "KUV-027",
+      "stories": [
+        "UUT-026"
+      ],
+      "type": "illustration",
+      "title": "Patriotin tulenjohto",
+      "checked": "2026-12-31",
+      "caption": "Japanin ilmavoimien Patriot PAC-3 -järjestelmän tulenjohtoajoneuvo Naran tukikohdassa kesäkuussa 2015.",
+      "note": "Arkistokuva havainnollistaa PAC-3-järjestelmää.",
+      "source": "https://commons.wikimedia.org/wiki/File:JASDF_MIM-104_Patriot_PAC-3_Engagement_Control_Station(Mitsubishi_Fuso_Super_Great)_at_Nara_Base_20150606-01.JPG",
+      "credit": "Hunini",
+      "work": "JASDF MIM-104 Patriot PAC-3 Engagement Control Station(Mitsubishi Fuso Super Great) at Nara Base 20150606-01.JPG",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/JASDF_MIM-104_Patriot_PAC-3_Engagement_Control_Station%28Mitsubishi_Fuso_Super_Great%29_at_Nara_Base_20150606-01.JPG",
+      "width": 6000,
+      "height": 3376,
+      "sha1": "06787a8f44484838c818b54134001ffafbf3204c",
+      "preview": "KUV-027.jpg"
+    },
+    {
+      "id": "KUV-028",
+      "stories": [
+        "UUT-027"
+      ],
+      "type": "illustration",
+      "title": "APKWS-raketin laukaisu",
+      "checked": "2026-12-31",
+      "caption": "Yhdysvaltain laivaston Sea Hawk -helikopteri laukaisi APKWS-raketin harjoituksessa elokuussa 2015.",
+      "note": "Kuva esittelee aiempaa rakettiversiota.",
+      "source": "https://commons.wikimedia.org/wiki/File:MH-60S_from_HSC_7_firing_APKWS_II_during_live_fire_qualification_exercise_2015-08-18.jpg",
+      "credit": "Desmond Parks / U.S. Navy",
+      "notice": "DoW",
+      "work": "MH-60S from HSC 7 firing APKWS II during live fire qualification exercise 2015-08-18.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:MH-60S_from_HSC_7_firing_APKWS_II_during_live_fire_qualification_exercise_2015-08-18.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/MH-60S_from_HSC_7_firing_APKWS_II_during_live_fire_qualification_exercise_2015-08-18.jpg",
+      "width": 3100,
+      "height": 1947,
+      "sha1": "f1644809f4c144579809b064919d6ffa4890d9ea",
+      "preview": "KUV-028.jpg"
+    },
+    {
+      "id": "KUV-029",
+      "stories": [
+        "UUT-028"
+      ],
+      "type": "illustration",
+      "title": "Ajoneuvoon asennettu laserase",
+      "checked": "2026-12-31",
+      "caption": "LOCUST-laserase oli esillä Yhdysvaltain maavoimien tilaisuudessa Fort Sillissä huhtikuussa 2025.",
+      "note": "Arkistokuva havainnollistaa asetyyppiä. Osallistumista Utahin kokeeseen ei päätellä tästä kuvasta.",
+      "source": "https://commons.wikimedia.org/wiki/File:M1301_Infantry_Squad_Vehicle_equipped_with_a_BlueHalo_LOCUST_Laser_Weapon_System.jpg",
+      "credit": "Venetia Gonzales / U.S. Army",
+      "notice": "DoW",
+      "work": "M1301 Infantry Squad Vehicle equipped with a BlueHalo LOCUST Laser Weapon System.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:M1301_Infantry_Squad_Vehicle_equipped_with_a_BlueHalo_LOCUST_Laser_Weapon_System.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/M1301_Infantry_Squad_Vehicle_equipped_with_a_BlueHalo_LOCUST_Laser_Weapon_System.jpg",
+      "width": 1299,
+      "height": 900,
+      "sha1": "de10084be1edbaa5d662fd4e908f4b6d1b7ab71c",
+      "preview": "KUV-029.jpg"
+    },
+    {
+      "id": "KUV-030",
+      "stories": [
+        "UUT-030"
+      ],
+      "type": "illustration",
+      "title": "Guam avaruudesta",
+      "checked": "2026-12-31",
+      "caption": "Guamin saari NASAn Earth Observing-1 -satelliitin kuvaamana 30.12.2011.",
+      "source": "https://commons.wikimedia.org/wiki/File:Guam_ali_2011364_lrg.jpg",
+      "credit": "NASA",
+      "work": "Guam ali 2011364 lrg.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:Guam_ali_2011364_lrg.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Guam_ali_2011364_lrg.jpg",
+      "width": 3994,
+      "height": 5148,
+      "sha1": "688e670f1e1d2bd4b1bb4d038db12946b52ed002",
+      "preview": "KUV-030.jpg"
+    },
+    {
+      "id": "KUV-031",
+      "stories": [
+        "UUT-031"
+      ],
+      "type": "link",
+      "title": "Merijalkaväen MRADR-tutka",
+      "checked": "2026-12-31",
+      "source": "https://investors.leidos.com/news-releases/news-release-details/leidos-building-low-signature-air-defense-marines",
+      "credit": "Leidos",
+      "status": "Käyttölupa avoinna",
+      "note": "Valmistaja on nimennyt kuvan lähteen. Tiedotteessa ei vahvisteta oikeutta julkaista kuvaa vapaasti muualla."
+    },
+    {
+      "id": "KUV-032",
+      "stories": [
+        "UUT-032"
+      ],
+      "type": "link",
+      "title": "ICEYEn satelliittitiedustelun kokeilu",
+      "checked": "2026-12-31",
+      "source": "https://www.iceye.com/newsroom/press-releases/iceye-led-consortium-brings-space-based-isr-and-ai-enabled-target-recognition-into-finlands-f-35",
+      "credit": "ICEYE",
+      "status": "Käyttölupa avoinna",
+      "note": "Tiedotteen kuvitus esittelee tiedusteluryhmää. Käyttöehdot on vahvistettava ennen kuvan kopiointia."
+    },
+    {
+      "id": "KUV-033",
+      "stories": [
+        "UUT-033"
+      ],
+      "type": "illustration",
+      "title": "Ilmavoimien Hornet",
+      "checked": "2026-12-31",
+      "caption": "Suomen ilmavoimien F/A-18C Hornet esiintyi Royal International Air Tattoo -lentonäytöksessä heinäkuussa 2025.",
+      "source": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_McDonnell_Douglas_FA-18C_Hornet_HN-442_Royal_International_Air_Tattoo_2025_02.jpg",
+      "credit": "Julian Herzog",
+      "work": "Finnish Air Force McDonnell Douglas FA-18C Hornet HN-442 Royal International Air Tattoo 2025 02.jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Finnish_Air_Force_McDonnell_Douglas_FA-18C_Hornet_HN-442_Royal_International_Air_Tattoo_2025_02.jpg",
+      "width": 4096,
+      "height": 2560,
+      "sha1": "90bdbe6f5344b804f2fd78908f1d7b79d83132b2",
+      "preview": "KUV-033.jpg"
+    },
+    {
+      "id": "KUV-034",
+      "stories": [
+        "UUT-035"
+      ],
+      "type": "illustration",
+      "title": "David’s Slingin ohjuslaukaisu",
+      "checked": "2026-12-31",
+      "caption": "Israelin David’s Sling -järjestelmästä laukaistaan torjuntaohjus.",
+      "note": "Kuva on Israelin puolustusvoimien julkaisema.",
+      "source": "https://commons.wikimedia.org/wiki/File:David-Sling-0016.jpg",
+      "credit": "IDF Spokesperson’s Unit photographer / IDF Spokesperson's Unit",
+      "work": "David-Sling-0016.jpg",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/David-Sling-0016.jpg",
+      "width": 1086,
+      "height": 731,
+      "sha1": "beb05a5fd0d10b75d78604c30711de6a924383fe",
+      "preview": "KUV-034.jpg"
+    },
+    {
+      "id": "KUV-035",
+      "stories": [
+        "UUT-037"
+      ],
+      "type": "illustration",
+      "title": "Sulinan majakka",
+      "checked": "2026-12-31",
+      "caption": "Sulinaan Tonavan suulle rakennettu majakka syyskuussa 2009.",
+      "note": "Kuva esittelee tapahtumapaikan ympäristöä.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_in_Sulina.jpg",
+      "credit": "Mmiszka",
+      "work": "Lighthouse in Sulina.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Lighthouse_in_Sulina.jpg",
+      "width": 1920,
+      "height": 2305,
+      "sha1": "c453599c6baea9229d20e94be7ae571f307bfe2d",
+      "preview": "KUV-035.jpg"
+    },
+    {
+      "id": "KUV-036",
+      "stories": [
+        "UUT-042"
+      ],
+      "type": "illustration",
+      "title": "Martin Herem",
+      "checked": "2026-12-31",
+      "caption": "Martin Herem Viron ulkoministeriön kuvassa helmikuussa 2021.",
+      "source": "https://commons.wikimedia.org/wiki/File:Martin_Herem_(2021).jpg",
+      "credit": "Estonian Foreign Ministry",
+      "work": "Martin Herem (2021).jpg",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Martin_Herem_%282021%29.jpg",
+      "width": 3306,
+      "height": 4837,
+      "sha1": "3331fd451d53014a776272d9cdbfea8dbb194ad8",
+      "preview": "KUV-036.jpg"
+    },
+    {
+      "id": "KUV-037",
+      "stories": [
+        "UUT-043"
+      ],
+      "type": "illustration",
+      "title": "Skyranger 35 Sveitsissä",
+      "checked": "2026-12-31",
+      "caption": "Skyranger 35 -ilmatorjuntatykki esittelyssä MAN-kuorma-auton alustalla Churissa Sveitsissä heinäkuussa 2026.",
+      "source": "https://commons.wikimedia.org/wiki/File:Chur_-_Skyranger_35.jpg",
+      "credit": "Kecko",
+      "work": "Chur - Skyranger 35.jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chur_-_Skyranger_35.jpg",
+      "width": 4720,
+      "height": 3147,
+      "sha1": "ec59c907c3e3b64dce71d57ed9e67be681dd7e59",
+      "preview": "KUV-037.jpg"
+    },
+    {
+      "id": "KUV-038",
+      "stories": [
+        "UUT-044"
+      ],
+      "type": "illustration",
+      "title": "Troy Meink avaruusvoimien vieraana",
+      "checked": "2026-12-31",
+      "caption": "Yhdysvaltain ilmavoimaministeri Troy Meink tutustui avaruusvoimien toimintaan Coloradossa toukokuussa 2025.",
+      "source": "https://commons.wikimedia.org/wiki/File:Secretary_of_the_Air_Force_Troy_Meink_goes_on_Space_Warfighting_Immersion_Tour_(9071127).jpg",
+      "credit": "David Grim / U.S. Space Force",
+      "notice": "DoW",
+      "work": "Secretary of the Air Force Troy Meink goes on Space Warfighting Immersion Tour (9071127).jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:Secretary_of_the_Air_Force_Troy_Meink_goes_on_Space_Warfighting_Immersion_Tour_(9071127).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Secretary_of_the_Air_Force_Troy_Meink_goes_on_Space_Warfighting_Immersion_Tour_%289071127%29.jpg",
+      "width": 4791,
+      "height": 3833,
+      "sha1": "0d10fc7620f535da26c9a4c80fe3010dddfa7518",
+      "preview": "KUV-038.jpg"
+    },
+    {
+      "id": "KUV-039",
+      "stories": [
+        "UUT-045"
+      ],
+      "type": "illustration",
+      "title": "Kongressitalo Washingtonissa",
+      "checked": "2026-12-31",
+      "caption": "Yhdysvaltain kongressin molemmat kamarit kokoontuvat Washingtonin Capitolissa. Kuva on vuodelta 2007.",
+      "source": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+      "credit": "Noclip",
+      "work": "Capitol Building Full View.jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Capitol_Building_Full_View.jpg",
+      "width": 7168,
+      "height": 3072,
+      "sha1": "87a618ab80d70c80affaa65ee4f28c2fc14c826c",
+      "preview": "KUV-039.jpg"
+    },
+    {
+      "id": "KUV-040",
+      "stories": [
+        "UUT-046"
+      ],
+      "type": "illustration",
+      "title": "Kertšinsalmen sillan rinnakkaiset väylät",
+      "checked": "2026-12-31",
+      "caption": "Maantie ja rautatie kulkivat rinnakkain Kertšinsalmen sillalla vuonna 2020.",
+      "note": "Arkistokuva näyttää sillan ennen myöhempiä vaurioita.",
+      "source": "https://commons.wikimedia.org/wiki/File:Crimean_bridge_-_car_and_train.jpg",
+      "credit": "Пресс-служба Правительства республики Крым / Совет министров Республики Крым",
+      "work": "Crimean bridge - car and train.jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Crimean_bridge_-_car_and_train.jpg",
+      "width": 1280,
+      "height": 719,
+      "sha1": "6e712c6e166e8133e5d1e52a0d45bf48a03aa2fb",
+      "preview": "KUV-040.jpg"
+    },
+    {
+      "id": "KUV-041",
+      "stories": [
+        "UUT-047"
+      ],
+      "type": "illustration",
+      "title": "Moskovan öljynjalostamo",
+      "checked": "2026-12-31",
+      "caption": "Moskovan öljynjalostamo heinäkuussa 2022.",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_oil_refinery_(52205614839).jpg",
+      "credit": "kishjar? from Moscow, Russia",
+      "work": "Moscow oil refinery (52205614839).jpg",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Moscow_oil_refinery_%2852205614839%29.jpg",
+      "width": 5964,
+      "height": 3981,
+      "sha1": "5130d1bcc0e37e85593d5431e5d2f55074ea5f48",
+      "preview": "KUV-041.jpg"
+    },
+    {
+      "id": "KUV-042",
+      "stories": [
+        "UUT-049"
+      ],
+      "type": "illustration",
+      "title": "Yhdysvaltain ilmavoimien F-35A",
+      "checked": "2026-12-31",
+      "caption": "Yhdysvaltain ilmavoimien F-35A-hävittäjä ilmatankkauslennolla toukokuussa 2013.",
+      "note": "Kuva havainnollistaa konetyyppiä. Se on otettu ennen Havannan iskua. Lähdetiedosto on valmiiksi rajattu.",
+      "source": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+      "credit": "Donald R. Allen / U.S. Air Force",
+      "notice": "DoW",
+      "work": "F-35A flight (cropped).jpg",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/61/F-35A_flight_%28cropped%29.jpg",
+      "width": 1772,
+      "height": 1271,
+      "sha1": "4eb68240fe9e4727aad84cba7d831ff9972dea89",
+      "preview": "KUV-042.jpg"
+    },
+    {
+      "id": "KUV-043",
+      "stories": [
+        "UUT-050"
+      ],
+      "type": "illustration",
+      "title": "Karatševin kaupunki",
+      "checked": "2026-12-31",
+      "caption": "Karatševin kaupunki Brjanskin alueella Venäjällä huhtikuussa 2015.",
+      "note": "Kaupunkikuva on ajalta ennen iskua.",
+      "source": "https://commons.wikimedia.org/wiki/File:Karachev,_Bryansk_Oblast,_Russia_-_panoramio_(1).jpg",
+      "credit": "Анатолий Таранцов",
+      "work": "Karachev, Bryansk Oblast, Russia - panoramio (1).jpg",
+      "license": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Karachev%2C_Bryansk_Oblast%2C_Russia_-_panoramio_%281%29.jpg",
+      "width": 4608,
+      "height": 3456,
+      "sha1": "54dd04334b0417fdc6319ce84797c443cdb829d0",
+      "preview": "KUV-043.jpg"
+    },
+    {
+      "id": "KUV-044",
+      "stories": [
+        "UUT-051"
+      ],
+      "type": "link",
+      "title": "Lennokintorjuntatutka tiedotteessa",
+      "checked": "2026-12-31",
+      "source": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia",
+      "credit": "Suomen puolustusministeriö",
+      "status": "Käyttölupa avoinna",
+      "note": "Tiedotteessa on kuva lennokintorjuntatutkasta. Julkaisu ei vahvista tilatun tutkan tyyppiä eikä anna kuvalle avointa lisenssiä."
+    },
+    {
+      "id": "KUV-045",
+      "stories": [
+        "UUT-052"
+      ],
+      "type": "link",
+      "title": "Hurricane 3000 -mikroaaltoase",
+      "checked": "2026-12-31",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/china-unveils-microwave-weapon-for-countering-drone-swarms",
+      "credit": "Sohu Military / The Star",
+      "status": "Käyttölupa avoinna",
+      "note": "Julkaisu nimeää kuvatoimittajan. Kuvan käyttöön tarvitaan erillinen lupa."
+    },
+    {
+      "id": "KUV-046",
+      "stories": [
+        "UUT-053"
+      ],
+      "type": "illustration",
+      "title": "Venäläinen S-400",
+      "checked": "2026-12-31",
+      "caption": "S-400-ilmatorjuntajärjestelmän laukaisuajoneuvo toukokuussa 2015.",
+      "note": "Arkistokuva havainnollistaa järjestelmätyyppiä. Se ei osoita toimitusta Intiaan.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+      "credit": "Соколрус",
+      "work": "С-400 «Триумф».JPG",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+      "width": 5184,
+      "height": 3456,
+      "sha1": "024dd7fba421fbc85d7f395bd0d3d073e2ea7f43",
+      "preview": "KUV-046.jpg"
+    },
+    {
+      "id": "KUV-047",
+      "stories": [
+        "UUT-054"
+      ],
+      "type": "link",
+      "title": "Viettelin 37 mm:n ilmatorjuntatykki",
+      "checked": "2026-12-31",
+      "source": "https://commons.wikimedia.org/wiki/File:Viettel_modernized_37_mm_self-propelled_anti-aircraft_gun_(PPK-37)_at_Vietnam_International_Defence_Expo_2026.jpg",
+      "credit": "Nkhoa1333333 / Wikimedia Commons",
+      "status": "Poistopyyntö",
+      "note": "Kuvan yhteydessä on CC BY-SA 4.0 -merkintä ja poistopyyntö. Käyttöoikeus on tarkistettava uudelleen."
+    },
+    {
+      "id": "KUV-048",
+      "stories": [
+        "UUT-055"
+      ],
+      "type": "illustration",
+      "title": "Ka-52 ilmassa",
+      "checked": "2026-12-31",
+      "caption": "Ka-52-taisteluhelikopteri lensi ilmailunäytöksessä Voronežissa syyskuussa 2014.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ka-52_at_an_air_show_in_Voronezh_2014.jpg",
+      "credit": "Роман Дергунов",
+      "work": "Ka-52 at an air show in Voronezh 2014.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ka-52_at_an_air_show_in_Voronezh_2014.jpg",
+      "width": 3348,
+      "height": 2232,
+      "sha1": "9756a0e9d64093ec7742f8d4b482b11c1e57d561",
+      "preview": "KUV-048.jpg"
+    },
+    {
+      "id": "KUV-049",
+      "stories": [
+        "UUT-056"
+      ],
+      "type": "link",
+      "title": "GJ-12 Zhuhain näyttelyssä",
+      "checked": "2026-12-31",
+      "source": "https://commons.wikimedia.org/wiki/File:CNS_20261206_GJ-12_Type_E_CCA.png",
+      "credit": "中国新闻社 / China News Service",
+      "status": "Videon oikeudet avoinna",
+      "note": "Videosta otettu ruutukuva on merkitty CC BY 4.0 -lisenssillä. Lähdesivu huomauttaa mahdollisista muiden medioiden oikeuksista. Alkuperäinen kuvaaja on varmistettava."
+    },
+    {
+      "id": "KUV-050",
+      "stories": [
+        "UUT-057"
+      ],
+      "type": "illustration",
+      "title": "Stingerit Taiwanissa",
+      "checked": "2026-12-31",
+      "caption": "Stinger-ohjusten kaksoislaukaisulaite oli esillä Taipeissa elokuussa 2015.",
+      "source": "https://commons.wikimedia.org/wiki/File:TAF,_Taipei,_Taiwan,_%E9%9B%99%E8%81%AF%E8%A3%9D%E5%88%BA%E9%87%9D%E9%A3%9B%E5%BD%88%E6%AD%A6%E5%99%A8%E7%B3%BB%E7%B5%B1,_%E7%A9%BA%E8%BB%8D%E7%B8%BD%E9%83%A8%E8%88%8A%E5%9D%80,_%E5%8F%B0%E5%8C%97,_%E5%8F%B0%E7%81%A3_(19588120724).jpg",
+      "credit": "bryan...",
+      "work": "TAF, Taipei, Taiwan, 雙聯裝刺針飛彈武器系統, 空軍總部舊址, 台北, 台灣 (19588120724).jpg",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/TAF%2C_Taipei%2C_Taiwan%2C_%E9%9B%99%E8%81%AF%E8%A3%9D%E5%88%BA%E9%87%9D%E9%A3%9B%E5%BD%88%E6%AD%A6%E5%99%A8%E7%B3%BB%E7%B5%B1%2C_%E7%A9%BA%E8%BB%8D%E7%B8%BD%E9%83%A8%E8%88%8A%E5%9D%80%2C_%E5%8F%B0%E5%8C%97%2C_%E5%8F%B0%E7%81%A3_%2819588120724%29.jpg",
+      "width": 2932,
+      "height": 2200,
+      "sha1": "e31b3d242753009d6f895a3b57e4d0fbb702c746",
+      "preview": "KUV-050.jpg"
+    },
+    {
+      "id": "KUV-051",
+      "stories": [
+        "UUT-058"
+      ],
+      "type": "illustration",
+      "title": "Taiwanin F-16V-hävittäjät",
+      "checked": "2026-12-31",
+      "caption": "Taiwanin F-16V-hävittäjät saattoivat presidentin konetta marraskuussa 2024.",
+      "note": "Kuvassa on jo aiemmin käytössä ollutta kalustoa.",
+      "source": "https://commons.wikimedia.org/wiki/File:11.30_%E3%80%8C%E7%B9%81%E6%A6%AE%E5%8D%97%E5%B3%B6_%E6%99%BA%E6%85%A7%E6%B0%B8%E7%BA%8C%E3%80%8DF-16%EF%BC%B6%E6%88%B0%E6%A9%9F%E4%BC%B4%E9%A3%9B_(54174374008).jpg",
+      "credit": "Wang Yu Ching / 總統府 · Taiwanin presidentinkanslia",
+      "work": "11.30 「繁榮南島 智慧永續」F-16Ｖ戰機伴飛 (54174374008).jpg",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/11.30_%E3%80%8C%E7%B9%81%E6%A6%AE%E5%8D%97%E5%B3%B6_%E6%99%BA%E6%85%A7%E6%B0%B8%E7%BA%8C%E3%80%8DF-16%EF%BC%B6%E6%88%B0%E6%A9%9F%E4%BC%B4%E9%A3%9B_%2854174374008%29.jpg",
+      "width": 2048,
+      "height": 1121,
+      "sha1": "7b7e446f7a2173e1936eee2962b1f933f1f092d7",
+      "preview": "KUV-051.jpg"
+    },
+    {
+      "id": "KUV-052",
+      "stories": [
+        "UUT-019",
+        "UUT-048"
+      ],
+      "type": "illustration",
+      "title": "NASAMS Oulussa",
+      "checked": "2026-12-31",
+      "caption": "Suomen NASAMS II -laukaisulaite oli esillä Oulun kauppatorilla itsenäisyyspäivänä 2023.",
+      "note": "Kuva näyttää Suomessa käytössä olevan version.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sisu_E13TP_military_truck_and_NASAMS_II_missile_launcher_in_Oulu_20231206_001.jpg",
+      "credit": "Mikko J. Putkonen (Methem)",
+      "work": "Sisu E13TP military truck and NASAMS II missile launcher in Oulu 20231206 001.jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sisu_E13TP_military_truck_and_NASAMS_II_missile_launcher_in_Oulu_20231206_001.jpg",
+      "width": 4128,
+      "height": 3096,
+      "sha1": "2bfa407c0e58ec4d6704746e9fdb98d486f0572d",
+      "preview": "KUV-052.jpg"
+    },
+    {
+      "id": "KUV-053",
+      "stories": [
+        "UUT-026"
+      ],
+      "type": "link",
+      "title": "PAC-3 Edgen hakupääkoe",
+      "checked": "2026-12-31",
+      "source": "https://news.lockheedmartin.com/2026-12-17-PAC-3-Edge-TM-Team-Completes-Seeker-Compatibility-Test%2C-Advancing-Future-Interceptor-Development",
+      "credit": "Lockheed Martin",
+      "status": "Käyttölupa avoinna",
+      "note": "Valmistajan kuvamateriaalin käytöstä ja rajauksesta on sovittava erikseen."
+    }
+  ]
+}
