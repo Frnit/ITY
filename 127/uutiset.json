@@ -957,11 +957,12 @@
     {
       "id": "UUT-033",
       "title": "Suomi mukaan Naton pysyvään aluevalvontaan",
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "topic": "Ilmavalvonta ja aluevalvonta",
       "paragraphs": [
-        "Suomen on määrä osallistua vuoden 2027 alusta Naton integroidun ilma- ja ohjuspuolustuksen pysyvään aluevalvontaan. Puolustusministeri Antti Häkkänen kertoi 22.12. Lentopostin välittämässä lausunnossa, että Suomen aluetta valvotaan jatkossakin lähtökohtaisesti suomalaisilla suorituskyvyillä.",
+        "Suomen on määrä osallistua vuoden 2027 alusta Naton integroidun ilma- ja ohjuspuolustuksen pysyvään aluevalvontaan. Puolustusministeri Antti Häkkänen kertoi 22.12. puolustusministeriön tiedotteessa, että Suomen aluetta valvotaan jatkossakin lähtökohtaisesti suomalaisilla suorituskyvyillä.",
         "Naton ilmajohtoporras AIRCOM ja sen alaiset johtoportaat voivat osallistua Suomen alueellisen koskemattomuuden valvontaan ja turvaamiseen yhdessä Puolustusvoimien kanssa.",
+        "Puolustusvoimien entinen komentaja, kansanedustaja Jarmo Lindberg arvioi Iltalehdessä 30.12., että suurin hyöty on laajempi ilmatilannekuva. Hänen mukaansa Suomi saa käyttöönsä muun muassa Pohjois-Norjan ja Baltian maiden tutkien tuottamaa tietoa.",
         "Nato on vuoden 2026 aikana laajentanut vuodesta 1961 jatkunutta ilmavalvontatehtäväänsä. Päivystävien hävittäjien rinnalla liittokunnan ilmapuolustukseen kuuluu maalta ja mereltä toimivia järjestelmiä. Tehtävästä vastaa Naton Euroopan-joukkojen komentaja."
       ],
       "observations": [
@@ -969,12 +970,20 @@
       ],
       "links": [
         {
+          "label": "Puolustusministeriö 22.12. · liittyminen aluevalvontaan",
+          "url": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-liittyy-naton-integroituun-ilma-ja-ohjuspuolustukseen"
+        },
+        {
           "label": "Lentoposti 22.12. · Suomen osallistuminen",
           "url": "https://lentoposti.fi/uutiset/suomi_liittyy_naton_integroituun_ilma_ja_ohjuspuolustukseen"
         },
         {
           "label": "Nato · ilmapuolustuksen tehtävät",
           "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/nato-air-defence"
+        },
+        {
+          "label": "Iltalehti 30.12. · Lindbergin arvio",
+          "url": "https://www.iltalehti.fi/kotimaa/a/0bb4e0c8-fe02-41be-97e0-6d0a86f2e6fe"
         }
       ]
     },
