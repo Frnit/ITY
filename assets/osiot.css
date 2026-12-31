@@ -1,0 +1,21 @@
+/* Sama neljän kohdan navigaatio kaikissa numeron näkymissä. */
+@media(max-width:900px){
+  header .sections a{padding:0 10px;justify-content:center;flex:1;font-size:14px;gap:6px}
+}
+@media(max-width:800px){header .sections a svg{display:none}}
+@media(max-width:700px){
+  header nav.sections, .news header nav.sections, .compose header nav.sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+  header .sections a{height:42px;min-height:42px;font-size:14px;padding:0 2px}
+  header .sections a svg{display:block;width:16px}
+  header .wrap:before{bottom:84px}
+}
+@media(max-width:385px){
+  header .sections a svg{display:none}
+  header .sections a{font-size:13px}
+}
+#openMedia{display:inline-flex;align-items:center;font-size:14px;padding:10px 0;margin-right:12px}
+#photos{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}
+#photos a,#photos button{font-weight:700;color:var(--accent)}
+#photos button{padding:6px 0;background:none;text-align:left;justify-content:start}
+#photos button:disabled{color:var(--muted);cursor:default}
+#photoProgress:not(:empty){margin-top:6px}

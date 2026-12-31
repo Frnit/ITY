@@ -118,6 +118,8 @@ function start(settings,data) {
     $("version").textContent=fmt(t.date);
     $("chars").textContent=t.mergedInto?"":characters(t)+" merkkiä";
     $("mark").textContent=t.mergedInto?"Yhdistetty":"Luonnos";
+    $("openMedia").href="../media/#"+t.id;
+    $("openMedia").hidden=!!t.mergedInto;
     $("openSelector").hidden=$("references").hidden=!!t.mergedInto;
     $("category").textContent=t.topic;
     $("copyLabel").textContent="Kopioi linkki";

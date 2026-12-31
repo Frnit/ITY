@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
-pages = ["index.html", "uutiset/index.html", "koosta/index.html"]
+pages = ["index.html", "uutiset/index.html", "koosta/index.html", "media/index.html"]
 
 
 def read(path):
@@ -56,5 +56,6 @@ write(target / "lahteet.json", {**start, "subjects": sources["subjects"], "types
                                 "entries": [], "sources": {}})
 write(target / "tiivistelmat.json", {**start, "items": []})
 write(target / "uutiset.json", {**start, "items": []})
+write(target / "media.json", {**start, "items": []})
 print(f"Luotu kansio {target.name} numeron {old['issue']} pohjalta.")
 print(f"Etusivu säilyi ennallaan. Hyväksytty vaihto: python3 tyokalut/vaihda_numero.py {issue}")
