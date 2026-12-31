@@ -7,6 +7,17 @@ const MediaBank = (() => {
   const needsNotice = p=>p.notice==="DoW";
   const picture = p => p.type==="event" || p.type==="illustration";
   const kind = p => p.type==="event" ? "Tapahtumakuva" : "Kuvituskuva";
+  // DVIDSin julkinen kuvatiedosto ei salli selaimen suoraa ZIP-hakua.
+  // Säilytä lähdeosoite ja tarjoa tarkistettu kopio tämän numeron kansiosta.
+  function localCopy(p) {
+    const id = /^https:\/\/www\.dvidshub\.net\/image\/(\d+)\//.exec(p.source)?.[1];
+    const photo = /^https:\/\/d1ldvf68ux039x\.cloudfront\.net\/thumbs\/photos\/\d{4}\/(\d+)\/2000w_q95\.jpg$/.exec(p.original);
+    return !!photo && photo[1]===id && p.preview===p.id+".jpg" &&
+      p.license==="Public domain" && p.notice==="DoW" && p.terms==="https://www.dvidshub.net/about/copyright";
+  }
+  const downloadURL = p => localCopy(p)
+    ? new URL("../media/tiedostot/"+p.preview+"?v="+p.sha1.slice(0,10),location.href).href
+    : p.original;
   const external = u => {
     const url = new URL(u);
     return url.protocol==="https:" && !url.username && !url.password &&
@@ -26,7 +37,7 @@ const MediaBank = (() => {
       ids.add(p.id);
       if (p.type==="link" && p.note && !p.original && !p.preview) continue;
       if (!picture(p) || !p.caption || !p.license || !external(p.terms) ||
-          !external(p.original) || !/^https:\/\/(?:upload\.wikimedia\.org\/wikipedia\/commons|api\.army\.mil\/e2\/c\/images)\//.test(p.original) ||
+          !external(p.original) || (!localCopy(p) && !/^https:\/\/(?:upload\.wikimedia\.org\/wikipedia\/commons|api\.army\.mil\/e2\/c\/images)\//.test(p.original)) ||
           !/^[a-f0-9]{40}$/.test(p.sha1) || !/^KUV-\d{3,6}\.(jpg|png|webp)$/.test(p.preview) ||
           !p.preview.startsWith(p.id+".")) throw Error("Kuvan lähde tai oikeudet");
     }
@@ -57,7 +68,7 @@ const MediaBank = (() => {
       "Kuva – "+p.credit+" · "+p.license,
       p.work,p.source,p.source===p.terms ? "" : p.terms,
       p.original,p.width+" × "+p.height+" px",
-      p.note?.includes("rajattu") || p.note?.includes("rajaus tiedostosta") ? p.note : ""
+      localCopy(p) || p.note?.includes("rajattu") || p.note?.includes("rajaus tiedostosta") ? p.note : ""
     ].filter(Boolean).join("\n"));
     if (images.some(needsNotice)) blocks.push(disclaimer);
     return [title+" – kuvat",...blocks].join("\n\n")+"\n";
@@ -76,5 +87,5 @@ const MediaBank = (() => {
     save(new Blob(["\ufeff",bytes(manifest(images,title))],{type:"text/plain;charset=utf-8"}),
       name(title)+" – kuvatekstit.txt");
   }
-  return {needsNotice,disclaimer,load,store,restore,kind,picture,name,filename,manifest,save,saveText,bytes};
+  return {needsNotice,disclaimer,load,store,restore,kind,picture,localCopy,downloadURL,name,filename,manifest,save,saveText,bytes};
 })();

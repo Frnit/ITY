@@ -1179,13 +1179,22 @@
       "stories": [
         "UUT-031"
       ],
-      "type": "link",
+      "type": "illustration",
       "title": "MRADR-tutkan kuljetuskoe Kaliforniassa",
       "checked": "2026-12-31",
+      "caption": "Yhdysvaltain merijalkaväen CH-53E Super Stallion -helikopteri nosti MRADR-ilmatorjuntatutkan ilmaan kuljetuskokeessa Twentynine Palmsissa Kaliforniassa 30.7.2025.",
+      "note": "Kuvassa on jutun tutkamalli ennen tuotantotilausta. ZIP-pakettiin tulee DVIDSin julkaisema 1 999 × 1 333 pikselin versio. Täysikokoinen kuva (6 720 × 4 480 pikseliä) on saatavilla erikseen DVIDSin kuvasivulta kirjautumalla.",
       "source": "https://www.dvidshub.net/image/9240210/marines-with-hmh-361-conduct-mradr-lift",
       "credit": "Lance Cpl. Richard PerezGarcia / U.S. Marine Corps",
-      "status": "Public domain · lataus DVIDSistä",
-      "note": "CH-53E-helikopteri nosti MRADR-tutkan Twentynine Palmsissa 30.7.2025. Alkuperäisen kuvan saa DVIDSin kautta erikseen. Huomioi kuvaajan nimi ja DVIDSin vastuuvapauslauseke."
+      "notice": "DoW",
+      "work": "Marines with HMH 361 conduct MRADR lift · DVIDS 9240210 · 250730-M-PG000-1415",
+      "license": "Public domain",
+      "terms": "https://www.dvidshub.net/about/copyright",
+      "original": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2508/9240210/2000w_q95.jpg",
+      "width": 1999,
+      "height": 1333,
+      "sha1": "32d8489be4353a355c8e3b9d3073121f5400b964",
+      "preview": "KUV-060.jpg"
     }
   ]
 }
