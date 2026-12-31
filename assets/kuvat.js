@@ -7,6 +7,20 @@ const MediaBank = (() => {
   const needsNotice = p=>p.notice==="DoW";
   const picture = p => p.type==="event" || p.type==="illustration";
   const kind = p => p.type==="event" ? "Tapahtumakuva" : "Kuvituskuva";
+  // Tiedotekuvan käyttöoikeus koskee tiettyä uutista. Tiedostoa ei peilata
+  // galleriaan. Selain noutaa sen julkaisijalta vasta uutisen ZIP-viennissä.
+  const editorial = p => p.delivery==="editorial";
+  const extension = p => editorial(p) ? p.format : p.preview.split(".")[1];
+  function pressPhoto(p) {
+    if (p.stories.length!==1 || p.preview || !p.note) return false;
+    return (p.license==="Media Use" && p.format==="jpg" && p.terms===p.source &&
+      /^https:\/\/www\.mynewsdesk\.com\/forsvarsmakten\/images\/[\w-]+$/.test(p.source) &&
+      /^https:\/\/mnd-assets\.mynewsdesk\.com\/image\/upload\/fl_attachment\/[\w-]+$/.test(p.original)) ||
+      (p.license==="© ICEYE · mediakäyttö" && p.format==="png" &&
+      p.terms==="https://www.iceye.com/newsroom/media-assets" &&
+      /^https:\/\/www\.iceye\.com\/newsroom\/press-releases\/[\w-]+$/.test(p.source) &&
+      /^https:\/\/www\.iceye\.com\/hubfs\/Press_Releases\/(?:[\w.-]|%20)+\.png(?:\?hsLang=en)?$/.test(p.original));
+  }
   // DVIDSin julkinen kuvatiedosto ei salli selaimen suoraa ZIP-hakua.
   // Säilytä lähdeosoite ja tarjoa tarkistettu kopio tämän numeron kansiosta.
   function localCopy(p) {
@@ -35,10 +49,17 @@ const MediaBank = (() => {
           !p.stories.every(id=>drafts.has(id)) || !p.credit || !p.title || !external(p.source))
         throw Error("Kuvatiedot");
       ids.add(p.id);
-      if (p.type==="link" && p.note && !p.original && !p.preview) continue;
-      if (!picture(p) || !p.caption || !p.license || !external(p.terms) ||
-          !external(p.original) || (!localCopy(p) && !/^https:\/\/(?:upload\.wikimedia\.org\/wikipedia\/commons|api\.army\.mil\/e2\/c\/images)\//.test(p.original)) ||
-          !/^[a-f0-9]{40}$/.test(p.sha1) || !/^KUV-\d{3,6}\.(jpg|png|webp)$/.test(p.preview) ||
+      if (p.type==="link" && p.note && !p.original && !p.preview && !p.delivery &&
+          (!p.terms || external(p.terms))) continue;
+      if (!picture(p) || !p.caption || !p.license || !external(p.terms) || !external(p.original) ||
+          (p.origin && !external(p.origin)) || !/^[a-f0-9]{40}$/.test(p.sha1))
+        throw Error("Kuvan lähde tai oikeudet");
+      if (editorial(p)) {
+        if (!pressPhoto(p)) throw Error("Tiedotekuvan käyttöehdot");
+        continue;
+      }
+      if (p.delivery || (!localCopy(p) && !/^https:\/\/(?:upload\.wikimedia\.org\/wikipedia\/commons|api\.army\.mil\/e2\/c\/images)\//.test(p.original)) ||
+          !/^KUV-\d{3,6}\.(jpg|png|webp)$/.test(p.preview) ||
           !p.preview.startsWith(p.id+".")) throw Error("Kuvan lähde tai oikeudet");
     }
     return bank;
@@ -61,14 +82,14 @@ const MediaBank = (() => {
 
   const name = title => title.normalize("NFC").replace(/[<>:"/\\|?*\x00-\x1f]+/g," ")
     .replace(/\s+/g," ").trim().slice(0,100).replace(/[ .]+$/,"") || "Ilmapuolustuksen uutisia";
-  const filename = (p,i,title) => name(title)+" "+String(i+1).padStart(2,"0")+"."+p.preview.split(".")[1];
+  const filename = (p,i,title) => name(title)+" "+String(i+1).padStart(2,"0")+"."+extension(p);
   function manifest(images,title) {
     const blocks = images.map((p,i)=>[
       filename(p,i,title),kind(p)+". "+p.caption,
       "Kuva – "+p.credit+" · "+p.license,
-      p.work,p.source,p.source===p.terms ? "" : p.terms,
+      p.work,p.origin,p.source,p.source===p.terms ? "" : p.terms,p.changes,
       p.original,p.width+" × "+p.height+" px",
-      localCopy(p) || p.note?.includes("rajattu") || p.note?.includes("rajaus tiedostosta") ? p.note : ""
+      editorial(p) || localCopy(p) || p.note?.includes("rajattu") || p.note?.includes("rajaus tiedostosta") ? p.note : ""
     ].filter(Boolean).join("\n"));
     if (images.some(needsNotice)) blocks.push(disclaimer);
     return [title+" – kuvat",...blocks].join("\n\n")+"\n";
@@ -87,5 +108,5 @@ const MediaBank = (() => {
     save(new Blob(["\ufeff",bytes(manifest(images,title))],{type:"text/plain;charset=utf-8"}),
       name(title)+" – kuvatekstit.txt");
   }
-  return {needsNotice,disclaimer,load,store,restore,kind,picture,localCopy,downloadURL,name,filename,manifest,save,saveText,bytes};
+  return {needsNotice,disclaimer,load,store,restore,kind,picture,editorial,extension,localCopy,downloadURL,name,filename,manifest,save,saveText,bytes};
 })();

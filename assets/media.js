@@ -86,7 +86,7 @@ function start(settings,news,bank) {
     return "Nimeä tekijä ja lähde, linkitä lisenssiin ja kerro muutoksista."+
       (p.license.includes("BY-SA") ? " Jaa muunnelma samalla tai yhteensopivalla lisenssillä." : "");
   }
-  function shot(p,card) {
+  function photoButton(p,caption,credit,full) {
     const open=el("button",undefined,"photo");
     open.setAttribute("aria-label","Suurenna kuva – "+p.title);
     const img=el("img");
@@ -96,6 +96,23 @@ function start(settings,news,bank) {
     const icon=el("span");
     icon.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#magn"/><path d="M7.5 10.6h6.2m-3.1-3v6"/></svg>';
     open.append(img,icon);
+    open.onclick=()=>{
+      $("pictureTitle").textContent=p.title;
+      const big=img.cloneNode();
+      big.loading="eager";
+      $("large").replaceChildren(big);
+      $("legend").replaceChildren(caption.cloneNode(true),credit.cloneNode(true),link(p.source,p.work),full.cloneNode(true));
+      $("light").showModal();
+    };
+    return open;
+  }
+  function pressInfo(p) {
+    const info=el("div",undefined,"pressInfo");
+    info.append(el("strong","Vain uutiskäyttöön"),el("p",p.note),link(p.source,"Katso kuva julkaisijan sivulla"));
+    return info;
+  }
+  function shot(p,card) {
+    const editorial=MediaBank.editorial(p);
     const box=el("div",undefined,"inside");
     const heading=el("h3",p.title), sub=el("div",undefined,"sub");
     for (const id of p.stories) sub.append(link(storyURL(id),stories.get(id).title));
@@ -105,9 +122,14 @@ function start(settings,news,bank) {
     credit.append(p.credit+" · ",link(p.terms,p.license));
     const details=el("details");
     details.append(el("summary","Kuvan käyttö ja lähteet"));
-    if (p.note) details.append(el("p",p.note));
-    details.append(el("p",usage(p)),link(p.source,p.work),
-      el("p","Lähteen pienoiskuva ilman lisärajausta. Tarkistettu "+fiDate(p.checked)+"."),sourceRefs(p));
+    if (!editorial) {
+      if (p.note) details.append(el("p",p.note));
+      if (p.origin) details.append(link(p.origin,"Alkuperäinen video"));
+      if (p.changes) details.append(el("p",p.changes));
+      details.append(el("p",usage(p)));
+    }
+    const method=editorial ? "Kuva haetaan julkaisijalta uutisen ZIP-pakettiin." : "Lähteen pienoiskuva ilman lisärajausta.";
+    details.append(link(p.source,p.work),el("p",method+" Tarkistettu "+fiDate(p.checked)+"."),sourceRefs(p));
     const choose=el("div",undefined,"pickbar"), label=el("label");
     const check=el("input"), mark=el("span");
     check.type="checkbox";
@@ -118,22 +140,20 @@ function start(settings,news,bank) {
       persist();
     };
     label.append(check,mark);
-    choose.append(label,link(p.source,"Kuvasivu"));
+    choose.append(label,editorial ? link(storyURL(p.stories[0]),"Avaa uutinen") : link(p.source,"Kuvasivu"));
     const full=el("div",undefined,"full");
     const local=MediaBank.localCopy(p);
-    const file=link(MediaBank.downloadURL(p),local?"Lataa JPG":"Alkuperäinen "+p.preview.split(".")[1].toUpperCase());
-    if (local) file.download=p.preview;
-    full.append(file,el("span",p.width+" × "+p.height+" px"));
+    const format=MediaBank.extension(p).toUpperCase();
+    if (editorial) {
+      full.append(el("span",format+" · uutisen ZIP-pakettiin"));
+    } else {
+      const file=link(MediaBank.downloadURL(p),local?"Lataa JPG":"Alkuperäinen "+format);
+      if (local) file.download=p.preview;
+      full.append(file);
+    }
+    full.append(el("span",p.width+" × "+p.height+" px"));
     box.append(refs(p),heading,sub,caption,credit,details,choose,full);
-    open.onclick=()=>{
-      $("pictureTitle").textContent=p.title;
-      const big=img.cloneNode();
-      big.loading="eager";
-      $("large").replaceChildren(big);
-      $("legend").replaceChildren(caption.cloneNode(true),credit.cloneNode(true),link(p.source,p.work),full.cloneNode(true));
-      $("light").showModal();
-    };
-    card.append(open,box);
+    card.append(editorial ? pressInfo(p) : photoButton(p,caption,credit,full),box);
     return {check,mark};
   }
   function reference(p,card){
@@ -143,6 +163,7 @@ function start(settings,news,bank) {
     summary.append(el("div",p.credit,"credit"),sourceRefs(p));
     const terms=el("div"), links=el("div",undefined,"otherlinks");
     links.append(link(p.source,"Katso lähdesivulla"));
+    if (p.terms) links.append(link(p.terms,"Käyttöoikeuden peruste"));
     terms.append(el("div",p.status,"condition"),el("p",p.note),links);
     card.append(summary,terms);
   }

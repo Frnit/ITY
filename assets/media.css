@@ -73,6 +73,9 @@ dialog.viewer::backdrop{background:#12131bc4}
 .photo{background:#e8e9eb}
 .photo span{pointer-events:none}
 .photo img{object-fit:contain}
+.pressInfo{background:#f7f3ec;color:var(--ink);padding:20px 18px;font-size:14px;border-bottom:1px solid var(--line)}
+.pressInfo strong{font-size:13px;color:#754408}
+.pressInfo a{display:inline-block;margin-top:12px;font-weight:700}
 .shot details a,#legend a,.credit{overflow-wrap:anywhere}
 .shot details .refs{margin-top:8px}
 .full span{white-space:nowrap}

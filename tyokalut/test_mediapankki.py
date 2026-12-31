@@ -39,7 +39,7 @@ class Mediapankki(unittest.TestCase):
                     covered.update(item["stories"])
                     self.assertTrue(item["credit"] and item["title"])
                     date.fromisoformat(item["checked"])
-                    for name in ("source", "original", "terms"):
+                    for name in ("source", "original", "terms", "origin"):
                         if name in item:
                             url = urlparse(item[name])
                             self.assertEqual(url.scheme, "https")
@@ -50,11 +50,33 @@ class Mediapankki(unittest.TestCase):
                         self.assertTrue(item["note"] and item["status"])
                         self.assertNotIn("preview", item)
                         self.assertNotIn("original", item)
+                        self.assertNotIn("delivery", item)
                         continue
                     self.assertIn(item["type"], ("event", "illustration"))
                     self.assertTrue(item["work"] and item["caption"] and item["license"] and item["terms"])
                     self.assertGreater(min(item["width"], item["height"]), 0)
                     self.assertRegex(item["sha1"], r"^[0-9a-f]{40}$")
+                    if item.get("delivery") == "editorial":
+                        self.assertEqual(len(item["stories"]), 1)
+                        self.assertTrue(item["note"])
+                        self.assertNotIn("preview", item)
+                        if item["license"] == "Media Use":
+                            self.assertEqual(item["format"], "jpg")
+                            self.assertEqual(item["terms"], item["source"])
+                            self.assertRegex(item["source"], r"^https://www\.mynewsdesk\.com/forsvarsmakten/images/[\w-]+$")
+                            prefix = "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/"
+                            self.assertRegex(item["original"], "^" + re.escape(prefix) + r"[\w-]+$")
+                        else:
+                            self.assertEqual(item["license"], "© ICEYE · mediakäyttö")
+                            self.assertEqual(item["format"], "png")
+                            self.assertEqual(item["terms"], "https://www.iceye.com/newsroom/media-assets")
+                            self.assertRegex(item["source"], r"^https://www\.iceye\.com/newsroom/press-releases/[\w-]+$")
+                            prefix = "https://www.iceye.com/hubfs/Press_Releases/"
+                            self.assertRegex(item["original"], "^" + re.escape(prefix) +
+                                             r"(?:[\w.-]|%20)+\.png(?:\?hsLang=en)?$")
+                        self.assertIn(prefix, (folder / "koosta/index.html").read_text(encoding="utf-8"))
+                        continue
+                    self.assertNotIn("delivery", item)
                     self.assertRegex(item["preview"], rf"^{key}\.(jpg|png|webp)$")
                     if urlparse(item["original"]).hostname == "d1ldvf68ux039x.cloudfront.net":
                         match = re.match(r"https://www\.dvidshub\.net/image/(\d+)/", item["source"])

@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "id": "KUV-001",
@@ -74,13 +74,22 @@
       "stories": [
         "UUT-001"
       ],
-      "type": "link",
+      "type": "event",
       "title": "Ruotsin Patriot Puolassa",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://www.mynewsdesk.com/forsvarsmakten/images/swedish-patriot-air-defence-system-in-poland-3592718",
       "credit": "Anders Fall / Swedish Armed Forces",
-      "status": "Media Use",
-      "note": "Tiedotetta käsittelevässä jutussa kuvaa voi käyttää muuttamattomana, kuvaaja mainiten. Rajaus vaatii erillisen luvan."
+      "caption": "Ruotsin Patriot-yksikön ajoneuvo ja sotilaita Puolassa joulukuussa 2026.",
+      "work": "Swedish Patriot air defence system in Poland",
+      "license": "Media Use",
+      "terms": "https://www.mynewsdesk.com/forsvarsmakten/images/swedish-patriot-air-defence-system-in-poland-3592718",
+      "note": "Käytä kuvaa vain Ruotsin Patriot-yksikön Puolan-operaatiosta kertovan uutisen yhteydessä. Säilytä kuva muuttamattomana ja rajaamattomana. Mainitse kuvaaja ja Ruotsin puolustusvoimat.",
+      "delivery": "editorial",
+      "format": "jpg",
+      "original": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/ud60rsrztbuwvxxm9of4oi",
+      "width": 3240,
+      "height": 2160,
+      "sha1": "15e2312a52648708d9b49c2992d22c01fd287a89"
     },
     {
       "id": "KUV-005",
@@ -89,11 +98,12 @@
       ],
       "type": "link",
       "title": "Laserasekoe Utahissa",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://www.dvidshub.net/image/10159909/directed-energy-gauntlet-puts-field-ready-lasers-test",
-      "credit": "DVIDS · 10159909",
-      "status": "Tekijä ja päivä avoinna",
-      "note": "Kuvasivu nimeää Michael Charlesin, mutta kuvateksti mainitsee myös ulkopuolisen kuvalähteen. Kuvauspäiväksi on merkitty sekä 9. että 10.12.2026."
+      "credit": "Joint Interagency Task Force 401 / DVIDS 10159909",
+      "status": "Kuvaajan tiedot ristiriitaiset",
+      "note": "DVIDS merkitsee kuvan vapaaksi ja nimeää Michael Charlesin. Kuvatekstissä lukee kuitenkin ”courtesy photo”. Alkuperäinen kuvaaja ja käyttöoikeus on vielä vahvistettava.",
+      "terms": "https://www.dvidshub.net/about/copyright"
     },
     {
       "id": "KUV-006",
@@ -632,24 +642,34 @@
       ],
       "type": "link",
       "title": "Merijalkaväen MRADR-tutka",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://investors.leidos.com/news-releases/news-release-details/leidos-building-low-signature-air-defense-marines",
       "credit": "Leidos",
-      "status": "Käyttölupa avoinna",
-      "note": "Valmistaja on nimennyt kuvan lähteen. Tiedotteessa ei vahvisteta oikeutta julkaista kuvaa vapaasti muualla."
+      "status": "Julkaisulupa puuttuu",
+      "note": "Leidos sallii kuvan katselun, lataamisen ja tulostamisen rajattuun käyttöön. Uudelleenjulkaisulle ei löytynyt lupaa. Saman tutkamallin kuljetuskoe näkyy kuvassa KUV-060.",
+      "terms": "https://www.leidos.com/copyright"
     },
     {
       "id": "KUV-032",
       "stories": [
         "UUT-032"
       ],
-      "type": "link",
-      "title": "ICEYEn satelliittitiedustelun kokeilu",
-      "checked": "2026-12-31",
+      "type": "illustration",
+      "title": "ICEYEn satelliittitiedustelun työpisteet",
+      "checked": "2027-01-01",
       "source": "https://www.iceye.com/newsroom/press-releases/iceye-led-consortium-brings-space-based-isr-and-ai-enabled-target-recognition-into-finlands-f-35",
       "credit": "ICEYE",
-      "status": "Käyttölupa avoinna",
-      "note": "Tiedotteen kuvitus esittelee tiedusteluryhmää. Käyttöehdot on vahvistettava ennen kuvan kopiointia."
+      "caption": "ICEYEn ISR Cell -tilassa käsitellään satelliittien keräämää tiedustelutietoa.",
+      "work": "ICEYE ISR Cell (inside view)",
+      "license": "© ICEYE · mediakäyttö",
+      "terms": "https://www.iceye.com/newsroom/media-assets",
+      "note": "Käytä kuvaa ICEYEn satelliittitiedustelun kokeilua käsittelevän uutisen yhteydessä. Mainitse ICEYE. Kuva havainnollistaa työtilaa. Kuvauspaikkaa tai yhteyttä tiettyyn koetilanteeseen ei ole vahvistettu.",
+      "delivery": "editorial",
+      "format": "png",
+      "original": "https://www.iceye.com/hubfs/Press_Releases/Hero%20ISR%20Cell.png?hsLang=en",
+      "width": 1920,
+      "height": 1080,
+      "sha1": "ee53992c562104e513f29481cf855c909f1c68fa"
     },
     {
       "id": "KUV-033",
@@ -885,11 +905,12 @@
       ],
       "type": "link",
       "title": "Lennokintorjuntatutka tiedotteessa",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia",
-      "credit": "Suomen puolustusministeriö",
-      "status": "Käyttölupa avoinna",
-      "note": "Tiedotteessa on kuva lennokintorjuntatutkasta. Julkaisu ei vahvista tilatun tutkan tyyppiä eikä anna kuvalle avointa lisenssiä."
+      "credit": "Puolustusvoimat / puolustusministeriön tiedote",
+      "status": "Kuvakohtainen lupa puuttuu",
+      "note": "Tiedote nimeää kuvan lähteeksi Puolustusvoimat. Kuvapankin käyttölupaa ei voitu vahvistaa tälle tiedotekuvalle. Kuva ei vahvista hankittavan tutkan mallia.",
+      "terms": "https://valtioneuvosto.fi/tietoa-sivustosta"
     },
     {
       "id": "KUV-045",
@@ -898,11 +919,12 @@
       ],
       "type": "link",
       "title": "Hurricane 3000 -mikroaaltoase",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/china-unveils-microwave-weapon-for-countering-drone-swarms",
       "credit": "Sohu Military / The Star",
-      "status": "Käyttölupa avoinna",
-      "note": "Julkaisu nimeää kuvatoimittajan. Kuvan käyttöön tarvitaan erillinen lupa."
+      "status": "Julkaisulupa puuttuu",
+      "note": "The Star nimeää kuvalähteeksi Sohu Militaryn ja ohjaa pyytämään luvan kuvien uudelleenjulkaisuun.",
+      "terms": "https://www.thestar.com.my/faqs"
     },
     {
       "id": "KUV-046",
@@ -932,11 +954,12 @@
       ],
       "type": "link",
       "title": "Viettelin 37 mm:n ilmatorjuntatykki",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://commons.wikimedia.org/wiki/File:Viettel_modernized_37_mm_self-propelled_anti-aircraft_gun_(PPK-37)_at_Vietnam_International_Defence_Expo_2026.jpg",
       "credit": "Nkhoa1333333 / Wikimedia Commons",
-      "status": "Poistopyyntö",
-      "note": "Kuvan yhteydessä on CC BY-SA 4.0 -merkintä ja poistopyyntö. Käyttöoikeus on tarkistettava uudelleen."
+      "status": "Poistopyyntö käsittelyssä",
+      "note": "CC BY-SA 4.0 -merkinnän antajan oikeus lisensoida kuva on kyseenalaistettu. Alkuperäisten kuvaajien lupia selvitetään Commonsissa.",
+      "terms": "https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Files_uploaded_by_Nkhoa1333333"
     },
     {
       "id": "KUV-048",
@@ -963,13 +986,22 @@
       "stories": [
         "UUT-056"
       ],
-      "type": "link",
-      "title": "GJ-12 Zhuhain näyttelyssä",
-      "checked": "2026-12-31",
+      "type": "event",
+      "title": "GJ-12 Zhuhain näyttelyalueella",
+      "checked": "2027-01-01",
       "source": "https://commons.wikimedia.org/wiki/File:CNS_20261206_GJ-12_Type_E_CCA.png",
-      "credit": "中国新闻社 / China News Service",
-      "status": "Videon oikeudet avoinna",
-      "note": "Videosta otettu ruutukuva on merkitty CC BY 4.0 -lisenssillä. Lähdesivu huomauttaa mahdollisista muiden medioiden oikeuksista. Alkuperäinen kuvaaja on varmistettava."
+      "credit": "中国新闻社 / China News Service · ruutukuva Loned / Wikimedia Commons",
+      "caption": "GJ-12-lennokki Zhuhain ilmailunäyttelyn alueella Kiinassa ennen näyttelyn avajaisia joulukuussa 2026.",
+      "work": "中国航展提前看 ：万吨大驱靠岸 空天战机就位 · 6.12.2026",
+      "origin": "https://www.youtube.com/watch?v=FQBeV-iPtCI",
+      "changes": "Ruutukuva videosta. Vasemman yläkulman peitto on jo Commonsin tiedostossa. Kuvaa ei ole muokattu toimituksessa.",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/CNS_20261206_GJ-12_Type_E_CCA.png",
+      "width": 2559,
+      "height": 1437,
+      "sha1": "72b5540bda5ea7d34f645e9d64248b5e13e4345b",
+      "preview": "KUV-049.png"
     },
     {
       "id": "KUV-050",
@@ -1041,11 +1073,12 @@
       ],
       "type": "link",
       "title": "PAC-3 Edgen hakupääkoe",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "https://news.lockheedmartin.com/2026-12-17-PAC-3-Edge-TM-Team-Completes-Seeker-Compatibility-Test%2C-Advancing-Future-Interceptor-Development",
       "credit": "Lockheed Martin",
-      "status": "Käyttölupa avoinna",
-      "note": "Valmistajan kuvamateriaalin käytöstä ja rajauksesta on sovittava erikseen."
+      "status": "Julkaisulupa pyydettävä",
+      "note": "Lockheed Martin ohjaa pyytämään kuvien käyttöluvan erikseen. Tiedotteen latauslinkistä saa kuvatiedoston.",
+      "terms": "https://www.lockheedmartin.com/en-us/contact.html"
     },
     {
       "id": "KUV-054",
