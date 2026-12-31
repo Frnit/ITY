@@ -3,7 +3,9 @@
 Aja repon juuressa, esimerkiksi:
     python3 tyokalut/uusi_numero.py 2/2027
 Tarkista sen jälkeen kansion numero.json: merkkitavoite, uutisten määrä, otsikko ja ingressi.
-Etusivu ohjaa entiseen numeroon, kunnes juuren index.html muutetaan.
+Pohjan luonti ei vaihda etusivua. Kun vaihto on hyväksytty, ohjaa etusivu
+uuden numeron uutisluonnoksiin ja julkaise muuttunut index.html:
+    python3 tyokalut/vaihda_numero.py 2/2027
 """
 import json
 import re
@@ -55,3 +57,4 @@ write(target / "lahteet.json", {**start, "subjects": sources["subjects"], "types
 write(target / "tiivistelmat.json", {**start, "items": []})
 write(target / "uutiset.json", {**start, "items": []})
 print(f"Luotu kansio {target.name} numeron {old['issue']} pohjalta.")
+print(f"Etusivu säilyi ennallaan. Hyväksytty vaihto: python3 tyokalut/vaihda_numero.py {issue}")
