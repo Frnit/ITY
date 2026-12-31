@@ -120,7 +120,10 @@ function start(settings,news,bank) {
     label.append(check,mark);
     choose.append(label,link(p.source,"Kuvasivu"));
     const full=el("div",undefined,"full");
-    full.append(link(p.original,"Alkuperäinen "+p.preview.split(".")[1].toUpperCase()),el("span",p.width+" × "+p.height+" px"));
+    const local=MediaBank.localCopy(p);
+    const file=link(MediaBank.downloadURL(p),local?"Lataa JPG":"Alkuperäinen "+p.preview.split(".")[1].toUpperCase());
+    if (local) file.download=p.preview;
+    full.append(file,el("span",p.width+" × "+p.height+" px"));
     box.append(refs(p),heading,sub,caption,credit,details,choose,full);
     open.onclick=()=>{
       $("pictureTitle").textContent=p.title;

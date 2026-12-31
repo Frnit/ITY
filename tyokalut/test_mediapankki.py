@@ -28,7 +28,7 @@ class Mediapankki(unittest.TestCase):
                 self.assertEqual(news["issue"], bank["issue"])
                 self.assertEqual(read(info)["issue"], bank["issue"])
                 stories = {t["id"] for t in news["items"] if not t.get("mergedInto")}
-                ids, images, covered = set(), set(), set()
+                ids, images, covered, copies = set(), set(), set(), set()
                 for item in bank["items"]:
                     key = item["id"]
                     self.assertRegex(key, r"^KUV-\d{3,6}$")
@@ -54,13 +54,29 @@ class Mediapankki(unittest.TestCase):
                     self.assertIn(item["type"], ("event", "illustration"))
                     self.assertTrue(item["work"] and item["caption"] and item["license"] and item["terms"])
                     self.assertGreater(min(item["width"], item["height"]), 0)
-                    self.assertIn(urlparse(item["original"]).hostname, {"upload.wikimedia.org", "api.army.mil"})
                     self.assertRegex(item["sha1"], r"^[0-9a-f]{40}$")
                     self.assertRegex(item["preview"], rf"^{key}\.(jpg|png|webp)$")
+                    if urlparse(item["original"]).hostname == "d1ldvf68ux039x.cloudfront.net":
+                        match = re.match(r"https://www\.dvidshub\.net/image/(\d+)/", item["source"])
+                        self.assertIsNotNone(match)
+                        self.assertRegex(item["original"], (
+                            r"^https://d1ldvf68ux039x\.cloudfront\.net/thumbs/photos/\d{4}/"
+                            + match[1] + r"/2000w_q95\.jpg$"))
+                        self.assertEqual(item["license"], "Public domain")
+                        self.assertEqual(item.get("notice"), "DoW")
+                        self.assertEqual(item["terms"], "https://www.dvidshub.net/about/copyright")
+                        self.assertEqual(item["preview"], key + ".jpg")
+                        data = (folder / "media/tiedostot" / item["preview"]).read_bytes()
+                        self.assertTrue(data.startswith(b"\xff\xd8\xff"))
+                        self.assertEqual(hashlib.sha1(data).hexdigest(), item["sha1"])
+                        copies.add(item["preview"])
+                    else:
+                        self.assertIn(urlparse(item["original"]).hostname, {"upload.wikimedia.org", "api.army.mil"})
                     if "U.S. " in item["credit"]:
                         self.assertEqual(item.get("notice"), "DoW")
                     images.add(item["preview"])
                 self.assertEqual(images, {p.name for p in (folder / "media/kuvat").glob("*")})
+                self.assertEqual(copies, {p.name for p in (folder / "media/tiedostot").glob("*")})
                 # Uudessa uutisessa saa olla hetken aikaa vasta teksti.
                 missing = sorted(stories - covered)
                 if missing:
@@ -83,12 +99,13 @@ class Mediapankki(unittest.TestCase):
             (root / "tyokalut").mkdir()
             script = root / "tyokalut/uusi_numero.py"
             shutil.copyfile(ROOT / "tyokalut/uusi_numero.py", script)
-            shutil.copytree(ROOT / "127", root / "127", ignore=shutil.ignore_patterns("kuvat"))
+            shutil.copytree(ROOT / "127", root / "127", ignore=shutil.ignore_patterns("kuvat", "tiedostot"))
             subprocess.run([sys.executable, str(script), "2/2027"], check=True, stdout=subprocess.PIPE)
             self.assertEqual(read(root / "227/media.json")["items"], [])
             self.assertEqual(read(root / "227/media.json")["issue"], "2/2027")
             self.assertTrue((root / "227/media/index.html").exists())
             self.assertFalse((root / "227/media/kuvat").exists())
+            self.assertFalse((root / "227/media/tiedostot").exists())
             self.assertFalse((root / "index.html").exists())
 
 

@@ -52,15 +52,15 @@ const PrintPackage = (() => {
     ];
     let total=0;
     for (const [i,p] of images.entries()) {
-      progress("Haetaan alkuperäistä kuvaa "+(i+1)+"/"+images.length+" · "+p.id);
+      progress("Haetaan kuvaa "+(i+1)+"/"+images.length+" · "+p.id);
       if (i) await new Promise(resolve=>setTimeout(resolve,3000));
-      const response=await fetch(p.original,{credentials:"omit",referrerPolicy:"no-referrer",
+      const response=await fetch(MediaBank.downloadURL(p),{credentials:"omit",referrerPolicy:"no-referrer",
         redirect:"error",signal:AbortSignal.timeout(60000)});
       if (!response.ok) throw Error(response.status===429 ? "Lähde pyytää odottamaan." : "");
       const data=new Uint8Array(await response.arrayBuffer());
       total+=data.length;
       if (total>300*1024*1024) throw Error("Paketin koko ylittää 300 Mt.");
-      // Commonsin tiedostoversioon sidottu tarkiste. Muuttunutta kuvaa ei toimiteta vanhoilla tiedoilla.
+      // Muuttunutta kuvaa ei toimiteta vanhoilla tiedoilla.
       const hash=await crypto.subtle.digest("SHA-1",data);
       const value=Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,"0")).join("");
       if (p.sha1!==value) throw Error("Kuvan tiedosto on muuttunut.");
@@ -109,7 +109,7 @@ const PrintPackage = (() => {
           report("ZIP luotu. Tarkista kuvat ja kuvatekstit ennen toimitusta.");
         } catch(e) {
           const message=e.name==="Error" ? e.message : "";
-          report("Pakettia ei luotu. "+message+" Lataa teksti erikseen ja kuvat Mediapankin alkuperäislinkeistä.");
+          report("Pakettia ei luotu. "+message+" Lataa teksti erikseen ja tarkista kuvat Mediapankissa.");
         } finally { busy=false;render(); }
       };
     }
