@@ -54,6 +54,14 @@ Dubain hallinnon tiedotustoimiston mukaan rakennukseen putosi ilmapuolustuksen o
 
 [IDF:n 2.1. päiväseurannassa](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/) julkaistiin klo 11.21, 13.28 ja 13.45 Suomen aikaa kolme uutta ilmoitusta Iranista laukaistujen ohjusten havaitsemisesta, ennakko-ohjeista ja torjuntatoimista. Klo 12.20 IDF kertoi estäneensä suunnitellun laukaisun. Väitettyä estettyä laukaisua ei lasketa ilmassa havaittuihin tai torjuttuihin ohjuksiin. Tiedotteet eivät osoita, kuinka monta ohjusta laukaistiin tai torjuttiin onnistuneesti.
 
+### Kyproksen iltapäivän evakuointi ja torjunnat · 2.1.2027
+
+[Cyprus Mailin 2.1. klo 15.53 Suomen aikaa päivittämässä jutussa](https://www.cyprus-mail.com/2027/01/02/akrotiri-village-evacuated) hallituksen tiedottaja kertoi iltapäivällä kolmesta ilmauhasta. Hänen mukaansa kaksi kohdetta torjuttiin ja kolmas putosi mereen. Akrotirin kylä määrättiin evakuoitavaksi. Jutun päivitysaika ei ole torjunta-aika.
+
+Kyseessä oli eri tilanne kuin aamun varoitus. Iltapäivän ilmoitus ei siis korjaa aamun torjuntalukua. Tiedottaja ei yksilöinyt kaikkia kolmea kohdetta ballistisiksi ohjuksiksi. Mitkä kohteet valittiin torjuttaviksi, kuka torjui ja montako torjuntaohjusta kului? Evakuointipäätös kertoo väestönsuojelun tarpeesta, vaikka osumia rakennuksiin ei tuolloin ollut raportoitu.
+
+[IDF:n 2.1. päiväseurannassa](https://m.www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/january-2-live-updates-iran-israel-war-2027/) ilmoitettiin klo 14.02, 15.33, 16.35 ja 17.06 Suomen aikaa Iranista kohti Israelia laukaistujen ohjusten havainnoista, ennakko-ohjeista ja torjuntatoimista. Ilmoituksista ei voi laskea erillisten laukaisujen tai onnistuneiden torjuntojen määrää.
+
 ### Lähteet
 
 - [IDF, 2.1.2027, tiedotteet klo 1.20 ja 1.40](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) – osapuolen alkuperäinen ilmoitus.
