@@ -1551,11 +1551,12 @@
     {
       "id": "UUT-051",
       "title": "Suomi hankkii lennokintorjuntatutkia Alankomaista",
-      "date": "2026-12-29",
+      "date": "2027-01-02",
       "topic": "Lennokintorjunta",
       "paragraphs": [
         "Puolustusministeri Antti Häkkänen valtuutti Puolustusvoimat hankkimaan lennokkien torjuntaan käytettävän tutkajärjestelmän. Puolustusministeriö kertoi päätöksestä 29.12. Järjestelmän toimittaa alankomaalainen Robin Radar Systems. Sopimuksen arvonlisäveroton arvo on noin 80 miljoonaa euroa.",
-        "Hankinta kuuluu ilmapuolustuksen taistelujärjestelmän kehittämisohjelmaan. Häkkäsen mukaan sen avulla voidaan nopeasti lisätä kykyä havaita ja torjua lennokkeja. Ministeriö ei kertonut tutkien tyyppiä, määrää tai toimitusaikaa."
+        "Hankinta kuuluu ilmapuolustuksen taistelujärjestelmän kehittämisohjelmaan. Häkkäsen mukaan sen avulla voidaan nopeasti lisätä kykyä havaita ja torjua lennokkeja. Ministeriö ei kertonut tutkien määrää tai toimitusaikaa.",
+        "Robin Radar tarjoaa lennokkien havaitsemiseen IRIS-tutkaa. Se ei lähetä pulsseja vaan jatkuvaa signaalia, jonka taajuus muuttuu. Kohteen etäisyys lasketaan lähetetyn ja palaavan signaalin taajuuserosta. Lennokin tutka erottaa linnusta pyörivien roottorinlapojen kaiusta. Valmistajan mukaan tutkan mittausalue on viisi kilometriä, ja ohjelmistopäivitys kasvattaa sen 12 kilometriin. Ministeriö ei ole kertonut, hankkiiko Suomi juuri IRIS-tutkia."
       ],
       "observations": [
         "S249"
@@ -1568,6 +1569,22 @@
         {
           "label": "Yle 29.12. · uutinen hankinnasta",
           "url": "https://yle.fi/a/74-20264280"
+        },
+        {
+          "label": "Robin Radar · IRIS-tutkan tiedot",
+          "url": "https://www.robinradar.com/products/iris-radar"
+        },
+        {
+          "label": "Robin Radar · lennokkien tunnistaminen roottorien kaiusta",
+          "url": "https://www.robinradar.com/blog/how-micro-doppler-radar-works"
+        },
+        {
+          "label": "Robin Radar, syyskuu 2025 · mittausalueen kasvatus 12 kilometriin",
+          "url": "https://www.robinradar.com/news-events/robin-radar-deploys-off-the-shelf-cuas-radar-with-12km-range"
+        },
+        {
+          "label": "Radartutorial · jatkuvalähetteisen tutkan etäisyysmittaus",
+          "url": "https://www.radartutorial.eu/02.basics/en/rp08.en.html"
         }
       ]
     },
