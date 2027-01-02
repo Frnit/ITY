@@ -14,13 +14,13 @@ Iranin vallankumouskaarti ilmoitti käyttäneensä Fath al-Mubin -operaatiossa s
 
 IRNA ja Fars julkaisivat saman vallankumouskaartin väitteen tutkalaitteiden tuhoutumisesta. Molempien uutisten lähteenä on yksi osapuoli. Avoimeksi jäävät sekä väitetty laitevaurio että sen mahdollinen vaikutus ilmatilannekuvaan.
 
-### Neljä ilmoitusta, avoin torjuntakulutus · 2.1.2027
+### Viisi ilmoitusta, avoin torjuntakulutus · 2.1.2027
 
-[IDF:n päiväseurannassa](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) on myös klo 2.10 ja 2.24 paikallista aikaa julkaistut ilmoitukset. Kaikissa neljässä IDF kertoo havainneensa ohjuksia ja lähettäneensä ennakko-ohjeita matkapuhelimiin. Julkaisuajat ovat tarkistettavissa. Havaintojen ja viestien tarkat ajat sekä viestien perillemeno jäävät avoimiksi.
+[IDF:n päiväseurannassa](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) on myös klo 2.10, 2.24 ja 2.59 paikallista aikaa julkaistut ilmoitukset. Kaikissa viidessä IDF kertoo havainneensa ohjuksia ja lähettäneensä ennakko-ohjeita matkapuhelimiin. Julkaisuajat ovat tarkistettavissa. Havaintojen ja viestien tarkat ajat sekä viestien perillemeno jäävät avoimiksi.
 
 **Artikkeliaihe. Kuinka pitkään ilmapuolustus pystyy suojaamaan väestöä?** [CSIS:n arvio 27.7.2026](https://www.csis.org/analysis/renewed-iran-war-would-test-diminished-interceptor-inventories) yhdistää aiemman torjuntaohjusten suuren kulutuksen samanaikaiseen hyökkäystahdin vaihteluun. Arvio koskee Yhdysvaltain varastoja. Se ei kerro Israelin tammikuun varastotilannetta. Vertaa saman jakson toteutuneita torjuntaohjusten laukaisuja, vastaanotettuja täydennyksiä ja dokumentoituja vahinkoja. Erota tilaukset toimituksista.
 
-**Täydennys 2.1.2027.** Aiemmat kaksi ilmoitusta säilyvät. Neljä julkaisua on yhden osapuolen tiedotusta. Niillä ei voi laskea varastojen riittävyyttä vuorokausina.
+**Oikaisu 2.1.2027.** Ensimmäisestä täydennyksestä puuttui klo 2.59 ilmoitus. Klo 1.20–2.59 julkaistiin viisi ohjushavaintoilmoitusta. Klo 2.33 julkaisu käsitteli valmiutta. Kaikki viisi ilmoitusta ovat yhden osapuolen tiedotusta. Niillä ei voi laskea varastojen riittävyyttä vuorokausina.
 
 ### Lähteet
 
