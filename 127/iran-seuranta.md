@@ -22,6 +22,20 @@ IRNA ja Fars julkaisivat saman vallankumouskaartin väitteen tutkalaitteiden tuh
 
 **Oikaisu 2.1.2027.** Ensimmäisestä täydennyksestä puuttui klo 2.59 ilmoitus. Klo 1.20–2.59 julkaistiin viisi ohjushavaintoilmoitusta. Klo 2.33 julkaisu käsitteli valmiutta. Kaikki viisi ilmoitusta ovat yhden osapuolen tiedotusta. Niillä ei voi laskea varastojen riittävyyttä vuorokausina.
 
+### Ohjusvaroitusten jatko ja suojautumisessa syntyneet vammat · 2.1.2027
+
+[IDF:n päiväseurannassa 2.1.](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) on viiden aiemman ilmoituksen lisäksi kuusi ohjushavaintoilmoitusta klo 3.31–5.16 sekä kaksi klo 6.24 ja 7.28 Suomen aikaa. Klo 7.00 tiedote koski Israelin omaa iskutoimintaa. Yhteensä 13 julkaisua klo 1.20–7.28 kuvaa varoitusviestinnän jatkumista. Ohjusten, torjuntayritysten ja onnistuneiden torjuntojen määrät jäävät avoimiksi.
+
+[AP:n 2.1. klo 7.45 Suomen aikaa julkaistun uutisen](https://www.actionnewsjax.com/news/politics/us-israel-relaunch/WWKT2X3ABY2DBAFNQRGRP3SG7U/) mukaan Israelin pelastuspalvelu oli klo 4.25 mennessä hoitanut 80:tä suojiin siirtyessään lievästi loukkaantunutta. Kyse on hoitoa saaneista. Luvusta ei voi päätellä ohjusosumien määrää eikä yhdistää vammoja yksittäisiin varoituksiin.
+
+### Torjunnan tulos ja maahan putoavien kappaleiden vahingot · 2.1.2027
+
+Dubain hallinnon tiedotustoimiston mukaan rakennukseen putosi ilmapuolustuksen onnistuneeksi kuvaaman torjunnan yhteydessä kappaleita. Yksi ihminen kuoli ja kaksi loukkaantui. [ARN 2.1. klo 6.57](https://www.arnnewscentre.ae/news/uae/one-dead-2-injured-in-fallen-debris-incident-in-dubais-nad-al-sheba/) ja [Emarat Al Youm 2.1. klo 7.04](https://www.emaratalyoum.com/local-section/other/Z6WAK34RMVC3PHX7SRGI6IKJCQ/) välittivät saman viranomaistiedon. Ajat ovat julkaisuaikoja Suomen ajassa. Tapahtuma-aika, kappaleiden alkuperä ja torjunnan tekninen tulos jäivät vaille riippumatonta vahvistusta.
+
+**Mitä suojattiin ja mitä vahinkoja syntyi?** Kirjaa torjuntatulos ja henkilövahingot erikseen. Tarkista vauriotutkinnasta, mistä kappaleet olivat peräisin. Rakennusvahinko yksin ei osoita hyökkäysaseen läpäisseen puolustusta.
+
+[Gulf News 2.1. päivitetty klo 7.36 Suomen aikaa](https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968) välitti Saudi-Arabian puolustusministeriön ilmoituksen viiden ja Jordanian asevoimien ilmoituksen seitsemän ballistisen ohjuksen tuhoamisesta. Molemmat ovat osapuolten ilmoituksia. Kuwait ja Qatar kertoivat torjuntatoimista. Lähde ei anna yhtenäistä aikarajausta tai torjuttaviksi valittujen maalien määrää. Pidä maiden luvut erillään.
+
 ### Lähteet
 
 - [IDF, 2.1.2027, tiedotteet klo 1.20 ja 1.40](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) – osapuolen alkuperäinen ilmoitus.
