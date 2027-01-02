@@ -1234,13 +1234,21 @@
       "stories": [
         "UUT-037"
       ],
-      "type": "link",
+      "type": "graphic",
       "title": "Sulina ja Tonavan suisto 18.12.2026",
       "checked": "2027-01-02",
       "credit": "ITY · © OpenStreetMap contributors (ODbL) ja Natural Earth",
       "source": "https://frnit.github.io/ITY/127/media/kartat/ITY_Sulina_v2.png",
-      "status": "Verkkokartta · PNG · 2 400 × 1 740 px",
-      "note": "Punainen piste osoittaa Sulinan kaupungin. Alusten osumapaikkoja ei ole merkitty. Oris Sofin ja GMA Sultanin kellonajat ovat ilmoitusaikoja. Queen B II:n aika on osuma-aika."
+      "note": "Oris Sofin ja GMA Sultanin kellonajat ovat ilmoitusaikoja. Queen B II:n aika on osuma-aika. Säilytä kartan aineistokrediitit.",
+      "caption": "Kolmeen kauppalaivaan osui lennokkeja Mustallamerellä Sulinan edustalla 18. joulukuuta 2026. Kartan punainen piste osoittaa kaupungin, ei osumapaikkoja.",
+      "work": "Sulina ja Tonavan suisto",
+      "license": "ITY:n oma grafiikka",
+      "terms": "https://www.openstreetmap.org/copyright",
+      "original": "https://frnit.github.io/ITY/127/media/kartat/ITY_Sulina_v2.png",
+      "width": 2400,
+      "height": 1740,
+      "sha1": "e4620fcfd7c24a2352171fcedb422b72b0b43e70",
+      "preview": "KUV-061.png"
     }
   ]
 }
