@@ -46,6 +46,14 @@ Dubain hallinnon tiedotustoimiston mukaan rakennukseen putosi ilmapuolustuksen o
 
 [Abu Dhabin tiedotustoimiston mukaan 2.1.](https://www.albayan.ae/news/uae/1575629) torjunnan yhteydessä pudonneet kappaleet vaurioittivat toimistorakennusta Sweihanissa ja yksi ihminen loukkaantui lievästi. Tämä on Dubain tapauksesta erillinen viranomaisilmoitus. Tapahtuman tarkka aika ja kappaleiden alkuperä jäävät avoimiksi.
 
+### Kyproksen ennakkovaroitus ja Israelin uudet havaintoilmoitukset · 2.1.2027
+
+[Ylen 2.1. mukaan](https://yle.fi/a/74-20212869/64-3-317207) Limassolin asukkaille lähetettiin suojautumisohje klo 6.27 Suomen aikaa ja vaaran ilmoitettiin väistyneen 15 minuuttia myöhemmin. [Kyproksen puolustusministeri vahvisti 2.1.](https://en.philenews.com/local/palmas-confirms-three-ballistic-missiles-cyprus-alert/) aamun hälytyksen perustuneen tietoon kolmesta ballistisesta ohjuksesta. Ministerin mukaan kaksi putosi mereen ja yksi ammuttiin alas. Ministeri ei vahvistanut torjujaa. [Politiksen 2.1. nimeämätön ministeriölähde](https://en.politis.com.cy/news/1091794/cyprus-cy-alert-defence-ministry-source-reveals-what-radar-detected-over-syria) liitti torjunnan yhdysvaltalaiseen koneeseen. Tälle yksityiskohdalle tarvitaan erillinen vahvistus.
+
+**Mitä varoitus kertoo?** Viranomainen voi kehottaa väestöä suojautumaan, vaikka ohjusten aiottu kohde on epäselvä. Hälytyksen kesto ei kerro ennakkovaroituksen pituutta. Mereen putoamisen syy ja torjuntaan valittujen ohjusten määrä jäävät auki. Näistä tiedoista ei voi laskea Kyproksen ilmapuolustuksen torjuntatulosta.
+
+[IDF:n 2.1. päiväseurannassa](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/) julkaistiin klo 11.21, 13.28 ja 13.45 Suomen aikaa kolme uutta ilmoitusta Iranista laukaistujen ohjusten havaitsemisesta, ennakko-ohjeista ja torjuntatoimista. Klo 12.20 IDF kertoi estäneensä suunnitellun laukaisun. Väitettyä estettyä laukaisua ei lasketa ilmassa havaittuihin tai torjuttuihin ohjuksiin. Tiedotteet eivät osoita, kuinka monta ohjusta laukaistiin tai torjuttiin onnistuneesti.
+
 ### Lähteet
 
 - [IDF, 2.1.2027, tiedotteet klo 1.20 ja 1.40](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) – osapuolen alkuperäinen ilmoitus.
