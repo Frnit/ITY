@@ -1074,10 +1074,10 @@
       "date": "2027-01-02",
       "topic": "Ilmaiskut ja infrastruktuuri",
       "paragraphs": [
-        "Lennokit osuivat 18.12. kolmeen kauppalaivaan Mustallamerellä Romanian Sulinan edustalla. Säiliöalus Oris Sofi sai osuman iltapäivällä ja syttyi palamaan. Rahtialukset GMA Sultan ja Queen B II saivat osuman illalla parin minuutin välein, ja myös GMA Sultanilla syttyi tulipalo. Alukset olivat matkalla Turkista Tonavan satamiin, Oris Sofi Ukrainan Izmailiin ja Queen B II Romanian Galațiin. Oris Sofin 14 hengen miehistöstä 13 pelastettiin. Turkkilaismediat kertoivat 21.12., että kateissa ollut kapteeni oli löydetty kuolleena. Tiedolle ei ole viranomaisvahvistusta.",
+        "Lennokit osuivat 18.12. kolmeen kauppalaivaan Mustallamerellä Romanian Sulinan edustalla. Säiliöalus Oris Sofi sai osuman iltapäivällä ja syttyi palamaan. Rahtialukset GMA Sultan ja Queen B II saivat osuman illalla, ja myös GMA Sultanilla syttyi tulipalo. Alukset olivat matkalla Turkista Tonavan satamiin, Oris Sofi Ukrainan Izmajiliin ja Queen B II Romanian Galațiin. Oris Sofin 14 hengen miehistöstä 13 pelastettiin. Turkkilaismediat kertoivat 20.12., että kateissa ollut kapteeni oli löydetty kuolleena. Tiedolle ei ole viranomaisvahvistusta.",
         "Illalla osuman saaneet alukset olivat Romanian aluevesillä, kertoi maan pelastustoimen johtaja Raed Arafat. Oris Sofin paikasta tiedot poikkeavat toisistaan. Romanian merenkulkuviranomainen sijoitti aluksen aluevesille, noin kuusi meripeninkulmaa Sulinan kanavan suulta etelään. Romanialaismedian mukaan Arafat ilmoitti etäisyydeksi Sulinasta noin 13 kilometriä, Reutersin mukaan 13 meripeninkulmaa. Reutersin tiedon mukaan alus oli meripeninkulman aluevesirajan ulkopuolella.",
         "Romanian presidentti Nicușor Dan sanoi 19.12., että lennokit olivat venäläisiä ja ne oli lähetetty Krimin niemimaalta. Hän vetosi lentoratoihin. Venäjä on toistuvasti kiistänyt hyökkäävänsä Ukrainan naapurimaita vastaan. Puolustusministeri Radu Oprean mukaan tutkat havaitsivat 18.12. seitsemän ilmamaalia, joista osa tuli Romanian ilmatilaan. Ilmahälytyksiä annettiin neljä, ja Romanian ja Turkin F-16-hävittäjiä nousi ilmaan.",
-        "Reuters kertoi 21.12. nimettömään romanialaiseen hallituslähteeseen viitaten, että Nato-maat olivat kahden edellisen viikon aikana toimittaneet Romanialle lennokkien häirintään ja torjuntaan tarkoitettua kalustoa. Sen odotettiin olevan käyttövalmista tammikuuhun mennessä. Kaluston tyyppejä tai määriä lähde ei kertonut."
+        "Reuters kertoi 21.12. nimettömään romanialaiseen hallituslähteeseen viitaten, että Nato-maat olivat kahden edellisen viikon aikana toimittaneet Romanialle lennokkien häirintään ja torjuntaan tarkoitettua kalustoa. Sen odotettiin olevan käyttövalmista tammikuuhun mennessä. Kaluston tyyppejä tai määriä lähde ei kertonut. Romanian puolustusministeriön mukaan Sulinassa oli 27.12. arvioitu Merops-lennokintorjuntajärjestelmän integrointia ja tehokkuutta. Ministeriö ei kertonut tuloksia eikä sitä, kuuluiko järjestelmä liittolaisten toimituksiin."
       ],
       "observations": [
         "S154",
@@ -1101,8 +1101,8 @@
           "url": "https://www.bairdmaritime.com/security/emergency-services/search-and-rescue/oris-sofi-captain-drone-strike"
         },
         {
-          "label": "DenizHaber 21.12. · kapteenin löytyminen",
-          "url": "https://www.denizhaber.net/iha-saldirisinda-kaybolan-turk-kaptandan-aci-haber-geldi-haber-127460.htm"
+          "label": "DenizHaber · kapteenin löytyminen ja puuttuva viranomaisvahvistus",
+          "url": "https://www.denizhaber.com/oris-sofinin-kayip-kaptani-koray-ozturkten-aci-haber/128632"
         },
         {
           "label": "Reuters 21.12. · liittolaisten kalusto",
@@ -1115,6 +1115,10 @@
         {
           "label": "Europa FM · puolustusministerin tiedot tutkahavainnoista ja hälytyksistä",
           "url": "https://www.europafm.ro/radu-oprea-dupa-ce-dronele-au-lovit-trei-nave-in-apropiere-de-sulina-romania-va-avea-o-reactie/"
+        },
+        {
+          "label": "Romanian puolustusministeriö 27.12. · Merops-järjestelmän arviointi",
+          "url": "https://www.mapn.ro/cpresa/19532_Vizita-de-lucru-a-ministrului-apararii-na%C8%9Bionale-in-garnizoanele-Tulcea-si-Sulina"
         }
       ]
     },
