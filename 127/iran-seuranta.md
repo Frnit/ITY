@@ -36,6 +36,16 @@ Dubain hallinnon tiedotustoimiston mukaan rakennukseen putosi ilmapuolustuksen o
 
 [Gulf News 2.1. päivitetty klo 7.36 Suomen aikaa](https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968) välitti Saudi-Arabian puolustusministeriön ilmoituksen viiden ja Jordanian asevoimien ilmoituksen seitsemän ballistisen ohjuksen tuhoamisesta. Molemmat ovat osapuolten ilmoituksia. Kuwait ja Qatar kertoivat torjuntatoimista. Lähde ei anna yhtenäistä aikarajausta tai torjuttaviksi valittujen maalien määrää. Pidä maiden luvut erillään.
 
+### Ohjushavainto, väärä hälytys ja henkilövahingot · 2.1.2027 klo 11.19 Suomen aikaa
+
+[IDF:n päiväseurannassa 2.1.](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) klo 9.01 julkaistu ilmoitus nostaa Iranista laukaistuja ohjuksia koskevien havaintoilmoitusten määrän 14:ään klo 1.20–9.01. Klo 10.21 ilmoitetun erillisen sireenihälytyksen IDF selitti klo 10.23 virheellisellä tunnistuksella. Sitä ei lasketa mukaan. Klo 10.32 IDF kertoi yli 200 ilma-aluksen osallistuneen iskuihin muun muassa ohjusjoukkojen johtamista ja ilmapuolustusta vastaan. Ilma-alusten määrä ei mittaa tuhottujen järjestelmien määrää. Vähensivätkö iskut myöhempiä laukaisuja? Pelkkä varoitusten väli ei osoita syytä.
+
+**Tarkennus klo 4.25 välitietoon.** Israelin ensihoitopalvelu Magen David Adom hoiti klo 1.04–8.00 yhteensä 108:aa suojautumisen aikana lievästi loukkaantunutta. Heistä 67 kuljetettiin sairaalaan. [Mivzak Live 2.1., päivitetty klo 8.06](https://www.mivzaklive.co.il/archives/3000631) ja [AFP 2.1., päivitetty klo 8.58](https://www.straitstimes.com/world/middle-east/israeli-military-says-iran-fires-new-missiles-at-israel) välittävät samaa ensihoitotietoa. Aiemman 80:n väliluvun lisääminen uuteen kertymään laskisi samoja potilaita kahdesti. AFP:n toimittajien havainto torjuntaohjusten laukaisuista osoittaa torjuntayrityksiä. Onnistumisten määrä jää avoimeksi.
+
+**Suora osuma vai putoavia kappaleita?** [Israelin poliisi kertoi 2.1. klo 2.25 julkaistussa uutisessa](https://www.timesofisrael.com/liveblog_entry/police-operating-at-several-impact-sites-in-tel-aviv-area-no-reports-of-direct-injuries-or-major-damage/) tutkivansa useita osumapaikkoja. Ensihoidon tieto vammojen syystä ei ratkaise, mitä maahan päätyi. Tarkista poliisin lopullinen tunnistus ennen läpäisyjen laskemista.
+
+[Abu Dhabin tiedotustoimiston mukaan 2.1.](https://www.albayan.ae/news/uae/1575629) torjunnan yhteydessä pudonneet kappaleet vaurioittivat toimistorakennusta Sweihanissa ja yksi ihminen loukkaantui lievästi. Tämä on Dubain tapauksesta erillinen viranomaisilmoitus. Tapahtuman tarkka aika ja kappaleiden alkuperä jäävät avoimiksi.
+
 ### Lähteet
 
 - [IDF, 2.1.2027, tiedotteet klo 1.20 ja 1.40](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) – osapuolen alkuperäinen ilmoitus.
