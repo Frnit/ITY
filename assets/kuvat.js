@@ -5,8 +5,9 @@ const MediaBank = (() => {
   const key = prefix => prefix+".media.1";
   const disclaimer="The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.";
   const needsNotice = p=>p.notice==="DoW";
-  const picture = p => p.type==="event" || p.type==="illustration";
-  const kind = p => p.type==="event" ? "Tapahtumakuva" : "Kuvituskuva";
+  const graphic = p => p.type==="graphic";
+  const picture = p => graphic(p) || p.type==="event" || p.type==="illustration";
+  const kind = p => graphic(p) ? "Grafiikka" : p.type==="event" ? "Tapahtumakuva" : "Kuvituskuva";
   // Tiedotekuvan käyttöoikeus koskee tiettyä uutista. Tiedostoa ei peilata
   // galleriaan. Selain noutaa sen julkaisijalta vasta uutisen ZIP-viennissä.
   const editorial = p => p.delivery==="editorial";
@@ -29,7 +30,8 @@ const MediaBank = (() => {
     return !!photo && photo[1]===id && p.preview===p.id+".jpg" &&
       p.license==="Public domain" && p.notice==="DoW" && p.terms==="https://www.dvidshub.net/about/copyright";
   }
-  const downloadURL = p => localCopy(p)
+  const graphicPath = p => "../media/"+p.original.split("/media/").pop();
+  const downloadURL = p => graphic(p) ? graphicPath(p)+"?v="+p.sha1.slice(0,10) : localCopy(p)
     ? new URL("../media/tiedostot/"+p.preview+"?v="+p.sha1.slice(0,10),location.href).href
     : p.original;
   const external = u => {
@@ -54,6 +56,16 @@ const MediaBank = (() => {
       if (!picture(p) || !p.caption || !p.license || !external(p.terms) || !external(p.original) ||
           (p.origin && !external(p.origin)) || !/^[a-f0-9]{40}$/.test(p.sha1))
         throw Error("Kuvan lähde tai oikeudet");
+      if (graphic(p)) {
+        const code = issue.replace("/20","");
+        const root = "https://frnit.github.io/ITY/"+code+"/media/";
+        if (!/^\d{3}$/.test(code) || !p.original.startsWith(root) ||
+            !/^(kartat|grafiikka)\/[A-Za-z0-9_-]+\.png$/.test(p.original.slice(root.length)) ||
+            p.preview!==p.id+".png" || p.source!==p.original || p.delivery || !p.note ||
+            ![p.width,p.height].every(n=>Number.isSafeInteger(n) && n>0))
+          throw Error("Oman grafiikan tiedot");
+        continue;
+      }
       if (editorial(p)) {
         if (!pressPhoto(p)) throw Error("Tiedotekuvan käyttöehdot");
         continue;
@@ -88,8 +100,8 @@ const MediaBank = (() => {
       filename(p,i,title),kind(p)+". "+p.caption,
       "Kuva – "+p.credit+" · "+p.license,
       p.work,p.origin,p.source,p.source===p.terms ? "" : p.terms,p.changes,
-      p.original,p.width+" × "+p.height+" px",
-      editorial(p) || localCopy(p) || p.note?.includes("rajattu") || p.note?.includes("rajaus tiedostosta") ? p.note : ""
+      graphic(p) ? "" : p.original,p.width+" × "+p.height+" px",
+      graphic(p) || editorial(p) || localCopy(p) || p.note?.includes("rajattu") || p.note?.includes("rajaus tiedostosta") ? p.note : ""
     ].filter(Boolean).join("\n"));
     if (images.some(needsNotice)) blocks.push(disclaimer);
     return [title+" – kuvat",...blocks].join("\n\n")+"\n";
@@ -108,5 +120,5 @@ const MediaBank = (() => {
     save(new Blob(["\ufeff",bytes(manifest(images,title))],{type:"text/plain;charset=utf-8"}),
       name(title)+" – kuvatekstit.txt");
   }
-  return {needsNotice,disclaimer,load,store,restore,kind,picture,editorial,extension,localCopy,downloadURL,name,filename,manifest,save,saveText,bytes};
+  return {graphic,needsNotice,disclaimer,load,store,restore,kind,picture,editorial,extension,localCopy,downloadURL,name,filename,manifest,save,saveText,bytes};
 })();

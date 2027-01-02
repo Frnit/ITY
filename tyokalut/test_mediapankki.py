@@ -52,7 +52,7 @@ class Mediapankki(unittest.TestCase):
                         self.assertNotIn("original", item)
                         self.assertNotIn("delivery", item)
                         continue
-                    self.assertIn(item["type"], ("event", "illustration"))
+                    self.assertIn(item["type"], ("event", "illustration", "graphic"))
                     self.assertTrue(item["work"] and item["caption"] and item["license"] and item["terms"])
                     self.assertGreater(min(item["width"], item["height"]), 0)
                     self.assertRegex(item["sha1"], r"^[0-9a-f]{40}$")
@@ -78,7 +78,21 @@ class Mediapankki(unittest.TestCase):
                         continue
                     self.assertNotIn("delivery", item)
                     self.assertRegex(item["preview"], rf"^{key}\.(jpg|png|webp)$")
-                    if urlparse(item["original"]).hostname == "d1ldvf68ux039x.cloudfront.net":
+                    if item["type"] == "graphic":
+                        root = f"https://frnit.github.io/ITY/{folder.name}/media/"
+                        self.assertTrue(item["original"].startswith(root))
+                        path = item["original"][len(root):]
+                        self.assertRegex(path, r"^(kartat|grafiikka)/[A-Za-z0-9_-]+\.png$")
+                        self.assertEqual(item["source"], item["original"])
+                        self.assertEqual(item["preview"], key + ".png")
+                        self.assertNotIn("delivery", item)
+                        self.assertTrue(item["note"])
+                        data = (folder / "media" / path).read_bytes()
+                        self.assertEqual(hashlib.sha1(data).hexdigest(), item["sha1"])
+                        self.assertEqual(data[:8], bytes.fromhex("89504e470d0a1a0a"))
+                        self.assertEqual(int.from_bytes(data[16:20], "big"), item["width"])
+                        self.assertEqual(int.from_bytes(data[20:24], "big"), item["height"])
+                    elif urlparse(item["original"]).hostname == "d1ldvf68ux039x.cloudfront.net":
                         match = re.match(r"https://www\.dvidshub\.net/image/(\d+)/", item["source"])
                         self.assertIsNotNone(match)
                         self.assertRegex(item["original"], (

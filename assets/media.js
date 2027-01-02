@@ -100,6 +100,7 @@ function start(settings,news,bank) {
       $("pictureTitle").textContent=p.title;
       const big=img.cloneNode();
       big.loading="eager";
+      if (MediaBank.graphic(p)) big.src=MediaBank.downloadURL(p);
       $("large").replaceChildren(big);
       $("legend").replaceChildren(caption.cloneNode(true),credit.cloneNode(true),link(p.source,p.work),full.cloneNode(true));
       $("light").showModal();
@@ -112,24 +113,27 @@ function start(settings,news,bank) {
     return info;
   }
   function shot(p,card) {
-    const editorial=MediaBank.editorial(p);
+    const editorial=MediaBank.editorial(p), graphic=MediaBank.graphic(p);
     const box=el("div",undefined,"inside");
     const heading=el("h3",p.title), sub=el("div",undefined,"sub");
     for (const id of p.stories) sub.append(link(storyURL(id),stories.get(id).title));
     const caption=el("p",undefined,"caption");
     caption.append(el("b",MediaBank.kind(p)+". "),p.caption);
     const credit=el("div",undefined,"credit");
-    credit.append(p.credit+" · ",link(p.terms,p.license));
+    if (graphic) credit.append(p.credit);
+    else credit.append(p.credit+" · ",link(p.terms,p.license));
     const details=el("details");
     details.append(el("summary","Kuvan käyttö ja lähteet"));
     if (!editorial) {
       if (p.note) details.append(el("p",p.note));
       if (p.origin) details.append(link(p.origin,"Alkuperäinen video"));
       if (p.changes) details.append(el("p",p.changes));
-      details.append(el("p",usage(p)));
+      if (graphic) details.append(link(p.terms,"Aineiston käyttöehdot"));
+      else details.append(el("p",usage(p)));
     }
     const method=editorial ? "Kuva haetaan julkaisijalta uutisen ZIP-pakettiin." : "Lähteen pienoiskuva ilman lisärajausta.";
-    details.append(link(p.source,p.work),el("p",method+" Tarkistettu "+fiDate(p.checked)+"."),sourceRefs(p));
+    if (!graphic) details.append(link(p.source,p.work));
+    details.append(el("p",(graphic ? p.license+". " : method)+" Tarkistettu "+fiDate(p.checked)+"."),sourceRefs(p));
     const choose=el("div",undefined,"pickbar"), label=el("label");
     const check=el("input"), mark=el("span");
     check.type="checkbox";
@@ -140,15 +144,15 @@ function start(settings,news,bank) {
       persist();
     };
     label.append(check,mark);
-    choose.append(label,editorial ? link(storyURL(p.stories[0]),"Avaa uutinen") : link(p.source,"Kuvasivu"));
+    choose.append(label,editorial || graphic ? link(storyURL(p.stories[0]),"Avaa uutinen") : link(p.source,"Kuvasivu"));
     const full=el("div",undefined,"full");
     const local=MediaBank.localCopy(p);
     const format=MediaBank.extension(p).toUpperCase();
     if (editorial) {
       full.append(el("span",format+" · uutisen ZIP-pakettiin"));
     } else {
-      const file=link(MediaBank.downloadURL(p),local?"Lataa JPG":"Alkuperäinen "+format);
-      if (local) file.download=p.preview;
+      const file=link(MediaBank.downloadURL(p),local || graphic ? "Lataa "+format :"Alkuperäinen "+format);
+      if (local || graphic) file.download=p.preview;
       full.append(file);
     }
     full.append(el("span",p.width+" × "+p.height+" px"));
