@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "UUT-001",
@@ -1071,12 +1071,13 @@
     {
       "id": "UUT-037",
       "title": "Lennokit osuivat kolmeen kauppalaivaan Tonavan suulla",
-      "date": "2026-12-28",
+      "date": "2027-01-02",
       "topic": "Ilmaiskut ja infrastruktuuri",
       "paragraphs": [
-        "Lennokit osuivat kolmeen kauppalaivaan 18.12. illalla Mustallamerellä Romanian Sulinan edustalla. Kahdella aluksella syttyi tulipalo. Romanian presidentti Nicușor Dan kertoi seuraavana päivänä, että lentoratojen perusteella lennokit olivat lähteneet Venäjän miehittämältä Krimiltä.",
-        "Romanian puolustusministerin Radu Oprean mukaan tutkat havaitsivat 18.12. seitsemän maalia. Osa niistä tuli Romanian ilmatilaan. Maassa annettiin neljä ilmahälytystä, ja sekä Romanian että Turkin F-16-hävittäjiä nousi ilmaan.",
-        "Reuters kertoi 21.12. Romanian hallituslähteeseen viitaten, että Nato-maat olivat kahden edellisen viikon aikana toimittaneet Romanialle lennokkien häirintään ja torjuntaan tarkoitettua kalustoa. Sen odotettiin olevan käyttövalmista tammikuuhun mennessä. Kaluston tyyppejä tai määriä lähde ei kertonut."
+        "Lennokit osuivat 18.12. kolmeen kauppalaivaan Mustallamerellä Romanian Sulinan edustalla. Säiliöalus Oris Sofi sai osuman iltapäivällä ja syttyi palamaan. Rahtialukset GMA Sultan ja Queen B II saivat osuman illalla parin minuutin välein, ja myös GMA Sultanilla syttyi tulipalo. Alukset olivat matkalla Turkista Tonavan satamiin, Oris Sofi Ukrainan Izmailiin ja Queen B II Romanian Galațiin. Oris Sofin 14 hengen miehistöstä 13 pelastettiin. Turkkilaismediat kertoivat 21.12., että kateissa ollut kapteeni oli löydetty kuolleena.",
+        "Illalla osuman saaneet alukset olivat Romanian aluevesillä, kertoi maan pelastustoimen johtaja Raed Arafat. Oris Sofin paikasta tiedot poikkeavat toisistaan. Romanian merenkulkuviranomainen sijoitti aluksen aluevesille, noin kuusi meripeninkulmaa Sulinan kanavan suulta etelään. Romanialaismedian mukaan Arafat ilmoitti etäisyydeksi Sulinasta noin 13 kilometriä, Reutersin mukaan 13 meripeninkulmaa. Reutersin tiedon mukaan alus oli meripeninkulman aluevesirajan ulkopuolella.",
+        "Romanian presidentti Nicușor Dan sanoi 19.12., että lennokit olivat venäläisiä ja ne oli lähetetty Krimin niemimaalta. Hän vetosi lentoratoihin. Venäjä on toistuvasti kiistänyt hyökkäävänsä Ukrainan naapurimaita vastaan. Puolustusministeri Radu Oprean mukaan tutkat havaitsivat 18.12. seitsemän ilmamaalia, joista osa tuli Romanian ilmatilaan. Ilmahälytyksiä annettiin neljä, ja Romanian ja Turkin F-16-hävittäjiä nousi ilmaan.",
+        "Reuters kertoi 21.12. nimettömään romanialaiseen hallituslähteeseen viitaten, että Nato-maat olivat kahden edellisen viikon aikana toimittaneet Romanialle lennokkien häirintään ja torjuntaan tarkoitettua kalustoa. Sen odotettiin olevan käyttövalmista tammikuuhun mennessä. Kaluston tyyppejä tai määriä lähde ei kertonut."
       ],
       "observations": [
         "S154",
@@ -1084,12 +1085,24 @@
       ],
       "links": [
         {
+          "label": "Romanian yleisradio TVR 18.12. · alukset, kellonajat ja etäisyydet",
+          "url": "https://tvrinfo.ro/nave-lovite-in-apele-teritoriale-romanesti-in-doua-incidente-separate-situatia-la-zi-prezentata-de-seful-dsu/"
+        },
+        {
+          "label": "Reuters · Investing.com 18.12. · alusten reitit ja osumapaikat",
+          "url": "https://www.investing.com/news/world-news/three-black-sea-ships-struck-by-drones-romania-says-5095562"
+        },
+        {
           "label": "Romanian yleisradio TVR 19.12. · presidentin ja puolustusministerin lausunnot",
           "url": "https://tvrinfo.ro/nicusor-dan-dronele-care-au-lovit-navele-comerciale-in-apropiere-de-sulina-sunt-rusesti-dovada-este-traiectoria-lor-nu-e-niciun-fel-de-tagada/"
         },
         {
-          "label": "CBS News 19.12. · alukset ja tulipalot",
-          "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+          "label": "Baird Maritime 23.12. · kapteeni ja merenkulkuviranomaisen sijaintitieto",
+          "url": "https://www.bairdmaritime.com/security/emergency-services/search-and-rescue/oris-sofi-captain-drone-strike"
+        },
+        {
+          "label": "DenizHaber 21.12. · kapteenin löytyminen",
+          "url": "https://www.denizhaber.net/iha-saldirisinda-kaybolan-turk-kaptandan-aci-haber-geldi-haber-127460.htm"
         },
         {
           "label": "Reuters 21.12. · liittolaisten kalusto",
