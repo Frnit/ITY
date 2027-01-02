@@ -1788,6 +1788,32 @@
           "url": "https://www.airdatanews.com/taiwan-has-received-just-11-of-66-f-16-fighters-due-by-end-of-2026/"
         }
       ]
+    },
+    {
+      "id": "UUT-059",
+      "title": "Ranskalaisten Mistral pudotti lennokin Romaniassa",
+      "date": "2027-01-02",
+      "topic": "Lennokintorjunta",
+      "paragraphs": [
+        "Romaniaan sijoitettujen ranskalaisjoukkojen Mistral-ilmatorjuntajärjestelmä pudotti 2.1. lennokin Plaurun lähellä Tulcean läänissä, kertoi Romanian puolustusministeriö. Lennokki oli tullut Romanian ilmatilaan, ja se havaittiin ensin Käärmesaaren itäpuolella. Alueen asukkaita varoitettiin yhdeksän minuuttia ennen torjuntaa. Reutersin mukaan Romania oli aiemmin pudottanut lennokkeja vain hävittäjillä. Ministeriö ei kertonut lennokin tyyppiä eikä alkuperää."
+      ],
+      "observations": [
+        "S262"
+      ],
+      "links": [
+        {
+          "label": "News.ro 2.1. · puolustusministeriön tiedot ja kellonajat",
+          "url": "https://www.news.ro/eveniment/update-mapn-tinta-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral-al-fortelor-franceze-dislocate-in-romania-in-zona-localitatii-plauru-judetul-tulcea-1922404602002027011423112603"
+        },
+        {
+          "label": "Reuters · Devdiscourse 2.1. · aiemmat pudotukset",
+          "url": "https://www.devdiscourse.com/article/international/4027848-romania-downs-drone-in-its-airspace-near-ukraine-border"
+        },
+        {
+          "label": "Gândul 2.1. · mitä ministeriö ei kertonut",
+          "url": "https://www.gandul.ro/actualitate/drona-doborata-tulcea-plauru-ro-alert-21103994"
+        }
+      ]
     }
   ]
 }

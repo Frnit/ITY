@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "subjects": {
     "H": "Hankinnat ja teollisuus",
     "A": "Ilmavalvonta ja aluevalvonta",
@@ -3306,6 +3306,20 @@
         "L43ab2372fd",
         "L533fa1d55b"
       ]
+    },
+    {
+      "id": "S262",
+      "subject": "L",
+      "label": "Ranskalaisten Mistral-torjunta Romaniassa",
+      "dates": [
+        "2027-01-02"
+      ],
+      "flag": "",
+      "links": [
+        "L4393fa9054",
+        "Lbfde3ad1e9",
+        "L278dd9a941"
+      ]
     }
   ],
   "sources": {
@@ -5133,6 +5147,21 @@
       "name": "Iltalehti",
       "kind": "M",
       "url": "https://www.iltalehti.fi/kotimaa/a/0bb4e0c8-fe02-41be-97e0-6d0a86f2e6fe"
+    },
+    "L4393fa9054": {
+      "name": "News.ro",
+      "kind": "M",
+      "url": "https://www.news.ro/eveniment/update-mapn-tinta-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral-al-fortelor-franceze-dislocate-in-romania-in-zona-localitatii-plauru-judetul-tulcea-1922404602002027011423112603"
+    },
+    "Lbfde3ad1e9": {
+      "name": "Reuters · Devdiscourse",
+      "kind": "M",
+      "url": "https://www.devdiscourse.com/article/international/4027848-romania-downs-drone-in-its-airspace-near-ukraine-border"
+    },
+    "L278dd9a941": {
+      "name": "Gândul",
+      "kind": "M",
+      "url": "https://www.gandul.ro/actualitate/drona-doborata-tulcea-plauru-ro-alert-21103994"
     }
   }
 }

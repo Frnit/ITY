@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "S001",
@@ -1025,6 +1025,10 @@
     {
       "id": "S256",
       "summary": "Taiwan vastaanotti 18. ja 21.12. yhteensä kuusi uutta F-16V Block 70 -hävittäjää, joten koneita on nyt 11 tilatusta 66:sta. Toimitusten piti alkaa vuonna 2023 ja päättyä vuonna 2026."
+    },
+    {
+      "id": "S262",
+      "summary": "Ranskalaisjoukkojen Mistral-järjestelmä pudotti 2.1. Romanian ilmatilaan tulleen lennokin Plaurun lähellä Tulcean läänissä. Romanian puolustusministeriö ei kertonut lennokin tyyppiä eikä alkuperää."
     }
   ]
 }
