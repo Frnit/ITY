@@ -62,6 +62,14 @@ Kyseessä oli eri tilanne kuin aamun varoitus. Iltapäivän ilmoitus ei siis kor
 
 [IDF:n 2.1. päiväseurannassa](https://m.www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/january-2-live-updates-iran-israel-war-2027/) ilmoitettiin klo 14.02, 15.33, 16.35 ja 17.06 Suomen aikaa Iranista kohti Israelia laukaistujen ohjusten havainnoista, ennakko-ohjeista ja torjuntatoimista. Ilmoituksista ei voi laskea erillisten laukaisujen tai onnistuneiden torjuntojen määrää.
 
+### Saudi-Arabian torjuntalukujen tarkennus ja Arabiemiirikuntien ilmoituksen rajaus · 2.1.2027
+
+[Reuters 2.1. klo 8.30 Suomen aikaa](https://theprint.in/world/saudi-arabia-says-it-intercepts-seven-missiles-launched-from-iran-reserves-right-to-respond/3142487/) täsmentää aiempaa viiden torjunnan tietoa. Saudi-Arabian puolustusministeriö ilmoitti ensin viiden ja myöhemmin kahden muun Al-Kharjin suuntaan laukaistun ballistisen ohjuksen tuhoamisesta. Saman sarjan kertymä on seitsemän. [Arab News 2.1.](https://www.arabnews.com/middle-east/12-killed-in-saudi-arabia-by-iranian-attacks-as-casualties-rise-across-region-3018543) kertoo lisäksi Riadin suunnalla kahden ohjuksen torjunnan yhteydessä pudonneista kappaleista, jotka väestönsuojeluviranomaisen mukaan surmasivat 12 ja loukkasivat 13 ihmistä. Kappaleiden alkuperä jäi avoimeksi.
+
+[Arabiemiirikuntien puolustusministeriö WAM:n kautta 2.1. klo 18.18 Suomen aikaa](https://www.wam.ae/en/article/cekb1jv-uae-air-defences-engage-ballistic-missiles-six) ilmoitti ilmapuolustuksen ryhtyneen torjuntaan 21:tä ballistista ohjusta, kuutta risteilyohjusta ja 75:tä lennokkia vastaan. Ilmaus *engaged* kertoo torjuntatoimista. Tiedote ei erittele onnistumisia eikä osumia. [Azerbaidžanin ulkoministeriö 2.1. klo 19.19 Suomen aikaa](https://mfa.gov.az/en/news/no00327) puolestaan kertoi viiden lennokin neutraloinnista. Menetelmää tai ilmatilaan tulleiden kokonaismäärää ei kerrottu. Ministeriön mukaan Iran kiisti vastuunsa.
+
+**Merkitys ilmapuolustukselle.** Torjuntatoimet, ilmoitetut onnistumiset ja väestölle aiheutuneet vahingot kuvaavat eri asioita. Miten moni maali vaati useita torjuntayrityksiä ja mikä oli torjuntaohjusten kulutus samassa aikaikkunassa? Näillä tiedoilla maiden torjuntaprosentteja tai torjunnan kestävyyttä ei voi vertailla.
+
 ### Lähteet
 
 - [IDF, 2.1.2027, tiedotteet klo 1.20 ja 1.40](https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/) – osapuolen alkuperäinen ilmoitus.
