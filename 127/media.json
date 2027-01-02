@@ -1,6 +1,6 @@
 {
   "issue": "1/2027",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "KUV-001",
@@ -1228,6 +1228,19 @@
       "height": 1333,
       "sha1": "32d8489be4353a355c8e3b9d3073121f5400b964",
       "preview": "KUV-060.jpg"
+    },
+    {
+      "id": "KUV-061",
+      "stories": [
+        "UUT-037"
+      ],
+      "type": "link",
+      "title": "Sulina ja Tonavan suisto 18.12.2026",
+      "checked": "2027-01-02",
+      "credit": "ITY · © OpenStreetMap contributors (ODbL) ja Natural Earth",
+      "source": "https://frnit.github.io/ITY/127/media/kartat/ITY_Sulina_v2.png",
+      "status": "Verkkokartta · PNG · 2 400 × 1 740 px",
+      "note": "Punainen piste osoittaa Sulinan kaupungin. Alusten osumapaikkoja ei ole merkitty. Oris Sofin ja GMA Sultanin kellonajat ovat ilmoitusaikoja. Queen B II:n aika on osuma-aika."
     }
   ]
 }
